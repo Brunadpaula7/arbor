@@ -1,6 +1,60 @@
 {
- "updated": "2026-11-28T03:04:05Z",
+ "updated": "2026-11-28T17:21:24Z",
  "items": [
+  {
+   "title": "Região Noroeste de Goiânia alcança marca de sessenta praças revitalizadas",
+   "url": "https://jornalmetropolitan.com.br/regiao-noroeste-de-goiania-alcanca-marca-de-sessenta-pracas/",
+   "source": "Jornal Metropolitan",
+   "date": "2026-11-28T15:29:20Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/11/regiao-noroeste-de-goiania-alcanca-marca-de-sessenta-pra-1795879627774-780x470.jpg"
+  },
+  {
+   "title": "Região Noroeste de Goiânia chega a 60 praças revitalizadas pela Comurg",
+   "url": "https://www.goiania.go.gov.br/agora/regiao-noroeste-de-goiania-chega-a-60-pracas-revitalizadas-pela-comurg",
+   "source": "Goiânia (Prefeitura)",
+   "date": "2026-11-28T15:08:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-15.59.02.jpeg"
+  },
+  {
+   "title": "Fim da escala 6×1: Secovi Goiás contesta proposta de reduzir horário de funcionamento dos shoppings de Goiânia",
+   "url": "https://www.jornalopcao.com.br/goiania/secovi-contesta-reducao-horario-shoppings-goiania-900764/",
+   "source": "Jornal Opção",
+   "date": "2026-11-28T12:59:19Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/28130300/1795870979-acc-secovi1.webp"
+  },
+  {
+   "title": "Mabel prevê quase R$ 1 bilhão para obras de drenagem em Goiânia",
+   "url": "https://www.arrozdefyesta.net/vem-ai/mabel-preve-quase-r-1-bilhao-para-obras-de-drenagem-em-goiania",
+   "source": "Arroz de Fyesta",
+   "date": "2026-11-28T05:39:43Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.arrozdefyesta.net/images/assets/noticias/2026/11/6b0a68c49dabe.jpg"
+  },
+  {
+   "title": "Três anos depois da ordem de serviço, viaduto da BR-040 em Valparaíso de Goiás tem nova data e DNIT promete liberar a parte de cima até 15 de dezembro",
+   "url": "https://portal6.com.br/2026/11/27/tres-anos-depois-da-ordem-de-servico-viaduto-da-br-040-em-valparaiso-de-goias-tem-nova-data-e-dnit-promete-liberar-a-parte-de-cima-ate-15-de-dezembro/",
+   "source": "Portal 6",
+   "date": "2026-11-27T22:30:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://portal6.com.br/wp-content/uploads/2026/11/viaduto-da-BR-040.webp"
+  },
+  {
+   "title": "Papai Noel chega em parque de Goiânia com acendimento das luzes natalinas",
+   "url": "https://portal6.com.br/2026/11/27/papai-noel-chega-em-parque-de-goiania-com-acendimento-das-luzes-natalinas/",
+   "source": "Portal 6",
+   "date": "2026-11-27T22:28:02Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://portal6.com.br/wp-content/uploads/2026/11/Parque-Leolidio.webp"
+  },
   {
    "title": "Vendas de imóveis de médio e alto padrão caem 12,4% no Brasil",
    "url": "https://paraibabusiness.com.br/vendas-de-imoveis-de-medio-e-alto-padrao-caem-124-no-brasil/",
@@ -27,6 +81,15 @@
    "cat": "lancamentos",
    "local": false,
    "img": ""
+  },
+  {
+   "title": "Cálculo de ITBI deve considerar valor pago pelo contribuinte na compra",
+   "url": "https://conjur.com.br/2026-nov-27/calculo-de-itbi-deve-considerar-valor-pago-pelo-contribuinte-na-compra/",
+   "source": "Consultor Jurídico",
+   "date": "2026-11-27T19:52:29Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://conjur.com.br/wp-content/uploads/2026/11/close-up-coins-saved-energy-crisis-expenses-scaled.jpg"
   },
   {
    "title": "Goiânia registra aumento nos serviços de limpeza de ruas, praças e áreas verdes",
@@ -83,6 +146,15 @@
    "img": "https://www.enquantoissoemgoias.com/arquivos/noticias/4724/black-friday-chega-ao-mercado-imobiliario-com-um-ano-de-condominio-e-itu-gratis.jpg"
   },
   {
+   "title": "Greve da Caixa impactou liberação de até 25% de crédito imobiliário no mês, mostra BC",
+   "url": "https://jornaldebrasilia.com.br/noticias/economia/greve-da-caixa-impactou-liberacao-de-ate-25-de-credito-imobiliario-no-mes-mostra-bc/",
+   "source": "Jornal de Brasília",
+   "date": "2026-11-27T16:30:01Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/11/25095447/byfotos-01a08c50-c8fc-7610-85d0-b2cd4a54cdd3-6.jpg"
+  },
+  {
    "title": "Aparecida ganha novo condomínio fechado com centenas de lotes",
    "url": "https://jornalmetropolitan.com.br/residencial-jardins-florida-aparecida/",
    "source": "Jornal Metropolitan",
@@ -119,6 +191,15 @@
    "img": "https://revistafactual.com.br/wp-content/uploads/2026/11/area-do-mercado-aberto-da-avenida-paranaiba-foto-alex-malheiros.jpeg"
   },
   {
+   "title": "Novo condomínio terá 279 lotes e reforça expansão imobiliária na região do Aeroporto Sul, em Aparecida",
+   "url": "https://folhaz.com.br/noticias/aparecida-de-goiania/residencial-jardins-florida-aparecida-279-lotes-aeroporto-sul/",
+   "source": "Folha Z",
+   "date": "2026-11-27T14:37:31Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://folhaz.com.br/wp-content/uploads/2026/11/residencial-jardins-florida.jpeg"
+  },
+  {
    "title": "Penedo conquista mais 130 casas do Minha Casa, Minha Vida e chega a 580 moradias",
    "url": "https://penedo.al.gov.br/2026/11/27/penedo-conquista-mais-130-casas-do-minha-casa-minha-vida-e-chega-a-580-moradias/",
    "source": "Prefeitura de Penedo / AL",
@@ -144,6 +225,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/11/prefeitura-de-goiania-vai-transformar-antigo-mercado-abe-1795788831966-780x470.jpg"
+  },
+  {
+   "title": "Vendas de imóveis de médio e alto padrão caem 12,4% no terceiro trimestre",
+   "url": "https://portas.com.br/noticias/vendas-de-imoveis-de-medio-e-alto-padrao-caem-124-no-terceiro-trimestre/",
+   "source": "Portas",
+   "date": "2026-11-27T14:12:50Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://uploads.portas.com.br/2026/11/Vendas-de-imoveis-de-medio-e-alto-padrao-caem-124-no-terceiro-trimestre-1536x1152.jpg"
   },
   {
    "title": "Requalificação Urbana impulsiona novos projetos no Centro de Goiânia",
@@ -200,6 +290,24 @@
    "img": "https://cdn.jornalopcao.com.br/assets/2026/11/27115106/1795780264-whatsapp-image-2026-11-27-at-08-50-56.webp"
   },
   {
+   "title": "Mercado imobiliário achega R$ 1,7 bilhão em vendas na RMF",
+   "url": "https://oestadoce.com.br/economia/mercado-imobiliario-achega-r-17-bilhao-em-vendas-na-rmf/",
+   "source": "O Estado CE",
+   "date": "2026-11-27T04:13:00Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://cdn.oestadoce.com.br/wp-content/uploads/2026/11/IMG_2272-scaled-1.webp"
+  },
+  {
+   "title": "Revitalização de áreas gera novos endereços imobiliários",
+   "url": "https://valor.globo.com/patrocinado/imoveis-de-valor/noticia/2026/11/27/revitalizacao-de-areas-gera-novos-enderecos-imobiliarios.ghtml",
+   "source": "Valor Econômico",
+   "date": "2026-11-27T04:00:01Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://s2-valor.glbimg.com/GcbYfpd-QwejSmOOt2M2ucQ5U04=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/I/L/jJuUiZTECvUhm6Wt9XOw/design-sem-nome-16-.png"
+  },
+  {
    "title": "Obras do BRT Norte-Sul são retomadas após acordo, em Goiânia",
    "url": "https://portalgo020.com.br/2026/11/obras-do-brt-norte-sul-sao-retomadas-em-goiania-apos-acordo-veja-trechos.html",
    "source": "Portal GO 020",
@@ -224,7 +332,8 @@
    "date": "2026-11-27T00:00:19Z",
    "cat": "financiamento",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Cine Santa Maria, uma sessão de quase 90 anos: o primeiro prédio de apartamentos de Goiânia é mais um art déco que apodrece no Centro da capital",
@@ -333,8 +442,7 @@
    "date": "2026-11-26T17:42:00Z",
    "cat": "lancamentos",
    "local": false,
-   "img": "",
-   "img_tried": true
+   "img": ""
   },
   {
    "title": "Prefeitura quer regularizar cadastro de 81 mil imóveis",
@@ -343,7 +451,7 @@
    "date": "2026-11-26T16:41:00Z",
    "cat": "mercado",
    "local": false,
-   "img": ""
+   "img": "https://www.sjc.sp.gov.br/media/mkemc1eu/img_9757_claudio_vieira.jpg?width=940&height=627&v=1dd7dac0025b120"
   },
   {
    "title": "Mansão bilionária à venda pode quebrar o recorde de Mark Zuckerberg e assumir o topo do mercado imobiliário de Miami",
@@ -362,6 +470,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/11/26152515/sandro-mabel-anuncia-investimentos-em-drenagem_joabe-mendonca.webp"
+  },
+  {
+   "title": "O recorde de contratos cancelados no mercado imobiliário do país",
+   "url": "https://veja.abril.com.br/coluna/real-estate/o-recorde-de-contratos-cancelados-no-mercado-imobiliario-do-pais/",
+   "source": "VEJA",
+   "date": "2026-11-26T15:02:46Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://veja.abril.com.br/wp-content/uploads/2025/02/mercado-imobiliario-imoveis-compra-casa-propria-financiamento-credito-2025.jpg?quality=70&strip=info&resize=1200,630&crop=1"
   },
   {
    "title": "Goiânia tem 135 pontos críticos de alagamento e prevê quase R$ 1 bilhão em obras",
@@ -774,6 +891,15 @@
    "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/11/24200736/sandro-mabel-vistoriou-o-cais-vila-nova-apos-retornar-de-viagem-oficial-a-belgica-e-a-portugal-foto-prefeitura-de-goiania.webp"
   },
   {
+   "title": "Governo de Goiás realiza primeira reunião de trabalho do Fundo de Investimento Imobiliário",
+   "url": "https://goias.gov.br/administracao/governo-de-goias-realiza-primeira-reuniao-de-trabalho-do-fundo-de-investimento-imobiliario/",
+   "source": "Goias",
+   "date": "2026-11-24T19:56:37Z",
+   "cat": "mercado",
+   "local": true,
+   "img": ""
+  },
+  {
    "title": "Aparecida oferece descontos do Refis e redução do ITBI até segunda-feira (30)",
    "url": "https://www.dm.com.br/economia/aparecida-oferece-descontos-do-refis-e-reducao-do-itbi-ate-segunda-feira-30/",
    "source": "Diário da Manhã",
@@ -941,7 +1067,7 @@
    "title": "Contorno de Goiânia: o Estado não pode seguir duas rotas para a mesma obra",
    "url": "https://www.cnnbrasil.com.br/infra/contorno-de-goiania-o-estado-nao-pode-seguir-duas-rotas-para-a-mesma-obra/",
    "source": "CNN Brasil",
-   "date": "2026-11-24T07:00:54Z",
+   "date": "2026-11-24T10:00:54Z",
    "cat": "cidade",
    "local": true,
    "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/24476_A4CFD1CB7CE87AC0-3.jpg?w=1200&h=630&crop=1"
@@ -1234,134 +1360,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/11/afundamento-na-br-153-em-goiania-exige-interdicao-e-obra-1795378268202-780x470.webp"
-  },
-  {
-   "title": "Afundamento no asfalto provoca interdição de alça de acesso da BR-153 em Goiânia",
-   "url": "https://www.jornalopcao.com.br/ultimas-noticias/afundamento-no-asfalto-provoca-interdicao-de-alca-de-acesso-da-br-153-em-goiania-899033/",
-   "source": "Jornal Opção",
-   "date": "2026-11-22T19:51:08Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/22194416/1795376655-whatsapp-image-2026-11-22-at-16-43-54.webp"
-  },
-  {
-   "title": "Goiás é produtor e será um dos mais atingidos, alerta presidente do IMB sobre perdas logísticas",
-   "url": "https://diariodegoias.com.br/goias-e-produtor-e-sera-um-dos-mais-atingidos-alerta-presidente-do-imb-sobre-perdas-logisticas/555316/",
-   "source": "Diário de Goiás",
-   "date": "2026-11-22T14:54:20Z",
-   "cat": "regras",
-   "local": true,
-   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2024/07/Erik-Figueiredo-presidente-IMB_Edinan-Ferreira.jpg"
-  },
-  {
-   "title": "Afundamento no asfalto interdita acesso da BR-153 à Alameda Contorno, em Goiânia",
-   "url": "https://ohoje.com/2026/11/22/afundamento-no-asfalto-interdita-acesso-da-br-153-a-alameda-contorno-em-goiania/",
-   "source": "O Hoje",
-   "date": "2026-11-22T13:00:38Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://ohoje.com/wp-content/uploads/2026/11/Foto-de-Capa-36-1.webp"
-  },
-  {
-   "title": "Aparecida de Goiânia: Gestão Leandro Vilela restaura Parque da Família com mão de obra de reeducandos do sistema prisional",
-   "url": "https://sdnews.com.br/noticia/17699/aparecida-de-goiania-gestao-leandro-vilela-restaura-parque-da-familia-com-mao-de-obra-de-reeducandos.html",
-   "source": "Portal Serra Dourada News",
-   "date": "2026-11-21T18:42:31Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://sdnews.com.br/imagem-social/posts/2026/11/17699_aparecida-de-goiania-gestao-leandro-vilela-restaura-parque-da-familia-com-mao-de-obra-de-reeducandos-6d666f78.jpeg.jpg?v=og4-1795286673-l0"
-  },
-  {
-   "title": "Caixa oferece 5 mil imóveis com até 90% de desconto de 23 a 27 de novembro; FGTS pode entrar no pagamento",
-   "url": "https://ndmais.com.br/economia/financas-pessoais/caixa-5-mil-imoveis-financiamento-fgts/",
-   "source": "ND Mais",
-   "date": "2026-11-21T18:03:58Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://static.ndmais.com.br/2026/11/caixa-imoveis-blue-friday-fgtsjpg-1200x675.jpg"
-  },
-  {
-   "title": "UBS do Residencial Lorena Park realiza mais de 7 mil atendimentos em dez meses de funcionamento",
-   "url": "https://www.goiania.go.gov.br/agora/ubs-do-residencial-lorena-park-realiza-mais-de-7-mil-atendimentos-em-dez-meses-de-funcionamento",
-   "source": "Goiânia (Prefeitura)",
-   "date": "2026-11-21T16:30:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-06-at-16.10.36.jpeg"
-  },
-  {
-   "title": "Investimento de R$ 378 milhões promete criar corredor alternativo para caminhões na Região Metropolitana de Goiânia",
-   "url": "https://opopular.com.br/cidades/investimento-de-r-378-milh-es-promete-criar-corredor-alternativo-para-caminh-es-na-regi-o-metropolitana-de-goiania-1.3483348",
-   "source": "O Popular",
-   "date": "2026-11-21T16:04:27Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://opopular.com.br/image/policy:1.3483350:1795276798/image.jpg"
-  },
-  {
-   "title": "Aos 18 anos, Douglas Strabelli deixou Maringá, virou pedreiro na Espanha e hoje comanda construtora que faturou quase R$ 150 milhões",
-   "url": "https://portal6.com.br/2026/11/21/aos-18-anos-douglas-strabelli-deixou-maringa-virou-pedreiro-na-espanha-e-hoje-comanda-construtora-que-faturou-quase-r-150-milhoes/",
-   "source": "Portal 6",
-   "date": "2026-11-21T15:40:00Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://portal6.com.br/wp-content/uploads/2026/11/Douglas-Strabelli-e-Sagewood-Corporation.webp"
-  },
-  {
-   "title": "ITBI em Anápolis é reduzido pela metade até dezembro",
-   "url": "https://diariodegoias.com.br/itbi-em-anapolis-e-reduzido-pela-metade-ate-dezembro/555224/",
-   "source": "Diário de Goiás",
-   "date": "2026-11-21T15:00:00Z",
-   "cat": "regras",
-   "local": true,
-   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/11/21102102/itbi-anapolis.webp"
-  },
-  {
-   "title": "Flamengo pode ser campeão brasileiro na casa do Palmeiras: Atlético-MG encara Boca na final da Sul-Americana; confira os jogos de hoje e onde assistir",
-   "url": "https://www.jornalopcao.com.br/esportes/flamengo-pode-ser-campeao-brasileiro-na-casa-do-palmeiras-atletico-mg-encara-boca-na-final-da-sul-americana-confira-os-jogos-de-hoje-e-onde-assistir-898736/",
-   "source": "Jornal Opção",
-   "date": "2026-11-21T13:54:58Z",
-   "cat": "regras",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/21125948/1795265987-1795265661944895.webp"
-  },
-  {
-   "title": "Caminho alternativo para caminhões vai ligar BR-060 à BR-153; veja as obras em Goiânia",
-   "url": "https://www.maisgoias.com.br/cidades/goiania/caminho-alternativo-para-caminhoes-vai-ligar-br-060-a-br-153-veja-obras/",
-   "source": "Mais Goiás",
-   "date": "2026-11-21T13:53:03Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Caminho alternativo para caminhões vai ligar BR-060 à BR-153 na Grande Goiânia; veja as 6 obras",
-   "url": "https://www.maisgoias.com.br/cidades/goiania/caminho-alternativo-para-caminhoes-vai-ligar-br-060-a-br-153-veja-obras/",
-   "source": "Mais Goiás",
-   "date": "2026-11-21T13:53:03Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Juros altos travam vendas e pressionam incorporadoras; veja como elas chegam a 2027",
-   "url": "https://exame.com/mercado-imobiliario/juros-altos-travam-vendas-e-pressionam-incorporadoras-veja-como-chegar-a-2027/",
-   "source": "Exame",
-   "date": "2026-11-21T12:04:56Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": ""
-  },
-  {
-   "title": "“Quem conhece Goiânia não consegue ficar longe”, diz visitante em pesquisa de demanda turística",
-   "url": "https://www.goiania.go.gov.br/agora/quem-conhece-goiania-nao-consegue-ficar-longe-diz-visitante-em-pesquisa-de-demanda-turistica",
-   "source": "Goiânia (Prefeitura)",
-   "date": "2026-11-21T12:00:00Z",
-   "cat": "regras",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-18-at-14.04.39.jpeg"
   }
  ]
 }
