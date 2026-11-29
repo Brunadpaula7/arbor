@@ -1,6 +1,51 @@
 {
- "updated": "2026-11-29T01:51:08Z",
+ "updated": "2026-11-29T17:25:31Z",
  "items": [
+  {
+   "title": "Árvore de Natal e iluminação especial transformam parque em Goiânia",
+   "url": "https://jornalmetropolitan.com.br/arvore-de-natal-e-iluminacao-especial-transformam-parque-em-goiania/",
+   "source": "Jornal Metropolitan",
+   "date": "2026-11-29T16:39:25Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/11/arvore-de-natal-e-iluminacao-especial-transformam-parque-1795970167383-780x470.jpg"
+  },
+  {
+   "title": "Parque Leolídio Di Ramos Caiado ganha árvore de Natal de 12 metros e iluminação especial em Goiânia",
+   "url": "https://aredacao.com.br/parque-leolidio-di-ramos-caiado-ganha-arvore-de-natal-de-12-metros-e-iluminacao-especial-em-goiania/",
+   "source": "A Redação",
+   "date": "2026-11-29T15:14:20Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://aredacao.com.br/wp-content/uploads/2026/11/Captura-de-Tela-2026-11-29-as-12.13.03-300x198.png"
+  },
+  {
+   "title": "Parque do Goiânia 2 recebe árvore de Natal de 12 metros",
+   "url": "https://diariodegoias.com.br/parque-do-goiania-2-recebe-arvore-de-natal-de-12-metros/556036/",
+   "source": "Diário de Goiás",
+   "date": "2026-11-29T14:36:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/11/29145725/arvore-de-natal-goiania-2.webp"
+  },
+  {
+   "title": "Decreto autoriza áreas particulares para obras de esgoto nas regiões Oeste e Sudoeste de Goiânia",
+   "url": "https://tribunadoplanalto.com.br/decreto-autoriza-areas-particulares-para-obras-de-esgoto-nas-regioes-oeste-e-sudoeste-de-goiania/",
+   "source": "Tribuna do Planalto",
+   "date": "2026-11-29T12:22:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.tribunadoplanalto.com.br/2026/11/29122053/MHLJ-7v17y10aZKEsAF5o36LkgFme5eKprdC3f2KXSvmokBgD0rTVnuN7JE7SDKvh2_IZ0HzTWNAZEOeT8qqfoHfAQyy_WhJsFfE82E21O90ALDnSdcEnAnjynsfF838POfmNKd8q_NEplTt1fTx7-NaOSdic63BFeY8Cv1tU5Y4aBYWXkEKMPLOTCgrWo3.jpg"
+  },
+  {
+   "title": "Mercado Aberto da Avenida Paranaíba será transformado em praça em Goiânia",
+   "url": "https://revistazelo.com.br/mercado-aberto-da-avenida-paranaiba-sera-transformado-em-praca-em-goiania/",
+   "source": "Zelo - Portal de Noticias",
+   "date": "2026-11-29T01:30:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://revistazelo.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-10.37.27-1.jpeg"
+  },
   {
    "title": "Um círculo que se fechou: Hemingway. Mas e se a obra disser mais do que percebe a crítica? (parte II)",
    "url": "https://www.jornalopcao.com.br/opcao-cultural/um-circulo-que-se-fechou-hemingway-mas-e-se-a-obra-disser-mais-do-que-percebe-a-critica-parte-ii-899667/",
@@ -45,6 +90,24 @@
    "cat": "mercado",
    "local": true,
    "img": "https://cdn.jornalopcao.com.br/assets/2026/11/28130300/1795870979-acc-secovi1.webp"
+  },
+  {
+   "title": "Prefeitura de Paracatu publica quinta lista de classificados do programa habitacional Doce Lar",
+   "url": "https://www.webtvparacatu.com.br/noticias/prefeitura-de-paracatu-publica-quinta-lista-de-classificados-do-programa-habitacional-doce-lar",
+   "source": "WebTV Paracatu",
+   "date": "2026-11-28T10:42:11Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://www.webtvparacatu.com.br/uploads/2026/11/prefeitura-de-paracatu-publica-quinta-lista-de-classificados-8cf8bd2f02.webp"
+  },
+  {
+   "title": "Mercado Aberto da Avenida Paranaíba vira praça no Centro de Goiânia",
+   "url": "https://onzedemaio.com.br/mercado-aberto-da-avenida-paranaiba-vira-praca-no-centro-de-goiania/",
+   "source": "Jornal Onze de Maio",
+   "date": "2026-11-28T08:56:37Z",
+   "cat": "cidade",
+   "local": true,
+   "img": ""
   },
   {
    "title": "Reforma tributária muda dinâmica do mercado imobiliário, pode pressionar margens e encarecer imóveis",
@@ -152,7 +215,8 @@
    "date": "2026-11-27T18:08:01Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Black Friday chega ao mercado imobiliário com um ano de condomínio e ITU grátis",
@@ -162,15 +226,6 @@
    "cat": "mercado",
    "local": true,
    "img": "https://www.enquantoissoemgoias.com/arquivos/noticias/4724/black-friday-chega-ao-mercado-imobiliario-com-um-ano-de-condominio-e-itu-gratis.jpg"
-  },
-  {
-   "title": "Greve da Caixa impactou liberação de até 25% de crédito imobiliário no mês, mostra BC",
-   "url": "https://jornaldebrasilia.com.br/noticias/economia/greve-da-caixa-impactou-liberacao-de-ate-25-de-credito-imobiliario-no-mes-mostra-bc/",
-   "source": "Jornal de Brasília",
-   "date": "2026-11-27T16:30:01Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/11/25095447/byfotos-01a08c50-c8fc-7610-85d0-b2cd4a54cdd3-6.jpg"
   },
   {
    "title": "Aparecida ganha novo condomínio fechado com centenas de lotes",
@@ -200,6 +255,15 @@
    "img": "https://portalnoticiasgoias.com.br/wp-content/uploads/2026/11/mercado-aberto-avenida-paranaiba-vista-aerea.jpg"
   },
   {
+   "title": "Greve da Caixa impactou liberação de até 25% de crédito imobiliário no mês, mostra BC",
+   "url": "https://jornaldebrasilia.com.br/noticias/economia/greve-da-caixa-impactou-liberacao-de-ate-25-de-credito-imobiliario-no-mes-mostra-bc/",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-27T15:47:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/11/25095447/byfotos-01a08c50-c8fc-7610-85d0-b2cd4a54cdd3-6.jpg"
+  },
+  {
    "title": "Mercado Aberto da Avenida Paranaíba dará lugar a praça no Centro de Goiânia",
    "url": "https://revistafactual.com.br/goiania/2026/11/27/mercado-aberto-da-avenida-paranaiba-dara-lugar-a-praca-no-centro-de-goiania/",
    "source": "Revista Factual",
@@ -216,6 +280,24 @@
    "cat": "mercado",
    "local": false,
    "img": "https://folhaz.com.br/wp-content/uploads/2026/11/residencial-jardins-florida.jpeg"
+  },
+  {
+   "title": "Comprou imóvel novo em condomínio? Saiba como individualizar a cobrança do seu IPTU",
+   "url": "https://www.curitiba.pr.gov.br/noticias/comprou-imovel-novo-em-condominio-saiba-como-individualizar-o-iptu/86102?utm_content=mldn",
+   "source": "Prefeitura de Curitiba",
+   "date": "2026-11-27T14:37:00Z",
+   "cat": "regras",
+   "local": false,
+   "img": ""
+  },
+  {
+   "title": "Governador vistoria obra de rodovia e entrega sede da PM em Abadia de Goiás – Agência Brasil Central",
+   "url": "https://goias.gov.br/abc/governador-vistoria-obra-de-rodovia-e-entrega-sede-da-pm-em-abadia-de-goias/",
+   "source": "Goias",
+   "date": "2026-11-27T14:36:34Z",
+   "cat": "cidade",
+   "local": true,
+   "img": ""
   },
   {
    "title": "Penedo conquista mais 130 casas do Minha Casa, Minha Vida e chega a 580 moradias",
@@ -243,6 +325,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/11/prefeitura-de-goiania-vai-transformar-antigo-mercado-abe-1795788831966-780x470.jpg"
+  },
+  {
+   "title": "SFH: entenda como funciona o Sistema Financeiro de Habitação",
+   "url": "https://www.serasa.com.br/credito/blog/sfh/",
+   "source": "Serasa",
+   "date": "2026-11-27T14:15:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://cdn.builder.io/api/v1/image/assets%2Fb212bb18f00a40869a6cd42f77cbeefc%2F6250421412bb4732a8c321988e359f8c"
   },
   {
    "title": "Vendas de imóveis de médio e alto padrão caem 12,4% no terceiro trimestre",
@@ -296,7 +387,8 @@
    "date": "2026-11-27T13:14:00Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Mercado Aberto dará lugar a praça pública em Goiânia; obras estão previstas para maio de 2027, diz Mabel",
@@ -387,8 +479,7 @@
    "date": "2026-11-26T21:05:24Z",
    "cat": "financiamento",
    "local": false,
-   "img": "",
-   "img_tried": true
+   "img": "https://www.tjmg.jus.br/data/files/E8/13/52/D3/1BDAE910DDBE79E99128CCA8/des%20casa.png"
   },
   {
    "title": "Grupo goiano participa de projeto de revitalização do centro de Belo Horizonte",
@@ -442,8 +533,7 @@
    "date": "2026-11-26T19:17:02Z",
    "cat": "regras",
    "local": true,
-   "img": "",
-   "img_tried": true
+   "img": ""
   },
   {
    "title": "Prefeitura de Goiânia monta operação especial de trânsito para clássico",
@@ -470,7 +560,8 @@
    "date": "2026-11-26T17:42:00Z",
    "cat": "lancamentos",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Prefeitura quer regularizar cadastro de 81 mil imóveis",
@@ -551,7 +642,8 @@
    "date": "2026-11-26T13:54:34Z",
    "cat": "mercado",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Goiânia vira destino para quem quer ganhar muito com imóveis após trocar de profissão",
@@ -591,6 +683,15 @@
    "img": ""
   },
   {
+   "title": "Ação de test drive premiado do Jaecoo 5 aproxima público de Goiânia da mobilidade híbrida",
+   "url": "https://www.enquantoissoemgoias.com/noticia/4697/giro-por-goias/acao-de-test-drive-premiado-do-jaecoo-5-aproxima-publico-de-goiania-da-mobilidade-hibrida.html",
+   "source": "Enquanto isso em Goias",
+   "date": "2026-11-26T12:24:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.enquantoissoemgoias.com/arquivos/noticias/4697/acao-de-test-drive-premiado-do-jaecoo-5-aproxima-publico-de-goiania-da-mobilidade-hibrida.jpg"
+  },
+  {
    "title": "Prefeitura de Goiânia planeja investir R$ 1 bilhão em obras de drenagem",
    "url": "https://jornalmetropolitan.com.br/prefeitura-goiania-investe-bilhao-drenagem/",
    "source": "Jornal Metropolitan",
@@ -600,15 +701,6 @@
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/11/prefeitura-de-goiania-planeja-investir-r-1-bilhao-em-obr-1795694287385-780x470.jpg"
   },
   {
-   "title": "Mabel anuncia quase R$ 1 bilhão para obras de drenagem em Goiânia",
-   "url": "https://www.goiania.go.gov.br/agora/mabel-anuncia-quase-r-1-bilhao-para-obras-de-drenagem-em-goiania",
-   "source": "Transmissão Política",
-   "date": "2026-11-26T11:47:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-07.40.39.jpeg"
-  },
-  {
    "title": "Goiânia deve receber quase R$ 1 bilhão em obras de drenagem, anuncia prefeito",
    "url": "https://noticiatodahora.com.br/goiania-deve-receber-quase-r-1-bilhao-em-obras-de-drenagem-anuncia-prefeito/",
    "source": "Notícia Toda Hora",
@@ -616,6 +708,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://noticiatodahora.com.br/wp-content/uploads/2026/11/IMG-20261126-WA0012.jpg"
+  },
+  {
+   "title": "Mabel anuncia quase R$ 1 bilhão para obras de drenagem em Goiânia",
+   "url": "https://www.goiania.go.gov.br/agora/mabel-anuncia-quase-r-1-bilhao-para-obras-de-drenagem-em-goiania",
+   "source": "Jornal Opção",
+   "date": "2026-11-26T11:04:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-07.40.39.jpeg"
   },
   {
    "title": "CBIC e Ministério das Cidades discutem ampliação de investimentos em requalificação urbana",
@@ -925,7 +1026,8 @@
    "date": "2026-11-24T20:22:00Z",
    "cat": "financiamento",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Mabel retoma agenda em Goiânia e vistoria obra do Cais Vila Nova após viagem à Europa",
@@ -1016,7 +1118,7 @@
    "date": "2026-11-24T14:20:00Z",
    "cat": "financiamento",
    "local": false,
-   "img": ""
+   "img": "https://www.gov.br/cidades/pt-br/assuntos/noticias-1/noticia-mcid-n-2419/credito-divulgacao.jpeg/@@images/772a78ab-e342-4703-a067-ec839150f8bf.jpeg"
   },
   {
    "title": "Cajamar mantém IPTU congelado pelo oitavo ano consecutivo – Notícias",
@@ -1262,106 +1364,6 @@
    "cat": "mercado",
    "local": false,
    "img": "https://stgnews.com.br/wp-content/uploads/2026/11/Mercado-imobiliario-e-urbanismo.webp"
-  },
-  {
-   "title": "Lançamentos de imóveis crescem 1% no 3º tri e vendas sobem 2,7%, diz CBIC",
-   "url": "https://www.cnnbrasil.com.br/economia/money/mercado/lancamentos-de-imoveis-crescem-1-no-3o-tri-e-vendas-sobem-27-diz-cbic/",
-   "source": "CNN Brasil",
-   "date": "2026-11-23T17:56:52Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/08/18024_5F429516B64A5538-6.jpg?w=1200&h=630&crop=1"
-  },
-  {
-   "title": "Black Friday 2026: comprar um imóvel vale a pena? Veja o que avaliar antes",
-   "url": "https://www.cnnbrasil.com.br/economia/money/negocios/black-friday-2026-comprar-um-imovel-vale-a-pena-veja-o-que-avaliar-antes/",
-   "source": "CNN Brasil",
-   "date": "2026-11-23T17:00:26Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/closeup-shot-person-thinking-buying-selling-house_aa1828.jpg?w=1200&h=630&crop=1"
-  },
-  {
-   "title": "Itaú passa a financiar imóveis pelo Minha Casa, Minha Vida",
-   "url": "https://seucreditodigital.com.br/itau-financiamento-minha-casa-minha-vida/",
-   "source": "Seu Crédito Digital",
-   "date": "2026-11-23T17:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Mercado imobiliário de Campinas reforça cuidados com a instalação de vidros",
-   "url": "https://panoramagocomunicacao.com.br/mercado-imobiliario-de-campinas-reforca-cuidados-com-a-instalacao-de-vidros/",
-   "source": "Panoramagocomunicacao",
-   "date": "2026-11-23T16:34:26Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://us-central1-pulsebrand-plataforma.cloudfunctions.net/trackPixel?c=f6101a36-9c98-4279-82b8-037844715076&v=93767fe2-9d03-4465-accc-e649110b157e&p=d18de97f-42da-4abc-aee8-d8c8d34c11e4"
-  },
-  {
-   "title": "Minha Casa, Minha Vida concentra 58,6% dos lançamentos de imóveis no Brasil",
-   "url": "https://www.dm.com.br/economia/minha-casa-minha-vida-concentra-586-dos-lancamentos-de-imoveis-no-brasil/",
-   "source": "Diário da Manhã",
-   "date": "2026-11-23T16:24:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://www.dm.com.br/wp-content/uploads/2026/11/MInha-Casa-Minha-Vida.jpeg"
-  },
-  {
-   "title": "Minha Casa, Minha Vida bate recorde e concentra quase 60% dos lançamentos imobiliários no Brasil",
-   "url": "https://www.brasil247.com/economia/minha-casa-minha-vida-bate-recorde-e-concentra-quase-60-dos-lancamentos-imobiliarios-no-brasil/",
-   "source": "Brasil 247",
-   "date": "2026-11-23T16:15:44Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://www.brasil247.com/wp-content/uploads/2026/05/20260526140532_d4ebee5d0dddbf9457243d9e3e1ca94ca317f6d84030e3981076dffefa4d2a21.png?w=1200&quality=88&strip=all"
-  },
-  {
-   "title": "MCMV impulsiona mercado imobiliário no 3º trimestre, enquanto médio e alto padrão recuam",
-   "url": "https://jc.uol.com.br/colunas/metro-quadrado/2026/11/23/mcmv-impulsiona-mercado-imobiliario-no-3-trimestre-enquanto-medio-e-alto-padrao-recuam.html",
-   "source": "JC",
-   "date": "2026-11-23T15:35:07Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://imagens.ne10.uol.com.br/veiculos/_midias/jpg/2022/06/14/gm140622013-21213279.jpg"
-  },
-  {
-   "title": "Lançamentos de imóveis no Brasil crescem 1% no 3º tri e vendas aumentam 2,7%, diz CBIC",
-   "url": "https://www.tribunadosertao.com.br/geral/2026/11/23/1028004-lancamentos-de-imoveis-no-brasil-crescem-1-no-3o-tri-e-vendas-aumentam-27-diz-cbic",
-   "source": "Tribuna do Sertão",
-   "date": "2026-11-23T14:51:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://img.dhost.cloud/lXfIOFrcejpub4X1zpnQoteecn0=/1280x720/smart/https://tdan.nyc3.digitaloceanspaces.com/images/f7024/147acc26e679cad83df8e9933696ef06191.webp?name=lancamentos-de-imoveis-no-brasil-crescem-1-no-3o-tri-e-vendas-aumentam-27-diz-cbic.webp"
-  },
-  {
-   "title": "Minha Casa, Minha Vida concentra 58% dos lançamentos do 3º tri, aponta CBIC",
-   "url": "https://www.cnnbrasil.com.br/economia/money/mercado/minha-casa-minha-vida-concentra-58-dos-lancamentos-do-3o-tri-aponta-cbic/",
-   "source": "CNN Brasil",
-   "date": "2026-11-23T14:50:41Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/minha-casa-minha-vida.webp?w=1170&h=630&crop=1"
-  },
-  {
-   "title": "Robôs com câmeras inspecionam mais de 112 quilômetros da rede de drenagem de Goiânia",
-   "url": "https://www.goiania.go.gov.br/agora/robos-com-cameras-inspecionam-mais-de-112-quilometros-da-rede-de-drenagem-de-goiania-2",
-   "source": "Enquanto isso em Goias",
-   "date": "2026-11-23T14:32:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-23-at-07.49.13.jpeg"
-  },
-  {
-   "title": "São Conrado atrai incorporadoras, mas falta de terrenos limita lançamentos",
-   "url": "https://portas.com.br/noticias/sao-conrado-atrai-incorporadoras-mas-falta-de-terrenos-limita-lancamentos/",
-   "source": "Portas",
-   "date": "2026-11-23T13:29:36Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://uploads.portas.com.br/2026/11/Sao-Conrado-atrai-incorporadoras-mas-falta-de-terrenos-limita-lancamentos-1536x1025.jpg"
   }
  ]
 }
