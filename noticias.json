@@ -1,6 +1,141 @@
 {
- "updated": "2026-11-30T02:25:41Z",
+ "updated": "2026-11-30T21:56:46Z",
  "items": [
+  {
+   "title": "Goiânia está entre as cidades brasileiras com maior atratividade para imóveis de alto padrão",
+   "url": "https://www.enquantoissoemgoias.com/noticia/4745/giro-por-goias/goiania-esta-entre-as-cidades-brasileiras-com-maior-atratividade-para-imoveis-de-alto-padrao.html",
+   "source": "Enquanto isso em Goias",
+   "date": "2026-11-30T20:46:00Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://www.enquantoissoemgoias.com/arquivos/noticias/4745/goiania-esta-entre-as-cidades-brasileiras-com-maior-atratividade-para-imoveis-de-alto-padrao.jpeg"
+  },
+  {
+   "title": "Brasília recebe nesta terça-feira a segunda edição do Conexão CBIC",
+   "url": "https://cbic.org.br/brasilia-recebe-nesta-terca-feira-a-segunda-edicao-do-conexao-cbic/",
+   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
+   "date": "2026-11-30T20:00:54Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://cbic.org.br/wp-content/uploads/2026/11/wide-23.png"
+  },
+  {
+   "title": "Artista goiano Gerson Fogaça inaugura exposição individual em Córdoba, na Argentina",
+   "url": "https://www.jornalopcao.com.br/ultimas-noticias/artista-goiano-gerson-fogaca-inaugura-exposicao-individual-em-cordoba-na-argentina-901160/",
+   "source": "Jornal Opção",
+   "date": "2026-11-30T19:48:23Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/30174918/1796060956-whatsapp-image-2026-11-30-at-14-13-32.webp"
+  },
+  {
+   "title": "Alta dos juros faz disparar devolução de imóveis na planta e abre oportunidades",
+   "url": "https://www.cbngoiania.com.br/tarde-cbn/voce-investe/alta-dos-juros-faz-disparar-devoluc-o-de-imoveis-na-planta-e-abre-oportunidades-1.3486532",
+   "source": "CBN Goiânia",
+   "date": "2026-11-30T19:41:18Z",
+   "cat": "financiamento",
+   "local": true,
+   "img": "https://www.cbngoiania.com.br/image/policy:1.3328681:1790787296/image.jpg?f=3x2"
+  },
+  {
+   "title": "Decoração de natalina é inaugurada na Goiânia 2",
+   "url": "https://arenadenoticias.com.br/noticia/187687/decoracao-de-natalina-e-inaugurada-na-goiania-2",
+   "source": "Arena de Notícias",
+   "date": "2026-11-30T19:30:33Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://arenadenoticias.com.br/images/noticias/187687/cc7174b3fbe6576b547c2078a6d18c8d.webp"
+  },
+  {
+   "title": "Goiânia começa a oferecer Wi-Fi gratuito em praças; veja onde acessar",
+   "url": "https://diariodegoias.com.br/goiania-comeca-a-oferecer-wi-fi-gratuito-em-pracas-veja-onde-acessar/556180/",
+   "source": "Diário de Goiás",
+   "date": "2026-11-30T19:30:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/11/30174703/praca-do-trabalhador-e-praca-universitaria-sao-os-primeiros-espacos-de-goiania-a-receber-rede-publica-de-wi-fi-gratuito.webp"
+  },
+  {
+   "title": "Obras de saneamento devem beneficiar mais de 90 mil moradores das regiões Oeste e Sudoeste de Goiânia",
+   "url": "https://www.jornalopcao.com.br/ultimas-noticias/obras-de-saneamento-devem-beneficiar-mais-de-90-mil-moradores-das-regioes-oeste-e-sudoeste-de-goiania-901138/",
+   "source": "Jornal Opção",
+   "date": "2026-11-30T15:53:52Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/14113411/1794656049-saneago.webp"
+  },
+  {
+   "title": "Da indústria farmacêutica à construção civil: expansão do DAIA contempla sete segmentos econômicos",
+   "url": "https://www.jornalopcao.com.br/ultimas-noticias/da-industria-farmaceutica-a-construcao-civil-expansao-do-daia-contempla-sete-segmentos-economicos-901128/",
+   "source": "Jornal Opção",
+   "date": "2026-11-30T15:49:43Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2024/01/WhatsApp-Image-2024-01-11-at-11.00.091.jpeg"
+  },
+  {
+   "title": "Avenida T-63 em Goiânia receberá faixa prioritária e novos ônibus",
+   "url": "https://jornalmetropolitan.com.br/t63-goiania-faixa-prioritaria-onibus/",
+   "source": "Jornal Metropolitan",
+   "date": "2026-11-30T15:49:33Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/11/avenida-t-63-em-goiania-recebera-faixa-prioritaria-e-nov-1796053486503-780x470.jpg"
+  },
+  {
+   "title": "Cronograma de obras do novo Hugo deve ser mantido mesmo em caso de judicialização, afirma PGE",
+   "url": "https://www.jornalopcao.com.br/justica/cronograma-de-obras-do-novo-hugo-deve-ser-mantido-mesmo-em-caso-de-judicializacao-afirma-pge-901083/",
+   "source": "Jornal Opção",
+   "date": "2026-11-30T14:47:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/30143104/1796049063-image-2.webp"
+  },
+  {
+   "title": "Mercado imobiliário alia tecnologia e conversão de negócios",
+   "url": "https://portaldoval.com.br/noticia/27023/mercado-imobiliario-alia-tecnologia-e-conversao-de-negocios",
+   "source": "Portal do Val",
+   "date": "2026-11-30T14:05:05Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://str1.lnmimg.net/img/2026/09/30/66a6295ca95680cd337c721250fb8cec.webp?w=700&h=393"
+  },
+  {
+   "title": "Goiânia atrai profissionais de diferentes áreas que buscam recomeçar a carreira no mercado imobiliário",
+   "url": "https://ojornalismo.com.br/noticia/220738/goiania-atrai-profissionais-de-diferentes-areas-que-buscam-recomecar-a-carreira-no-mercado-imobiliario/",
+   "source": "ojornalismo",
+   "date": "2026-11-30T12:52:50Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://ojornalismo.com.br/wp-content/uploads/2026/11/1796036939-whatsapp-image-2026-11-30-at-08-07-55.webp"
+  },
+  {
+   "title": "Prefeitura inicia implantação de Wi-Fi gratuito em praças de Goiânia",
+   "url": "https://www.goiania.go.gov.br/agora/prefeitura-inicia-implantacao-de-wi-fi-gratuito-em-pracas-de-goiania",
+   "source": "Goiânia (Prefeitura)",
+   "date": "2026-11-30T12:08:05Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-08.01.17-e1796040533125.jpeg"
+  },
+  {
+   "title": "Goiânia atrai novos profissionais para o setor imobiliário impulsionada por alta nas vendas",
+   "url": "https://jornalmetropolitan.com.br/goiania-mercado-imobiliario-recomeco-carreira/",
+   "source": "Jornal Metropolitan",
+   "date": "2026-11-30T11:44:37Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/11/goiania-atrai-novos-profissionais-para-o-setor-imobiliar-1796039045891-780x470.webp"
+  },
+  {
+   "title": "Goiânia se torna destino de profissionais que buscam recomeçar a carreira no mercado imobiliário",
+   "url": "https://www.jornalopcao.com.br/ultimas-noticias/goiania-se-torna-destino-de-profissionais-que-buscam-recomecar-a-carreira-no-mercado-imobiliario-901032/",
+   "source": "Jornal Opção",
+   "date": "2026-11-30T11:38:00Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/30110900/1796036939-whatsapp-image-2026-11-30-at-08-07-55.webp"
+  },
   {
    "title": "Construtoras paraenses somam contratos de mais de 500 milhões de reais em Goiás",
    "url": "https://estadodoparaonline.com/construtoras-paraenses-somam-contratos-de-mais-de-500-milhoes-de-reais-em-goias/",
@@ -18,15 +153,6 @@
    "cat": "regras",
    "local": true,
    "img": "https://aredacao.com.br/wp-content/uploads/2026/07/aparecidaGOIANIA-300x169.jpg"
-  },
-  {
-   "title": "Daniela Arbex fala sobre saúde mental, próxima obra, mineração e desafios de humanizar o jornalismo",
-   "url": "https://www.jornalopcao.com.br/literatura/daniela-arbex-fala-sobre-saude-mental-proxima-obra-mineracao-e-desafios-de-humanizar-o-jornalismo-901028/",
-   "source": "Jornal Opção",
-   "date": "2026-11-29T21:00:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/29151611/1795965369-whatsapp-image-2026-11-29-at-12-15-30.webp"
   },
   {
    "title": "Prefeitura de Goiânia planeja investir bilhão em drenagem urbana",
@@ -119,6 +245,15 @@
    "img": "https://www.bloomberglinea.com/resizer/v2/ZU4IXXKOIRBQTPH3NIR2LWOLDM.jpeg?auth=e65ee6589dd1e4e4d825eb0e8a3336fc7d78b24643e78ec9360884e5f492fb4f&width=1200&height=630&quality=80&smart=true"
   },
   {
+   "title": "Contribuintes de Aparecida têm até esta segunda (30) para aderir ao Refis e aproveitar o ITBI reduzido",
+   "url": "https://aparecida.go.gov.br/contribuintes-de-aparecida-tem-ate-esta-segunda-30-para-aderir-ao-refis-e-aproveitar-o-itbi-reduzido",
+   "source": "Prefeitura de Aparecida de Goiânia",
+   "date": "2026-11-29T08:00:00Z",
+   "cat": "regras",
+   "local": true,
+   "img": "https://aparecida.go.gov.br/wp-content/uploads/2026/11/whatsapp-image-2026-11-24-at-09-38-37.jpeg"
+  },
+  {
    "title": "Mercado Aberto da Avenida Paranaíba será transformado em praça em Goiânia",
    "url": "https://revistazelo.com.br/mercado-aberto-da-avenida-paranaiba-sera-transformado-em-praca-em-goiania/",
    "source": "Zelo - Portal de Noticias",
@@ -126,15 +261,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://revistazelo.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-10.37.27-1.jpeg"
-  },
-  {
-   "title": "Um círculo que se fechou: Hemingway. Mas e se a obra disser mais do que percebe a crítica? (parte II)",
-   "url": "https://www.jornalopcao.com.br/opcao-cultural/um-circulo-que-se-fechou-hemingway-mas-e-se-a-obra-disser-mais-do-que-percebe-a-critica-parte-ii-899667/",
-   "source": "Jornal Opção",
-   "date": "2026-11-29T00:00:19Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/19030225/1795057343-hemingway-tres-fotos-da-capa-de-o-sol-tambem-se-levanta1300.webp"
   },
   {
    "title": "Perspectiva adversa não impede expansão de novos negócios em Goiás",
@@ -206,8 +332,7 @@
    "date": "2026-11-28T08:56:37Z",
    "cat": "cidade",
    "local": true,
-   "img": "",
-   "img_tried": true
+   "img": "https://onzedemaio.com.br/wp-content/uploads/2026/11/Mabel-no-mercado-aberto-da-avenida-paranaiba-conversa-com-moradora.jpeg"
   },
   {
    "title": "Reforma tributária muda dinâmica do mercado imobiliário, pode pressionar margens e encarecer imóveis",
@@ -315,7 +440,8 @@
    "date": "2026-11-27T18:08:01Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Black Friday chega ao mercado imobiliário com um ano de condomínio e ITU grátis",
@@ -563,15 +689,6 @@
    "img": "https://cdn.jornalopcao.com.br/assets/2026/11/26213916/1795729155-image.webp"
   },
   {
-   "title": "Consumidora que adquiriu consórcio achando ser financiamento imobiliário deve ser indenizada",
-   "url": "https://www.tjmg.jus.br/portal-tjmg/noticias/consumidora-que-adquiriu-consorcio-achando-ser-financiamento-imobiliario-deve-ser-indenizada.htm",
-   "source": "Portal TJMG",
-   "date": "2026-11-26T21:38:07Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://www.tjmg.jus.br/data/files/E8/13/52/D3/1BDAE910DDBE79E99128CCA8/des%20casa.png"
-  },
-  {
    "title": "Reviravolta no caso Vitória: cadela não foi jogada de viaduto em Anápolis",
    "url": "https://www.maisgoias.com.br/cidades/anapolis/policia-conclui-que-cadela-que-morreu-apos-cair-de-viaduto-em-anapolis-saltou-sozinha/",
    "source": "Mais Goiás",
@@ -579,6 +696,15 @@
    "cat": "cidade",
    "local": true,
    "img": ""
+  },
+  {
+   "title": "Consumidora que adquiriu consórcio achando ser financiamento imobiliário deve ser indenizada",
+   "url": "https://www.tjmg.jus.br/portal-tjmg/noticias/consumidora-que-adquiriu-consorcio-achando-ser-financiamento-imobiliario-deve-ser-indenizada.htm",
+   "source": "Portal TJMG",
+   "date": "2026-11-26T21:05:24Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://www.tjmg.jus.br/data/files/E8/13/52/D3/1BDAE910DDBE79E99128CCA8/des%20casa.png"
   },
   {
    "title": "Grupo goiano participa de projeto de revitalização do centro de Belo Horizonte",
@@ -632,7 +758,8 @@
    "date": "2026-11-26T19:17:02Z",
    "cat": "regras",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Prefeitura de Goiânia monta operação especial de trânsito para clássico",
@@ -666,7 +793,7 @@
    "title": "Prefeitura quer regularizar cadastro de 81 mil imóveis",
    "url": "https://www.sjc.sp.gov.br/noticias/2026/novembro/26/prefeitura-quer-regularizar-cadastro-de-81-mil-imoveis/",
    "source": "Prefeitura de São José dos Campos",
-   "date": "2026-11-26T16:41:00Z",
+   "date": "2026-11-26T16:41:53Z",
    "cat": "mercado",
    "local": false,
    "img": "https://www.sjc.sp.gov.br/media/mkemc1eu/img_9757_claudio_vieira.jpg?width=940&height=627&v=1dd7dac0025b120"
@@ -992,8 +1119,8 @@
   },
   {
    "title": "Black Friday movimenta mercado imobiliário de Goiânia com condições especiais na compra de imóveis",
-   "url": "https://gazetadasemana.com.br/noticia/310125/black-friday-movimenta-mercado-imobiliario-de-goiania-com-condicoes-especiais-na-compra-de-imoveis",
-   "source": "Gazeta da Semana",
+   "url": "https://portal.saladanoticia.com.br/noticia/82462/black-friday-movimenta-mercado-imobiliario-de-goiania-com-condicoes-especiais-na-compra-de-imoveis",
+   "source": "Sala da Notícia",
    "date": "2026-11-25T10:04:32Z",
    "cat": "mercado",
    "local": true,
@@ -1235,134 +1362,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://sdnews.com.br/imagem-social/posts/2026/11/17727_goiania-obras-de-novo-trecho-do-brt-norte-sul-comecam-com-investimento-de-rs-92-milhoes-c935083c.jpeg.jpg?v=og4-1795529124-l0"
-  },
-  {
-   "title": "Holding e Operação Imobiliária: o que muda com a Reforma Tributária? | Podcast Conexão Fiscal com Jefferson Valentin",
-   "url": "https://sinafresp.org.br/conteudo/11177/holding-e-operacao-imobiliaria-o-que-muda-com-a-reforma-tributaria-podcast-conexao-fiscal-com-jefferson-valentin",
-   "source": "sinafresp",
-   "date": "2026-11-24T13:53:00Z",
-   "cat": "regras",
-   "local": false,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Mercado imobiliário cresce pouco e estoque de imóveis avança 11,3%",
-   "url": "https://paraibabusiness.com.br/mercado-imobiliario-cresce-pouco-e-estoque-de-imoveis-avanca-113/",
-   "source": "Paraíba Business",
-   "date": "2026-11-24T13:51:50Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://paraibabusiness.com.br/atual/wp-content/uploads/2026/11/40dea815858feb2539b962238503735b.webp"
-  },
-  {
-   "title": "Juros ampliam custo de imóveis e exigem planejamento",
-   "url": "https://portaldoval.com.br/noticia/26805/juros-ampliam-custo-de-imoveis-e-exigem-planejamento",
-   "source": "Portal do Val",
-   "date": "2026-11-24T13:24:53Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Contribuintes de Aparecida têm até segunda-feira (30) para aproveitar descontos do Refis e do ITBI",
-   "url": "https://aparecida.go.gov.br/contribuintes-de-aparecida-tem-ate-segunda-feira-30-para-aproveitar-descontos-do-refis-e-do-itbi",
-   "source": "Prefeitura de Aparecida de Goiânia",
-   "date": "2026-11-24T12:57:43Z",
-   "cat": "regras",
-   "local": true,
-   "img": "https://aparecida.go.gov.br/wp-content/uploads/2026/11/whatsapp-image-2026-11-24-at-09-38-42.jpeg"
-  },
-  {
-   "title": "Mercado imobiliário de Hidrolândia cresce e lidera ranking em 2026",
-   "url": "https://tribunadoplanalto.com.br/mercado-imobiliario-de-hidrolandia-cresce-e-lidera-ranking-em-2026/",
-   "source": "Tribuna do Planalto",
-   "date": "2026-11-24T12:16:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://cdn.tribunadoplanalto.com.br/2026/11/24121609/Mercado-imobiliario-de-Hidrolandia-cresce-e-lidera-ranking-em-2026.jpeg"
-  },
-  {
-   "title": "Governo de Goiás discute estratégias para transformar imóveis estaduais ociosos em investimentos",
-   "url": "https://blogantoniocarlos.com.br/governo-de-goias-discute-estrategias-para-transformar-imoveis-estaduais-ociosos-em-investimentos/",
-   "source": "Blog Antônio Carlos",
-   "date": "2026-11-24T12:15:42Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://blogantoniocarlos.com.br/wp-content/uploads/2026/11/SEAD_REUNIAO_DE_TRABALHO_DO_FUNDO_DE_INVESTIMETNO_IMOBILIARIO_POR_ANDRE_SADDI.jpeg"
-  },
-  {
-   "title": "Novo trecho do BRT Norte-Sul em Goiânia terá oito estações e trincheira; veja detalhes",
-   "url": "https://opopular.com.br/cidades/novo-trecho-do-brt-norte-sul-em-goiania-tera-oito-estac-es-e-trincheira-veja-detalhes-1.3484101",
-   "source": "O Popular",
-   "date": "2026-11-24T10:32:36Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://opopular.com.br/image/policy:1.3484103:1795515957/image.jpg"
-  },
-  {
-   "title": "Realizada primeira reunião do Fundo de Investimento Imobiliário",
-   "url": "https://agencia.go.gov.br/governo-discute-estrategias-para-transformar-imoveis-estaduais-ociosos-em-investimentos/",
-   "source": "Agência Goiás de Notícias",
-   "date": "2026-11-24T10:20:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://agencia.go.gov.br/wp-content/uploads/2026/11/SEAD_REUNIAO_DE_TRABALHO_DO_FUNDO_DE_INVESTIMETNO_IMOBILIARIO_POR_ANDRE_SADDI.jpeg"
-  },
-  {
-   "title": "Contorno de Goiânia: o Estado não pode seguir duas rotas para a mesma obra",
-   "url": "https://www.cnnbrasil.com.br/infra/contorno-de-goiania-o-estado-nao-pode-seguir-duas-rotas-para-a-mesma-obra/",
-   "source": "CNN Brasil",
-   "date": "2026-11-24T10:00:54Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/24476_A4CFD1CB7CE87AC0-3.jpg?w=1200&h=630&crop=1"
-  },
-  {
-   "title": "Trânsito de Goiânia já matou ao menos 184 pessoas este ano",
-   "url": "https://opopular.com.br/cidades/transito-de-goiania-ja-matou-ao-menos-184-pessoas-este-ano-1.3484040",
-   "source": "O Popular",
-   "date": "2026-11-24T01:01:42Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://opopular.com.br/image/policy:1.3484042:1795481546/image.jpg"
-  },
-  {
-   "title": "Editora UFG lança coleção de obras completas de Carmo Bernardes em Goiânia",
-   "url": "https://aredacao.com.br/editora-ufg-lanca-colecao-de-obras-completas-de-carmo-bernardes-em-goiania/",
-   "source": "A Redação",
-   "date": "2026-11-23T23:40:01Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://aredacao.com.br/wp-content/uploads/2026/11/unnamed-1-300x180.png"
-  },
-  {
-   "title": "Fundo imobiliário de Goiás mira primeiros investimentos privados até junho de 2027",
-   "url": "https://www.jornalopcao.com.br/ultimas-noticias/fundo-imobiliario-de-goias-mira-primeiros-investimentos-privados-ate-junho-de-2027-899377/",
-   "source": "Jornal Opção",
-   "date": "2026-11-23T23:00:29Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/23225911/1795474750-whatsapp-image-2026-11-23-at-18-16-09.webp"
-  },
-  {
-   "title": "Anápolis inaugura espaço para acolher idosos em situação de vulnerabilidade social",
-   "url": "https://www.jornalopcao.com.br/ultimas-noticias/anapolis-inaugura-espaco-para-acolher-idosos-em-situacao-de-vulnerabilidade-social-899342/",
-   "source": "Jornal Opção",
-   "date": "2026-11-23T22:59:21Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/23205211/1795467130-whatsapp-image-2026-11-23-at-17-45-24.webp"
-  },
-  {
-   "title": "Fundo de Investimento Imobiliário de Goiás busca movimentar bilhões",
-   "url": "https://www.diariogoianiense.com.br/noticia/fundo-de-investimento-imobiliario-de-goias-busca-movimentar-bilhoes",
-   "source": "Diário Goianiense",
-   "date": "2026-11-23T22:58:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://www.diariogoianiense.com.br/uploads/images/2026/11/goias-pode-movimentar-r-12-3-bilhoes-com-imoveis-publicos-e-gerar-ate-r-1-8-bilhao-em-receitas1795474915.jpg"
   }
  ]
 }
