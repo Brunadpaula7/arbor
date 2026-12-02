@@ -1,6 +1,231 @@
 {
- "updated": "2026-11-30T21:56:46Z",
+ "updated": "2026-12-02T06:31:48Z",
  "items": [
+  {
+   "title": "Como os cavalos de elite moldam a moda e o mercado imobiliário em Goiás",
+   "url": "https://gazetadasemana.com.br/noticia/311394/como-os-cavalos-de-elite-moldam-a-moda-e-o-mercado-imobiliario-em-goias",
+   "source": "Gazeta da Semana",
+   "date": "2026-12-02T04:30:25Z",
+   "cat": "mercado",
+   "local": true,
+   "img": ""
+  },
+  {
+   "title": "Conexão CBIC: segmentos apostam em futuro com industrialização, formação e atração de mão de obra",
+   "url": "https://cbic.org.br/conexao-cbic-segmentos-apostam-em-futuro-com-industrializacao-formacao-e-atracao-de-mao-de-obra/",
+   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
+   "date": "2026-12-01T23:17:46Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://cbic.org.br/wp-content/uploads/2026/12/55684717201b121f78795k-e1796166525330.jpg"
+  },
+  {
+   "title": "Feirão de empregos em Goiânia oferece mais de 3,1 mil vagas na construção civil, comércio e jovem aprendiz",
+   "url": "https://tribunadoplanalto.com.br/feirao-empregos-goiania-3-mil-vagas-construcao-civil-comercio-aprendiz/",
+   "source": "Tribuna do Planalto",
+   "date": "2026-12-01T21:58:00Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://cdn.tribunadoplanalto.com.br/2026/12/01215152/FEIRAO-DE-EMPREGO-4.jpeg"
+  },
+  {
+   "title": "Zé Felipe alugou casa no mesmo condomínio de Virginia Fonseca e explica volta de Miami",
+   "url": "https://www.tupi.fm/sentinelas/ze-felipe-alugou-casa-no-mesmo-condominio-de-virginia-fonseca-e-explica-volta-de-miami/",
+   "source": "Super Rádio Tupi",
+   "date": "2026-12-01T21:34:25Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://www.tupi.fm/wp-content/uploads/2026/12/cab84c3f6969458488b02f751a553251-1000x600.jpg"
+  },
+  {
+   "title": "Obras de drenagem e BRT Norte-Sul vão custar R$ 92,4 milhões e devem durar dois anos em Goiânia",
+   "url": "https://www.gynnoticias.com.br/cidades/obras-de-drenagem-e-brt-norte-sul-vao-custar-r-924-milhoes-e-devem-durar-dois-anos-em-goiania/6179",
+   "source": "GYN Noticias",
+   "date": "2026-12-01T20:20:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": ""
+  },
+  {
+   "title": "FGTS reduz entrada e parcelas do imóvel financiado",
+   "url": "https://terrabrasilnoticias.com/2026/12/fgts-reduz-entrada-e-parcelas-do-imovel-financiado/",
+   "source": "Terra Brasil Notícias",
+   "date": "2026-12-01T20:00:55Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://terrabrasilnoticias.com/wp-content/uploads/2026/12/foto-noticia-3.jpg"
+  },
+  {
+   "title": "Mulheres conseguem na Justiça reserva de moradias em Goiás após serem desclassificadas",
+   "url": "https://www.gynnoticias.com.br/juridico/mulheres-conseguem-na-justica-reserva-de-moradias-em-goias-apos-serem-desclassificadas/6175",
+   "source": "GYN Noticias",
+   "date": "2026-12-01T19:42:00Z",
+   "cat": "mercado",
+   "local": true,
+   "img": ""
+  },
+  {
+   "title": "Goiânia terá drenagem ampliada e mais 4,8 km de BRT na Região Sul",
+   "url": "https://diariodegoias.com.br/goiania-tera-drenagem-ampliada-e-mais-48-km-de-brt-na-regiao-sul/556298/",
+   "source": "Diário de Goiás",
+   "date": "2026-12-01T19:30:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/01181140/o-prefeito-sandro-mabel-lancou-nesta-terca-feira-1o-as-obras-de-drenagem-e-a-nova-etapa-do-brt-norte-sul-na-regiao-sul-de-goiania.webp"
+  },
+  {
+   "title": "Mabel anuncia investimento de R$ 92,4 milhões em drenagem e nova etapa do BRT na Região Sul de Goiânia",
+   "url": "https://www.jornalopcao.com.br/goiania/mabel-anuncia-investimento-de-r-924-milhoes-em-drenagem-e-nova-etapa-do-brt-na-regiao-sul-de-goiania-901467/",
+   "source": "Jornal Opção",
+   "date": "2026-12-01T18:21:13Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/01181947/1796149186-whatsapp-image-2026-12-01-at-11-18-25.webp"
+  },
+  {
+   "title": "Trecho 1 do BRT Norte-Sul terá obras de drenagem entre Goiânia e Aparecida",
+   "url": "https://www.cbngoiania.com.br/tarde-cbn/trecho-1-do-brt-norte-sul-tera-obras-de-drenagem-entre-goiania-e-aparecida-1.3486917",
+   "source": "CBN Goiânia",
+   "date": "2026-12-01T18:11:54Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.cbngoiania.com.br/image/policy:1.3468226:1796148462/image.jpg?f=3x2"
+  },
+  {
+   "title": "Uniube investe em prédio histórico na Avenida Goiás para trazer 3 mil alunos ao Centro de Goiânia em 2027",
+   "url": "https://jornalmetropolitan.com.br/uniube-centro-de-goiania/",
+   "source": "Jornal Metropolitan",
+   "date": "2026-12-01T18:00:20Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/uniube-investe-em-predio-historico-na-avenida-goias-para-1796147847546-780x470.jpg"
+  },
+  {
+   "title": "Obras do BRT Norte-Sul terão R$ 92,5 milhões e vão incluir combate a alagamentos em Goiânia",
+   "url": "https://www.maisgoias.com.br/cidades/goiania/obras-do-brt-norte-sul-terao-r-925-milhoes-e-vao-incluir-combate-a-alagamentos-em-goiania/",
+   "source": "Mais Goiás",
+   "date": "2026-12-01T17:52:04Z",
+   "cat": "cidade",
+   "local": true,
+   "img": ""
+  },
+  {
+   "title": "Expresso 360 | Prêmio Top Imobiliário 2026 reconhece empresas, profissionais e iniciativas que impulsionam o mercado imobiliário goiano",
+   "url": "https://expresso360.com.br/premio-top-imobiliario-2026-reconhece-empresas-profissionais-e-iniciativas-que-impulsionam-o-mercado-imobiliario-goiano/",
+   "source": "Expresso 360 |",
+   "date": "2026-12-01T17:29:00Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://expresso360.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-18-at-15.36.082-1024x810.jpeg"
+  },
+  {
+   "title": "Como entrar no Minha Casa, Minha Vida e pagar parcela menor que o aluguel",
+   "url": "https://portal6.com.br/2026/12/01/como-entrar-no-minha-casa-minha-vida-e-pagar-parcela-menor-que-o-aluguel/",
+   "source": "Portal 6",
+   "date": "2026-12-01T16:50:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://portal6.com.br/wp-content/uploads/2026/10/842992-20261008-151223-a3c584.jpg"
+  },
+  {
+   "title": "Prefeito Sandro Mabel descarta início de obras na Avenida T-63 sem construtora qualificada",
+   "url": "https://radiobandeirantesgoiania.com.br/prefeito-sandro-mabel-descarta-inicio-de-obras-na-avenida-t-63-sem-construtora-qualificada/",
+   "source": "Rádio Bandeirantes Goiânia",
+   "date": "2026-12-01T15:52:50Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://radiobandeirantesgoiania.com.br/wp-content/uploads/2026/12/MABEL-PARTE-3-frame-at-3m40s.jpg"
+  },
+  {
+   "title": "Prefeitura de Goiânia deverá divulgar, anualmente, plano de execução de obras",
+   "url": "https://www.goiania.go.leg.br/sala-de-imprensa/TV-Camara/Direto-da-Camara/Direto-da-Camara_noticias/prefeitura-de-goiania-devera-divulgar-anualmente-plano-de-execucao-de-obras",
+   "source": "Câmara Municipal de Goiânia",
+   "date": "2026-12-01T15:37:37Z",
+   "cat": "cidade",
+   "local": true,
+   "img": ""
+  },
+  {
+   "title": "Sandro Mabel planeja homenagens ao ex-prefeito Nion Albernaz em grandes obras de Goiânia",
+   "url": "https://radiobandeirantesgoiania.com.br/sandro-mabel-planeja-homenagens-ao-ex-prefeito-nion-albernaz-em-grandes-obras-de-goiania/",
+   "source": "Rádio Bandeirantes Goiânia",
+   "date": "2026-12-01T15:32:33Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://radiobandeirantesgoiania.com.br/wp-content/uploads/2026/12/MABEL-PARTE-3-frame-at-5m29s-1.jpg"
+  },
+  {
+   "title": "Mabel lança obras para avançar com BRT Norte-Sul em Goiânia",
+   "url": "https://aredacao.com.br/mabel-lanca-obras-para-avancar-com-brt-norte-sul-em-goiania/",
+   "source": "A Redação",
+   "date": "2026-12-01T15:32:03Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://aredacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.14.17.jpeg"
+  },
+  {
+   "title": "Sandro Mabel inicia intervenções de drenagem e expansão do BRT na Região Sul de Goiânia",
+   "url": "https://jornalmetropolitan.com.br/sandro-mabel-lanca-obras-brt-norte-sul-drenagem-regiao-sul/",
+   "source": "Jornal Metropolitan",
+   "date": "2026-12-01T15:00:13Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/sandro-mabel-inicia-intervencoes-de-drenagem-e-expansao-1796137008100-780x470.jpg"
+  },
+  {
+   "title": "Prefeito Sandro Mabel promete revitalizar Centro de Goiânia com novo padrão de fachadas e demolição de imóveis abandonados",
+   "url": "https://radiobandeirantesgoiania.com.br/prefeito-sandro-mabel-promete-revitalizar-centro-de-goiania-com-novo-padrao-de-fachadas-e-demolicao-de-imoveis-abandonados/",
+   "source": "Rádio Bandeirantes Goiânia",
+   "date": "2026-12-01T13:49:14Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://radiobandeirantesgoiania.com.br/wp-content/uploads/2026/12/MABEL-PARTE-3-frame-at-6m6s.jpg"
+  },
+  {
+   "title": "Mabel lança obra de R$ 104 milhões do BRT Norte-Sul e prevê solução para problemas de drenagem em Goiânia",
+   "url": "https://ohoje.com/2026/12/01/mabel-lanca-obra-de-r-104-milhoes-do-brt-norte-sul-e-preve-solucao-para-problemas-de-drenagem-em-goiania/",
+   "source": "O Hoje",
+   "date": "2026-12-01T13:08:36Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://ohoje.com/wp-content/uploads/2026/12/Foto-de-Capa-26.webp"
+  },
+  {
+   "title": "BRT Norte-Sul: Mabel lança obras com drenagem ampliada na Região Sul de Goiânia",
+   "url": "https://onzedemaio.com.br/brt-norte-sul-mabel-lanca-obras-com-drenagem-ampliada-na-regiao-sul-de-goiania/",
+   "source": "Jornal Onze de Maio",
+   "date": "2026-12-01T12:24:38Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://onzedemaio.com.br/wp-content/uploads/2026/12/Mabel-lanca-obras-do-BRT-Norte-Sul.jpeg"
+  },
+  {
+   "title": "Itaú entra no Minha Casa, Minha Vida e passa a financiar imóveis usados da Faixa 3",
+   "url": "https://portas.com.br/noticias/itau-minha-casa-minha-vida-caixa-credito-imobiliario/",
+   "source": "Portas",
+   "date": "2026-12-01T09:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://uploads.portas.com.br/2026/11/social-modelo-corte-foto-portas-330974.jpg"
+  },
+  {
+   "title": "Cresce demanda por apartamentos ultracompactos para moradia e locação em Goiânia",
+   "url": "https://www.paulomelo.blog.br/2026/11/cresce-demanda-por-apartamentos.html",
+   "source": "Blog do PAULO MELO",
+   "date": "2026-11-30T21:25:00Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtWrKteyzbEsgMX868h5BsM8LCKMox2rnpUAhXYAGm5IOMOfu2HKBjWLOZ2gcPRPsTzRQzjDoyCC8e-lSRIyTwuZMMb_sAu3msHqCB1ziCyAtlqWCRvnJX6VYxY3e1W-H5Kw4Q3khoZvitxFsgnRzJGRrBK9jp56uWMtS_qA6brd7X5YzmY-TrIbZSV2RY/w1600/Decorado%20Ryokan%20Flamboyant%20(Cr%C3%A9ditos%20-%20Divulga%C3%A7%C3%A3o%20Sousa%20Andrade).jpg"
+  },
+  {
+   "title": "Brasília recebe nesta terça-feira a segunda edição do Conexão CBIC",
+   "url": "https://cbic.org.br/brasilia-recebe-nesta-terca-feira-a-segunda-edicao-do-conexao-cbic/",
+   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
+   "date": "2026-11-30T20:49:54Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://cbic.org.br/wp-content/uploads/2026/11/wide-23.png"
+  },
   {
    "title": "Goiânia está entre as cidades brasileiras com maior atratividade para imóveis de alto padrão",
    "url": "https://www.enquantoissoemgoias.com/noticia/4745/giro-por-goias/goiania-esta-entre-as-cidades-brasileiras-com-maior-atratividade-para-imoveis-de-alto-padrao.html",
@@ -9,15 +234,6 @@
    "cat": "mercado",
    "local": true,
    "img": "https://www.enquantoissoemgoias.com/arquivos/noticias/4745/goiania-esta-entre-as-cidades-brasileiras-com-maior-atratividade-para-imoveis-de-alto-padrao.jpeg"
-  },
-  {
-   "title": "Brasília recebe nesta terça-feira a segunda edição do Conexão CBIC",
-   "url": "https://cbic.org.br/brasilia-recebe-nesta-terca-feira-a-segunda-edicao-do-conexao-cbic/",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "date": "2026-11-30T20:00:54Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://cbic.org.br/wp-content/uploads/2026/11/wide-23.png"
   },
   {
    "title": "Artista goiano Gerson Fogaça inaugura exposição individual em Córdoba, na Argentina",
@@ -38,15 +254,6 @@
    "img": "https://www.cbngoiania.com.br/image/policy:1.3328681:1790787296/image.jpg?f=3x2"
   },
   {
-   "title": "Decoração de natalina é inaugurada na Goiânia 2",
-   "url": "https://arenadenoticias.com.br/noticia/187687/decoracao-de-natalina-e-inaugurada-na-goiania-2",
-   "source": "Arena de Notícias",
-   "date": "2026-11-30T19:30:33Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://arenadenoticias.com.br/images/noticias/187687/cc7174b3fbe6576b547c2078a6d18c8d.webp"
-  },
-  {
    "title": "Goiânia começa a oferecer Wi-Fi gratuito em praças; veja onde acessar",
    "url": "https://diariodegoias.com.br/goiania-comeca-a-oferecer-wi-fi-gratuito-em-pracas-veja-onde-acessar/556180/",
    "source": "Diário de Goiás",
@@ -56,22 +263,31 @@
    "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/11/30174703/praca-do-trabalhador-e-praca-universitaria-sao-os-primeiros-espacos-de-goiania-a-receber-rede-publica-de-wi-fi-gratuito.webp"
   },
   {
+   "title": "Decoração de natalina é inaugurada na Goiânia 2",
+   "url": "https://arenadenoticias.com.br/noticia/187687/decoracao-de-natalina-e-inaugurada-na-goiania-2",
+   "source": "Enquanto isso em Goias",
+   "date": "2026-11-30T19:29:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://arenadenoticias.com.br/images/noticias/187687/cc7174b3fbe6576b547c2078a6d18c8d.webp"
+  },
+  {
+   "title": "Centro de Goiânia concentra serviços, moradia e lazer em uma região caminhável",
+   "url": "https://revistakdea360.com.br/noticia/105681/centro-de-goiania-concentra-servicos-moradia-e-lazer-em-uma-regiao-caminhavel",
+   "source": "Portal Revista Kdea 360",
+   "date": "2026-11-30T17:45:11Z",
+   "cat": "mercado",
+   "local": true,
+   "img": ""
+  },
+  {
    "title": "Obras de saneamento devem beneficiar mais de 90 mil moradores das regiões Oeste e Sudoeste de Goiânia",
    "url": "https://www.jornalopcao.com.br/ultimas-noticias/obras-de-saneamento-devem-beneficiar-mais-de-90-mil-moradores-das-regioes-oeste-e-sudoeste-de-goiania-901138/",
    "source": "Jornal Opção",
-   "date": "2026-11-30T15:53:52Z",
+   "date": "2026-11-30T15:53:00Z",
    "cat": "cidade",
    "local": true,
    "img": "https://cdn.jornalopcao.com.br/assets/2026/11/14113411/1794656049-saneago.webp"
-  },
-  {
-   "title": "Da indústria farmacêutica à construção civil: expansão do DAIA contempla sete segmentos econômicos",
-   "url": "https://www.jornalopcao.com.br/ultimas-noticias/da-industria-farmaceutica-a-construcao-civil-expansao-do-daia-contempla-sete-segmentos-economicos-901128/",
-   "source": "Jornal Opção",
-   "date": "2026-11-30T15:49:43Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2024/01/WhatsApp-Image-2024-01-11-at-11.00.091.jpeg"
   },
   {
    "title": "Avenida T-63 em Goiânia receberá faixa prioritária e novos ônibus",
@@ -83,13 +299,13 @@
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/11/avenida-t-63-em-goiania-recebera-faixa-prioritaria-e-nov-1796053486503-780x470.jpg"
   },
   {
-   "title": "Cronograma de obras do novo Hugo deve ser mantido mesmo em caso de judicialização, afirma PGE",
-   "url": "https://www.jornalopcao.com.br/justica/cronograma-de-obras-do-novo-hugo-deve-ser-mantido-mesmo-em-caso-de-judicializacao-afirma-pge-901083/",
+   "title": "Da indústria farmacêutica à construção civil: expansão do DAIA contempla sete segmentos econômicos",
+   "url": "https://www.jornalopcao.com.br/ultimas-noticias/da-industria-farmaceutica-a-construcao-civil-expansao-do-daia-contempla-sete-segmentos-economicos-901128/",
    "source": "Jornal Opção",
-   "date": "2026-11-30T14:47:00Z",
-   "cat": "cidade",
+   "date": "2026-11-30T15:49:00Z",
+   "cat": "mercado",
    "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/30143104/1796049063-image-2.webp"
+   "img": "https://cdn.jornalopcao.com.br/assets/2024/01/WhatsApp-Image-2024-01-11-at-11.00.091.jpeg"
   },
   {
    "title": "Mercado imobiliário alia tecnologia e conversão de negócios",
@@ -254,15 +470,6 @@
    "img": "https://aparecida.go.gov.br/wp-content/uploads/2026/11/whatsapp-image-2026-11-24-at-09-38-37.jpeg"
   },
   {
-   "title": "Mercado Aberto da Avenida Paranaíba será transformado em praça em Goiânia",
-   "url": "https://revistazelo.com.br/mercado-aberto-da-avenida-paranaiba-sera-transformado-em-praca-em-goiania/",
-   "source": "Zelo - Portal de Noticias",
-   "date": "2026-11-29T01:30:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://revistazelo.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-10.37.27-1.jpeg"
-  },
-  {
    "title": "Perspectiva adversa não impede expansão de novos negócios em Goiás",
    "url": "https://opopular.com.br/economia/perspectiva-adversa-n-o-impede-expans-o-de-novos-negocios-em-goias-1.3485830",
    "source": "O Popular",
@@ -386,7 +593,8 @@
    "date": "2026-11-27T19:56:09Z",
    "cat": "lancamentos",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Cálculo de ITBI deve considerar valor pago pelo contribuinte na compra",
@@ -513,7 +721,8 @@
    "date": "2026-11-27T14:37:00Z",
    "cat": "regras",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Governador vistoria obra de rodovia e entrega sede da PM em Abadia de Goiás – Agência Brasil Central",
@@ -586,6 +795,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://cdn.gazetaculturismo.com.br/wp-content/uploads/2026/11/mercado-aberto-de-goiania-dara-lugar-a-uma-praca-veja-o-que-muda-no-centro-da-capital.webp"
+  },
+  {
+   "title": "Mercado Aberto da Avenida Paranaíba será transformado em praça em Goiânia",
+   "url": "https://revistazelo.com.br/mercado-aberto-da-avenida-paranaiba-sera-transformado-em-praca-em-goiania/",
+   "source": "Notícia Toda Hora",
+   "date": "2026-11-27T13:43:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://revistazelo.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-10.37.27-1.jpeg"
   },
   {
    "title": "Goiânia transformará Mercado Aberto em praça pública com previsão para 2027",
@@ -671,13 +889,12 @@
   },
   {
    "title": "Caixa oferece imóveis com até 90% de desconto na Blue Friday, que vai até 27 de novembro",
-   "url": "https://fdr.com.br/2026/11/26/caixa-oferece-imoveis-com-ate-90-de-desconto-na-blue-friday/",
+   "url": "https://fdr.com.br/financas/bancos/caixa-oferece-imoveis-com-ate-90-de-desconto-na-blue-friday/",
    "source": "FDR - Terra",
    "date": "2026-11-27T00:00:19Z",
    "cat": "financiamento",
    "local": false,
-   "img": "",
-   "img_tried": true
+   "img": ""
   },
   {
    "title": "Cine Santa Maria, uma sessão de quase 90 anos: o primeiro prédio de apartamentos de Goiânia é mais um art déco que apodrece no Centro da capital",
@@ -1016,16 +1233,6 @@
    "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2025binary_LYNXMPEL7J0GQ-BASEIMAGE.jpg?w=800&h=533&crop=1"
   },
   {
-   "title": "Centro de Goiânia concentra serviços, moradia e lazer em uma região caminhável",
-   "url": "https://www.jornaltribuna.com.br/2026/11/centro-de-goiania-concentra-servicos-moradia-e-lazer-em-uma-regiao-caminhavel",
-   "source": "Jornaltribuna",
-   "date": "2026-11-25T18:38:11Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "",
-   "img_tried": true
-  },
-  {
    "title": "Transparência: Painel do ITBI permite consultar valores de imóveis e baixar dados em Excel",
    "url": "https://www.vitoria.es.gov.br/noticia/transparencia-painel-do-itbi-permite-consultar-valores-de-imoveis-e-baixar-dados-em-excel-57832",
    "source": "Prefeitura de Vitória",
@@ -1119,8 +1326,8 @@
   },
   {
    "title": "Black Friday movimenta mercado imobiliário de Goiânia com condições especiais na compra de imóveis",
-   "url": "https://portal.saladanoticia.com.br/noticia/82462/black-friday-movimenta-mercado-imobiliario-de-goiania-com-condicoes-especiais-na-compra-de-imoveis",
-   "source": "Sala da Notícia",
+   "url": "https://gazetadasemana.com.br/noticia/310125/black-friday-movimenta-mercado-imobiliario-de-goiania-com-condicoes-especiais-na-compra-de-imoveis",
+   "source": "Gazeta da Semana",
    "date": "2026-11-25T10:04:32Z",
    "cat": "mercado",
    "local": true,
@@ -1152,216 +1359,6 @@
    "cat": "lancamentos",
    "local": true,
    "img": "https://www.jornalhoraextra.com.br/wp-content/uploads/2026/11/MCMV-ag-Brasil.jpg"
-  },
-  {
-   "title": "Itaú passa a oferecer financiamentos imobiliários pelo Minha Casa, Minha Vida",
-   "url": "https://timesbrasil.com.br/empresas-e-negocios/itau-passa-a-oferecer-financiamentos-imobiliarios-pelo-minha-casa-minha-vida/",
-   "source": "Times Brasil | CNBC",
-   "date": "2026-11-24T23:11:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/08/707eba97-19a-e1785891815940.webp"
-  },
-  {
-   "title": "VÍDEOS: últimas notícias sobre trânsito em Goiás",
-   "url": "https://g1.globo.com/go/goias/edicao/2020/09/29/videos-ultimas-noticias-sobre-transito-em-goias.ghtml",
-   "source": "G1",
-   "date": "2026-11-24T22:58:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Prefeito de Goiânia visita pontos críticos atingidos por temporal na capital e anuncia obras na saúde e trânsito",
-   "url": "https://www.cbngoiania.com.br/tarde-cbn/prefeito-de-goiania-visita-pontos-criticos-atingidos-por-temporal-na-capital-e-anuncia-obras-na-saude-e-transito-1.3484452",
-   "source": "CBN Goiânia",
-   "date": "2026-11-24T22:55:39Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.cbngoiania.com.br/image/policy:1.3192449:1795560752/image.jpg?f=3x2"
-  },
-  {
-   "title": "Obras de novo trecho do BRT , em Goiânia, começam com investimento de R$ 92 milhões",
-   "url": "https://uniaobrasil.org.br/obras-de-novo-trecho-do-brt-em-goiania-comecam-com-investimento-de-r-92-milhoes/",
-   "source": "União Brasil",
-   "date": "2026-11-24T21:57:16Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://uniaobrasil.org.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-23-at-18.00.19.jpeg"
-  },
-  {
-   "title": "Santa Casa de Anápolis inaugura ressonância magnética de R$ 5 milhões viabilizada por Vanderlan",
-   "url": "https://diariodegoias.com.br/santa-casa-de-anapolis-inaugura-ressonancia-magnetica-de-r-5-milhoes-viabilizada-por-vanderlan/555527/",
-   "source": "Diário de Goiás",
-   "date": "2026-11-24T21:34:41Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/11/24213311/santa-casa-de-anapolis-inaugura-ressonancia-magnetica-de-r-5-milhoes-viabilizada-por-vanderlan.webp"
-  },
-  {
-   "title": "Obras do BRT Norte-Sul são retomadas em Goiânia após acordo; veja trechos",
-   "url": "https://portalgo020.com.br/2026/11/obras-do-brt-norte-sul-sao-retomadas-em-goiania-apos-acordo-veja-trechos.html",
-   "source": "Portal GO 020",
-   "date": "2026-11-24T21:19:17Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://portalgo020.com.br/wp-content/uploads/2026/11/AVENIDA-BRT-NORTE-SUL.jpeg"
-  },
-  {
-   "title": "Prefeitura de Cáceres esclarece atualização imobiliária e mudanças no cálculo do IPTU",
-   "url": "https://www.caceres.mt.gov.br/Noticias/Prefeitura-de-caceres-esclarece-atualizacao-imobiliaria-e-mudancas-no-calculo-do-iptu-11434/",
-   "source": "Prefeitura Municipal de Cáceres",
-   "date": "2026-11-24T21:10:22Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://www.caceres.mt.gov.br/fotos_bancoimagens/16109.jpg"
-  },
-  {
-   "title": "CBIC apresenta demandas da construção à Vice-Presidência da República",
-   "url": "https://cbic.org.br/cbic-apresenta-demandas-da-construcao-a-vice-presidencia-da-republica/",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "date": "2026-11-24T21:02:13Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://cbic.org.br/wp-content/uploads/2026/11/whatsapp-image-2026-11-24-at-52134-pm.jpeg"
-  },
-  {
-   "title": "CBIC é admitida como amicus curiae em julgamentos do STJ sobre distrato imobiliário",
-   "url": "https://cbic.org.br/cbic-e-admitida-como-amicus-curiae-em-julgamentos-do-stj-sobre-distrato-imobiliario/",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "date": "2026-11-24T20:47:09Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://cbic.org.br/wp-content/uploads/2021/03/stj.jpeg"
-  },
-  {
-   "title": "Goiânia em números: população, economia e desenvolvimento urbano da capital de Goiás",
-   "url": "https://folhadegoias.info/goiania-indicadores-populacao-area-ibge.html",
-   "source": "Folha de Goiás",
-   "date": "2026-11-24T20:31:17Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://folhadegoias.info/wp-content/uploads/2026/11/indicadores-goiania.jpg"
-  },
-  {
-   "title": "Câmara aprova pacote fiscal que pode impactar juros e crédito imobiliário",
-   "url": "https://www.gynnoticias.com.br/politica/camara-aprova-pacote-fiscal-que-pode-impactar-juros-e-credito-imobiliario/6004",
-   "source": "GYN Noticias",
-   "date": "2026-11-24T20:22:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Mabel retoma agenda em Goiânia e vistoria obra do Cais Vila Nova após viagem à Europa",
-   "url": "https://diariodegoias.com.br/mabel-retoma-agenda-em-goiania-e-vistoria-obra-do-cais-vila-nova-apos-viagem-a-europa/555518/",
-   "source": "Diário de Goiás",
-   "date": "2026-11-24T20:11:32Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/11/24200736/sandro-mabel-vistoriou-o-cais-vila-nova-apos-retornar-de-viagem-oficial-a-belgica-e-a-portugal-foto-prefeitura-de-goiania.webp"
-  },
-  {
-   "title": "Governo de Goiás realiza primeira reunião de trabalho do Fundo de Investimento Imobiliário",
-   "url": "https://goias.gov.br/administracao/governo-de-goias-realiza-primeira-reuniao-de-trabalho-do-fundo-de-investimento-imobiliario/",
-   "source": "Goias",
-   "date": "2026-11-24T19:56:37Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Aparecida oferece descontos do Refis e redução do ITBI até segunda-feira (30)",
-   "url": "https://www.dm.com.br/economia/aparecida-oferece-descontos-do-refis-e-reducao-do-itbi-ate-segunda-feira-30/",
-   "source": "Diário da Manhã",
-   "date": "2026-11-24T19:42:00Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://www.dm.com.br/wp-content/uploads/2025/08/728X90PX_RACISMO_CMG-1.gif"
-  },
-  {
-   "title": "Obras do BRT Norte-Sul são retomadas entre avenidas de Goiânia",
-   "url": "https://g1.globo.com/google/amp/go/goias/videos-ja-1-edicao/video/obras-do-brt-norte-sul-sao-retomadas-entre-avenidas-de-goiania-15277419.ghtml",
-   "source": "G1",
-   "date": "2026-11-24T18:47:47Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://s04.video.glbimg.com/x720/15277419.jpg"
-  },
-  {
-   "title": "Expresso 360 | Pesquisa do Secovi Goiás aponta crescimento de quase 49% no mercado imobiliário de Hidrolândia e cidade ocupa o 1º lugar no ranking de evolução do setor, em 2026",
-   "url": "https://expresso360.com.br/pesquisa-do-secovi-goias-aponta-crescimento-de-quase-49-no-mercado-imobiliario-de-hidrolandia-e-cidade-ocupa-o-1o-lugar-no-ranking-de-evolucao-do-setor-em-2026/",
-   "source": "Expresso 360 |",
-   "date": "2026-11-24T17:50:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://expresso360.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-24-at-2.43.25-PM-1024x768.jpeg"
-  },
-  {
-   "title": "Reforma tributária pode encarecer condomínios em até 27% nos próximos cinco anos, alerta Secovi",
-   "url": "https://www.jornalopcao.com.br/economia/reforma-tributaria-aumento-custos-condominios-goias-899425/",
-   "source": "Jornal Opção",
-   "date": "2026-11-24T17:23:40Z",
-   "cat": "regras",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/24124603/1795524362-chacara-sao-pedro-aparecida-de-goiania-moradia-3.webp"
-  },
-  {
-   "title": "Veja como deve ficar o Jóquei Clube de Goiás após revitalização",
-   "url": "https://opopular.com.br/cidades/veja-como-deve-ficar-o-joquei-clube-de-goias-apos-revitalizac-o-1.3484194",
-   "source": "O Popular",
-   "date": "2026-11-24T15:07:13Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://opopular.com.br/image/policy:1.3484211:1795531739/image.jpg"
-  },
-  {
-   "title": "Aluguel fica até 25% mais caro em bairros de Goiânia; veja os locais com maiores aumentos",
-   "url": "https://portal6.com.br/2026/11/24/aluguel-fica-ate-25-mais-caro-em-bairros-de-goiania-veja-os-locais-com-maiores-aumentos/",
-   "source": "Portal 6",
-   "date": "2026-11-24T15:03:30Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://portal6.com.br/wp-content/uploads/2026/11/goiania-vista-aerea-.webp"
-  },
-  {
-   "title": "Região Sul recua 16,2% nas vendas de imóveis com menor peso do Minha Casa, Minha Vida",
-   "url": "https://www.nsctotal.com.br/economia/regiao-sul-recua-162-nas-vendas-de-imoveis-com-menor-peso-do-minha-casa-minha-vida",
-   "source": "NSC Total",
-   "date": "2026-11-24T14:43:05Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://img.nsctotal.com.br/wp-content/uploads/2026/05/minha-casa-minha-vida-florianopolis.jpg"
-  },
-  {
-   "title": "Minha Casa, Minha Vida - Rural: mais 218 moradias em 2 estados — Ministério das Cidades",
-   "url": "https://www.gov.br/cidades/pt-br/assuntos/noticias-1/noticia-mcid-n-2419",
-   "source": "Gov",
-   "date": "2026-11-24T14:20:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://www.gov.br/cidades/pt-br/assuntos/noticias-1/noticia-mcid-n-2419/credito-divulgacao.jpeg/@@images/772a78ab-e342-4703-a067-ec839150f8bf.jpeg"
-  },
-  {
-   "title": "Cajamar mantém IPTU congelado pelo oitavo ano consecutivo – Notícias",
-   "url": "https://cajamar.sp.gov.br/noticias/2026/11/24/cajamar-mantem-iptu-congelado-pelo-oitavo-ano-consecutivo/",
-   "source": "Prefeitura de Cajamar",
-   "date": "2026-11-24T14:07:00Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://cajamar.sp.gov.br/noticias/wp-content/uploads/sites/2/2026/11/iptu-2027-congelado-em-cajamar-1280x668.png"
-  },
-  {
-   "title": "Goiânia: Obras de novo trecho do BRT Norte-Sul começam com investimento de R$ 92 milhões",
-   "url": "https://sdnews.com.br/noticia/17727/goiania-obras-de-novo-trecho-do-brt-norte-sul-comecam-com-investimento-de-rs-92-milhoes.html",
-   "source": "Portal Serra Dourada News",
-   "date": "2026-11-24T14:03:15Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://sdnews.com.br/imagem-social/posts/2026/11/17727_goiania-obras-de-novo-trecho-do-brt-norte-sul-comecam-com-investimento-de-rs-92-milhoes-c935083c.jpeg.jpg?v=og4-1795529124-l0"
   }
  ]
 }
