@@ -1121,6 +1121,7 @@
             align-items:center;
             padding:10px 0;
         }
+        .detail-facts-panel .detail-quick-label{ white-space:normal; overflow-wrap:anywhere; }
         .detail-quick-label{
             font-size:.58rem;
             letter-spacing:.12em;
@@ -1189,9 +1190,9 @@
             .detail-main-flow,
             .detail-side-flow{ display:contents; }
             .detail-gallery-mosaic{ order:1; }
-            .detail-summary-card{ order:2; }
-            .detail-description-card{ order:3; }
-            .detail-facts-panel{ order:4; }
+            .detail-summary-card{ order:3; }
+            .detail-description-card{ order:4; }
+            .detail-facts-panel{ order:2; }
             .detail-primary-actions{ grid-template-columns:repeat(2,minmax(0,1fr)); }
             .detail-primary-note{ grid-column:1 / -1; }
             .detail-gallery-mosaic{
@@ -4283,12 +4284,35 @@ const renderDetailContent = (p) => {
         hasField(p.suites) ? `${p.suites} suítes` : '',
         hasField(p.garage) ? `${p.garage} vagas` : ''
     ].filter(Boolean).join(' · ');
+    const infoValue = value => hasField(value) ? value : '';
+    const areaValue = value => hasField(value) ? value + ' m²' : '';
+    const featureValue = pattern => (p.caracteristicas || [])
+        .filter(feature => pattern.test(String(feature)))
+        .join(' · ');
     const quickInfo = [
         ['Código', `Cód. ${p.id}`],
         ['Operação', operacaoLabel],
         ['Tipo', formatTipoImovelBR(p.tipo)],
         ['Empreendimento', getPropertyEnterpriseName(p)],
-        ['Localização', localizacao || 'Consulte a Arbor']
+        ['Localização', localizacao || 'Consulte a Arbor'],
+        ['Área privativa', areaValue(p.areaPrivativa)],
+        ['Área total', areaValue(p.areaTotal)],
+        ['Área do terreno', areaValue(p.areaTerreno)],
+        ['Área', !hasField(p.areaPrivativa) && !hasField(p.areaTotal) && !hasField(p.areaTerreno) ? areaValue(p.area) : ''],
+        ['Quartos', infoValue(p.beds)],
+        ['Suítes', infoValue(p.suites)],
+        ['Banheiros', infoValue(p.banheiros)],
+        ['Vagas', infoValue(p.garage)],
+        ['Posição solar', infoValue(p.orientacaoSolar)],
+        ['Mobiliado', infoValue(p.mobiliado)],
+        ['Lavabo', featureValue(/\blavabo\b/i)],
+        ['Churrasqueira', featureValue(/churrasqueira/i)],
+        ['Piscina', featureValue(/piscina/i)],
+        ['Varanda', featureValue(/varanda/i)],
+        ['Academia', featureValue(/academia|fitness/i)],
+        ['Sauna', featureValue(/sauna/i)],
+        ['Espaço gourmet', featureValue(/espa[cç]o gourmet/i)],
+        ['Escaninho', featureValue(/escaninho/i)]
     ].filter(([, value]) => Boolean(value));
     const whatsappHref = `https://wa.me/5562984854468?text=${encodeURIComponent(`Interesse no imóvel Cód. ${p.id}: ${detailTitle}`)}`;
     const previewPhotos = (p.photos || []).slice(0, 1);
@@ -4322,13 +4346,6 @@ const renderDetailContent = (p) => {
                     </div>
                     </div>
 
-                    <div class="detail-section-card detail-description-card">
-                        <div class="detail-section-head">
-                            <span class="eyebrow">Descrição do imóvel</span>
-                            <h2>${normalizeCategoryText(detailTitle) !== normalizeCategoryText(displayName) ? detailTitle : 'Sobre este imóvel'}</h2>
-                        </div>
-                        <div class="k-desc">${formatDescricao(p.desc || 'Sem descrição detalhada no momento. Fale com a Arbor para receber mais informações sobre este imóvel.')}</div>
-                    </div>
                 <section class="detail-side-panel detail-facts-panel">
                     <span class="eyebrow">Ficha rápida</span>
                     <h3>Informações essenciais</h3>
@@ -4336,6 +4353,15 @@ const renderDetailContent = (p) => {
                         ${quickInfo.map(([label, value]) => `<div class="detail-quick-item"><span class="detail-quick-label">${label}</span><div class="detail-quick-value">${value}</div></div>`).join('')}
                     </div>
                 </section>
+
+                    <div class="detail-section-card detail-description-card">
+                        <div class="detail-section-head">
+                            <span class="eyebrow">Descrição do imóvel</span>
+                            <h2>${normalizeCategoryText(detailTitle) !== normalizeCategoryText(displayName) ? detailTitle : 'Sobre este imóvel'}</h2>
+                        </div>
+                        <div class="k-desc">${formatDescricao(p.desc || 'Sem descrição detalhada no momento. Fale com a Arbor para receber mais informações sobre este imóvel.')}</div>
+                    </div>
+
                 </div>
 
                 <aside class="detail-side-flow">
