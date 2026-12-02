@@ -1210,7 +1210,6 @@
             .detail-gallery-mosaic{ order:1; }
             .detail-summary-card{ order:3; }
             .detail-description-card{ order:4; }
-            .detail-facts-panel{ order:2; }
             .detail-primary-actions{ grid-template-columns:repeat(2,minmax(0,1fr)); }
             .detail-primary-note{ grid-column:1 / -1; }
             .detail-gallery-mosaic{
@@ -4443,13 +4442,7 @@ const renderDetailContent = (p) => {
                     </div>
                     </div>
 
-                <section class="detail-side-panel detail-facts-panel">
-                    <span class="eyebrow">Ficha rápida</span>
-                    <h3>Informações essenciais</h3>
-                    <div class="detail-quick-list">
-                        ${quickInfo.map(([label, value]) => `<div class="detail-quick-item"><span class="detail-quick-label">${label}</span><div class="detail-quick-value">${value}</div></div>`).join('')}
-                    </div>
-                </section>
+
 
                     <div class="detail-section-card detail-description-card">
                         <div class="detail-section-head">
@@ -4517,6 +4510,14 @@ const renderDetailContent = (p) => {
                     }).join('')}
                 </div>
             </section>
+
+                <section class="detail-side-panel detail-facts-panel" aria-labelledby="detail-facts-title">
+                    <span class="eyebrow">Ficha rápida</span>
+                    <h3 id="detail-facts-title">Informações essenciais</h3>
+                    <div class="detail-quick-list">
+                        ${quickInfo.map(([label, value]) => `<div class="detail-quick-item"><span class="detail-quick-label">${label}</span><div class="detail-quick-value">${value}</div></div>`).join('')}
+                    </div>
+                </section>
 
             <section class="detail-section-card imovel-contato" id="imovel-contato" aria-labelledby="imovel-contato-titulo">
                 <div class="detail-section-head">
