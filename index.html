@@ -92,6 +92,24 @@
         .reveal{ opacity:0; transform:translateY(28px); transition:opacity .9s var(--ease), transform .9s var(--ease); }
         .reveal.is-visible{ opacity:1; transform:translateY(0); }
 
+
+        /* Identificação do imóvel no cabeçalho após sair do título da página. */
+        .nav-property-context[hidden]{ display:none !important; }
+        .nav-property-context{ display:flex; align-items:center; gap:24px; flex:1; min-width:0; margin-left:28px; animation:navPropertyEnter .25s ease-out; }
+        .nav-property-copy{ display:flex; flex-direction:column; gap:3px; min-width:0; flex:1; color:var(--verde); }
+        .nav-property-code{ font-size:.68rem; font-weight:500; letter-spacing:.13em; text-transform:uppercase; }
+        .nav-property-name{ font-family:var(--font-text); font-size:1.15rem; line-height:1.2; font-weight:500; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+        .nav-property-back{ flex:none; font-size:.8rem; padding:10px 16px; }
+        #nav.property-context .nav-links,#nav.property-context #burger{ display:none; }
+        @keyframes navPropertyEnter{ from{opacity:0;transform:translateY(6px)} to{opacity:1;transform:translateY(0)} }
+        @media(max-width:820px){
+            .nav-property-context{ gap:10px; margin-left:14px; }
+            .nav-property-code{ font-size:.6rem; }
+            .nav-property-name{ font-size:.9rem; }
+            .nav-property-back{ font-size:.7rem; padding:9px; }
+            .nav-property-back .nav-property-back-label{ display:none; }
+        }
+
         /* ---------- nav ---------- */
         #nav{ position:fixed; top:0; left:0; width:100%; z-index:1000; display:flex; align-items:center; justify-content:space-between; padding:22px 5vw; transition:background .5s var(--ease), padding .5s var(--ease), box-shadow .5s var(--ease), backdrop-filter .5s; }
         #nav.scrolled{ background:rgba(242,239,231,0.82); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); padding:14px 5vw; box-shadow:0 1px 0 var(--line); }
@@ -1723,6 +1741,14 @@
 
 <nav id="nav">
     <a href="#" class="nav-logo" id="logo-btn" aria-label="Arbor Imóveis"><img class="brand-logo" src="assets/arbor-logo-verde.png" alt="Arbor Imóveis"></a>
+
+    <div class="nav-property-context" id="nav-property-context" hidden>
+        <div class="nav-property-copy">
+            <span class="nav-property-code" id="nav-property-code"></span>
+            <span class="nav-property-name" id="nav-property-name"></span>
+        </div>
+        <button type="button" class="btn btn-line nav-property-back" id="nav-property-back" aria-label="Voltar aos imóveis"><span aria-hidden="true">←</span><span class="nav-property-back-label">Voltar aos imóveis</span></button>
+    </div>
     <ul class="nav-links">
         <li><a href="#" id="nav-inicio-btn">Início</a></li>
         <li><a href="#imoveis" id="nav-imoveis-btn">Imóveis</a></li>
@@ -3224,7 +3250,30 @@ const setupJornadaInteractions = () => {
     });
 };
 
+const syncPropertyNav = () => {
+    const nav = $('nav'), context = $('nav-property-context');
+    if (!nav || !context) return;
+    const p = state.activeProp;
+    const heading = document.querySelector('#detail-view .detail-property-header');
+    const visible = state.curView === 'detail-view' && !!p && !!heading &&
+        heading.getBoundingClientRect().bottom <= nav.offsetHeight;
+    nav.classList.toggle('property-context', visible);
+    context.hidden = !visible;
+    if (!visible) return;
+    // Os valores normalizados já estão escapados; decodificar como texto para não
+    // mostrar entidades nem executar marcação no cabeçalho.
+    const code = 'Cód. ' + decodeEnterpriseText(p.id);
+    const name = decodeEnterpriseText(getPropertyDisplayName(p));
+    if ($('nav-property-code').textContent !== code) $('nav-property-code').textContent = code;
+    if ($('nav-property-name').textContent !== name) {
+        $('nav-property-name').textContent = name;
+        $('nav-property-name').title = name;
+    }
+};
+
 const setupEventListeners = () => {
+    $('nav-property-back').addEventListener('click', () => goCatalogo());
+    window.addEventListener('resize', syncPropertyNav, { passive:true });
     $('logo-btn').addEventListener('click', e => { e.preventDefault(); goHome(); });
     $('hero-explore-btn').addEventListener('click', e => { e.preventDefault(); goCatalogo(); });
     $('nav-inicio-btn').addEventListener('click', e => { e.preventDefault(); goHome(); });
@@ -3259,7 +3308,7 @@ const setupEventListeners = () => {
     setupJornadaInteractions();
 
     window.addEventListener('hashchange', handleRouting);
-    window.addEventListener('scroll', () => { $('nav').classList.toggle('scrolled', window.scrollY > 40); });
+    window.addEventListener('scroll', () => { $('nav').classList.toggle('scrolled', window.scrollY > 40); syncPropertyNav(); }, { passive:true });
 
     $('burger').addEventListener('click', () => {
         const open = document.body.classList.toggle('menu-open');
@@ -3834,6 +3883,7 @@ $('jn-search').addEventListener('input', e => { jn.search=e.target.value; jn.vis
 const ALL_VIEWS = ['list-view', 'catalogo-view', 'detail-view', 'bairros-view', 'jornada-view', 'noticias-view','equipe-view','sobre-view'];
 const showView = (id) => {
     state.curView = id;
+    syncPropertyNav();
     ALL_VIEWS.forEach(v => $(v).classList.toggle('view-hidden', v !== id));
     $(id).querySelectorAll('.reveal').forEach(el => el.classList.add('is-visible'));
 };
@@ -4529,6 +4579,7 @@ const renderDetailContent = (p) => {
         openLightbox(state.dvIdx || 0);
     });
     setupDetailSlideshow();
+    syncPropertyNav();
     renderResponsavel(p);
     document.querySelectorAll('#detail-view [data-cx-mais]').forEach(btn => btn.addEventListener('click', () => {
         const grupo = btn.closest('.cx-grupo'), aberto = btn.getAttribute('aria-expanded') === 'true';
