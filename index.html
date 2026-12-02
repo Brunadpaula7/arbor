@@ -2791,16 +2791,25 @@ const normalizarListaCaracteristicas = (lista = []) => {
 };
 
 
-/* Quebra a descrição (texto corrido, sem parágrafos) em blocos de até 3 frases,
-   pra evitar um bloco único de texto desequilibrado em relação ao resto da ficha. */
+/* Converte as quebras do feed sem interpretar HTML; o XML dos portais é preservado. */
+const normalizarQuebrasDescricao = (valor) => String(valor ?? '')
+    .replace(/(?:<|&(?:amp;)*(?:lt|#0*60|#x0*3c);)\s*br\s*\/?\s*(?:>|&(?:amp;)*(?:gt|#0*62|#x0*3e);)/gi, '\n')
+    .replace(/\r\n?/g, '\n')
+    .replace(/[ \t]*\n[ \t]*/g, '\n')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+
+/* Respeita os parágrafos do feed e preserva a última frase mesmo sem ponto. */
 const formatDescricao = (desc) => {
     if (!desc) return '';
-    const sentences = desc.match(/[^.!?]+[.!?]+(\s+|$)/g) || [desc];
     const paragraphs = [];
-    for (let i = 0; i < sentences.length; i += 3) {
-        paragraphs.push(sentences.slice(i, i + 3).join('').trim());
+    for (const block of String(desc).split(/\n+/).filter(part => part.trim())) {
+        const sentences = block.match(/[\s\S]+?(?:[.!?]+(?=\s|$)|$)/g) || [block];
+        for (let i = 0; i < sentences.length; i += 3) {
+            paragraphs.push(sentences.slice(i, i + 3).join('').trim());
+        }
     }
-    return paragraphs.filter(Boolean).map(par => `<p>${par}</p>`).join('');
+    return paragraphs.filter(Boolean).map(par => '<p>' + par + '</p>').join('');
 };
 
 const getSimilarProperties = (p, limit = 3) => {
@@ -2975,7 +2984,7 @@ const normalizeListing = item => {
         iptu: numBR(pickField(item, ['iptu', 'valor_iptu', 'valorIptu', 'iptu_anual', 'iptuAnual', 'taxaIptu', 'taxa_iptu', 'iptuValor', 'yearlyTax', 'propertyTax', 'propertyTaxValue', 'annualPropertyTax', 'yearlyPropertyTax', 'yearlyTaxes', 'taxes', 'tax', 'municipalTax', 'iptuMensal', 'monthlyTax', 'monthlyPropertyTax'])),
         mobiliado: escapeHTML(pickField(item, ['mobiliado', 'furnished'])),
         photos: photos.map(escapeHTML),
-        desc: escapeHTML(ocultarInfoUnidade(limparRodapeDescricao(limparMarcaAntigaImovel(item.descricao))) || "Consultoria técnica exclusiva."),
+        desc: escapeHTML(ocultarInfoUnidade(limparRodapeDescricao(limparMarcaAntigaImovel(normalizarQuebrasDescricao(item.descricao)))) || "Consultoria técnica exclusiva."),
         caracteristicas: normalizarListaCaracteristicas(pickArrayField(item, ['features', 'caracteristicas', 'características', 'amenities', 'comodidades', 'infraestrutura', 'characteristics', 'diferenciais'])).map(limparMarcaAntigaImovel).map(escapeHTML),
         garantiaLocacao: escapeHTML(item.garantia_locacao || ""),
         destaque: !!item.destaque,
