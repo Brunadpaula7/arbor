@@ -1735,6 +1735,7 @@
     <link rel="stylesheet" href="site.css">
     <link rel="stylesheet" href="watercolor.css">
     <link rel="stylesheet" href="arbor-ui.css?v=50">
+    <link rel="stylesheet" href="selecao.css?v=20261202a">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="wc-soft" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.011" numOctaves="3" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="70" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="9"/></filter><filter id="wc-edge" x="-5%" y="-100%" width="110%" height="300%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.09" numOctaves="3" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="34" xChannelSelector="R" yChannelSelector="G"/></filter></defs></svg>
@@ -3461,6 +3462,7 @@ const propertyCard = p => {
                     <a class="pc-cta" href="${href}" aria-label="Ver imóvel ${escHtml(name)}">Ver imóvel</a>
                 </div>
                 ${getCardCode(p) ? `<p class="pc-code">${getCardCode(p)}</p>` : ''}
+                ${window.ArborSelecao?.buttons(p.id) || ''}
             </div>
         </article>`;
 };
@@ -3585,6 +3587,7 @@ const limparFiltro = key => {
 };
 
 const renderGrid = () => {
+    window.ArborSelecao?.refresh();
     const grid = $('properties-grid');
     renderFiltrosAplicados();
     const qtd = $('resultado-qtd');
@@ -4424,6 +4427,7 @@ const renderDetailContent = (p) => {
                 </div>
                 ${resumoLinha ? `<div class="detail-header-side"><p class="detail-resumo-linha">${resumoLinha}</p></div>` : ''}
             </header>
+            ${window.ArborSelecao?.buttons(p.id) || ''}
 
             <section class="detail-property-layout">
                 <div class="detail-main-flow">
@@ -4742,6 +4746,7 @@ window.addEventListener('DOMContentLoaded', init);
 <script src="journal-services.js"></script>
 <script src="contato.js?v=4"></script>
 <script src="imovel-contato.js?v=1"></script>
+<script defer src="selecao.js?v=20261202a"></script>
 </body>
 </html>
 
