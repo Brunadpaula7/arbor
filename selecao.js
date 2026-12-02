@@ -14,7 +14,7 @@
     const text = value => {
         const el=document.createElement('textarea'); el.innerHTML=String(value ?? ''); return el.value;
     };
-    const clean = input => Object.fromEntries(Object.keys(limits).map(kind => [kind, [...new Set(Array.isArray(input?.[kind]) ? input[kind].filter(id=>typeof id==='string'&&id.length<=80) : [])].slice(0,limits[kind])]));
+    const clean = input => Object.fromEntries(Object.keys(limits).map(kind => [kind, [...new Set(Array.isArray(input?.[kind]) ? input[kind].filter(id=>typeof id==='string'&&id.length<=80).map(normalizarCodigoSite) : [])].slice(0,limits[kind])]));
     const read = () => { try {return clean(JSON.parse(localStorage.getItem(KEY)||'{}'));} catch {return clean({});} };
     let saved=read(), active='', lastFocus=null, toastTimer;
     const draft={goal:'Comprar',notes:''};

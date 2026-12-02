@@ -2969,6 +2969,14 @@ function limparRodapeDescricao(valor) {
         .trim();
 }
 
+/* O feed dos portais alterna AR37 / AR-37; o site mantém o código comercial
+   estável para responsáveis, links, favoritos e fotos da ficha PDF. */
+const normalizarCodigoSite = valor => {
+    const raw = String(valor ?? '').trim().toUpperCase();
+    const match = /^AR-?(\d{1,6})$/.exec(raw);
+    return match ? 'AR-' + String(Number(match[1])) : raw;
+};
+
 const normalizeListing = item => {
     let photos = Array.isArray(item.fotos) ? item.fotos : (typeof item.fotos === 'string' ? item.fotos.split(',').map(p => p.trim()) : []);
     photos = photos.filter(p => p.startsWith('http'));
@@ -2978,7 +2986,7 @@ const normalizeListing = item => {
     const valorAluguel = numBR(pickField(item, ['valor_aluguel', 'valorAluguel', 'valorLocacao', 'valor_locacao', 'aluguel', 'locacao']));
 
     return {
-        id: escapeHTML(String(item.id).trim()),
+        id: escapeHTML(normalizarCodigoSite(item.id)),
         title: escapeHTML(ocultarInfoUnidade(limparMarcaAntigaImovel(item.titulo)) || "Imóvel Arbor"),
         price: valorVenda || valorAluguel,
         isRentalPrice: !valorVenda && !!valorAluguel,
@@ -3926,7 +3934,7 @@ const handleRouting = () => {
     }
     if (window.ArborEquipe?.rotear(hash)) return;
     if (hash.startsWith('#id=')) {
-        const idParam = decodeURIComponent(hash.replace('#id=', ''));
+        const idParam = normalizarCodigoSite(decodeURIComponent(hash.replace('#id=', '')));
         if (state.isLoaded) {
             const p = state.all.find(x => String(x.id).trim() === idParam.trim());
             if (p) {
@@ -4742,12 +4750,12 @@ window.ArborAtualizarEmpreendimentos = () => {
 
 window.addEventListener('DOMContentLoaded', init);
 </script>
-<script src="equipe.js?v=catalogo-20261012"></script>
+<script src="equipe.js?v=codigos-20261202"></script>
 <script src="empreendimentos.js?v=20261011"></script>
 <script src="journal-services.js"></script>
 <script src="contato.js?v=4"></script>
 <script src="imovel-contato.js?v=1"></script>
-<script defer src="selecao.js?v=20261202b"></script>
+<script defer src="selecao.js?v=codigos-20261202"></script>
 </body>
 </html>
 
