@@ -1,14 +1,140 @@
 {
- "updated": "2026-12-02T06:31:48Z",
+ "updated": "2026-12-03T10:58:37Z",
  "items": [
   {
-   "title": "Como os cavalos de elite moldam a moda e o mercado imobiliário em Goiás",
-   "url": "https://gazetadasemana.com.br/noticia/311394/como-os-cavalos-de-elite-moldam-a-moda-e-o-mercado-imobiliario-em-goias",
-   "source": "Gazeta da Semana",
-   "date": "2026-12-02T04:30:25Z",
-   "cat": "mercado",
+   "title": "As mudanças de Mabel estão melhorando o trânsito de Goiânia? Sim, mas o desafio está longe de terminar",
+   "url": "https://folhaz.com.br/blog-do-coelho/mudancas-mabel-melhoram-transito-goiania-desafio-mobilidade/",
+   "source": "Folha Z",
+   "date": "2026-12-03T10:46:06Z",
+   "cat": "cidade",
    "local": true,
+   "img": "https://folhaz.com.br/wp-content/uploads/2026/12/transito-goiania-sinaleito-inteligente.jpeg"
+  },
+  {
+   "title": "CBIC apresenta questionamentos ao Ministério do Trabalho e Emprego sobre a implementação da escala 5×2",
+   "url": "https://cbic.org.br/cbic-apresenta-questionamentos-ao-ministerio-do-trabalho-e-emprego-sobre-a-implementacao-da-escala-5x2/",
+   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
+   "date": "2026-12-02T22:28:34Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://cbic.org.br/wp-content/uploads/2026/12/ser2155-scaled-e1796237605752.jpg"
+  },
+  {
+   "title": "Incorporadoras e administradoras devem atuar juntas desde a concepção do empreendimento, defendem vice-presidentes do Secovi-SP",
+   "url": "https://secovi.com.br/incorporadoras-e-administradoras-devem-atuar-juntas-desde-a-concepcao-do-empreendimento-defendem-vice-presidentes-do-secovi-sp/",
+   "source": "SECOVI-SP",
+   "date": "2026-12-02T21:28:09Z",
+   "cat": "lancamentos",
+   "local": false,
+   "img": "https://secovi.com.br/wp-content/uploads/2026/12/SLJ_3765-scaled.jpg"
+  },
+  {
+   "title": "Orçamento do FGTS de R$ 144,5 bilhões desafia planejamento do crédito imobiliário",
+   "url": "https://brasilinovador.com.br/orcamento-do-fgts-de-r-1445-bilhoes-para-2027-projeta-sustentacao-da-habitacao-popular-e-desafia-planejamento-do-credito-imobiliario/",
+   "source": "Brasil Inovador",
+   "date": "2026-12-02T21:20:09Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://brasilinovador.com.br/wp-content/uploads/2026/09/brasil-inovador-11.jpg"
+  },
+  {
+   "title": "Habitação: Minha Casa Minha Vida registra mais de 7 mil inscrições em dois dias",
+   "url": "https://maraba.pa.gov.br/habitacao-minha-casa-minha-vida/",
+   "source": "Prefeitura de Marabá",
+   "date": "2026-12-02T20:20:07Z",
+   "cat": "financiamento",
+   "local": false,
    "img": ""
+  },
+  {
+   "title": "Obras da segunda etapa do BRT Norte-Sul começam em Goiânia",
+   "url": "https://noticias.r7.com/goias/obras-da-segunda-etapa-do-brt-norte-sul-comecam-em-goiania-02122026/",
+   "source": "R7",
+   "date": "2026-12-02T18:29:31Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/Z2YAAVJDTVHFJBSMUZJCYIZ65Y.jpg?smart=true&auth=46fbb4543742b781709c70282822840bebff09f0fb09dbfe0a8222fe8b067938&width=1200&height=630"
+  },
+  {
+   "title": "Obras de revitalização transformam praça da Vila Redenção em Goiânia",
+   "url": "https://jornalmetropolitan.com.br/revitalizacao-renova-estrutura-de-praca-na-vila-redencao/",
+   "source": "Jornal Metropolitan",
+   "date": "2026-12-02T18:15:15Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/obras-de-revitalizacao-transformam-praca-da-vila-redenca-1796235248929-780x470.jpg"
+  },
+  {
+   "title": "Revitalização renova estrutura de praça na Vila Redenção",
+   "url": "https://www.goiania.go.gov.br/agora/revitalizacao-renova-estrutura-de-praca-na-vila-redencao",
+   "source": "Goiânia (Prefeitura)",
+   "date": "2026-12-02T17:49:46Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-14.24.16.jpeg"
+  },
+  {
+   "title": "Atibaia Construída documenta mais de 60 imóveis históricos e ganha lançamento no Cine Foto Clube",
+   "url": "https://www.circuitodenoticias.com.br/noticia/atibaia-construidadocumenta-mais-de-60-imoveis-historicos-e-ganha-lancamento-no-cine-foto-clube",
+   "source": "Circuito de Notícias",
+   "date": "2026-12-02T16:58:00Z",
+   "cat": "lancamentos",
+   "local": false,
+   "img": "https://painel.circuitodenoticias.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-14.50.57.jpeg"
+  },
+  {
+   "title": "Seller celebra 45 anos de protagonismo imobiliário",
+   "url": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/02/seller-celebra-45-anos-de-protagonismo-imobiliario-1.ghtml",
+   "source": "Valor Econômico",
+   "date": "2026-12-02T15:23:15Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png"
+  },
+  {
+   "title": "Mabel aposta em obras para melhorar trânsito e resolver gargalos de Goiânia",
+   "url": "https://www.diariodeaparecida.com.br/2026/12/02/mabel-aposta-em-obras-para-melhorar-transito-e-resolver-gargalos-de-goiania/",
+   "source": "Diario de Aparecida",
+   "date": "2026-12-02T14:57:09Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://i0.wp.com/www.diariodeaparecida.com.br/wp-content/uploads/2026/12/Sandro-Mabel-Reproducao.jpg?fit=768%2C511&ssl=1"
+  },
+  {
+   "title": "Confira datas dos concertos de Natal da Orquestra Sinfônica de Goiânia no Parque Mutirama",
+   "url": "https://www.goiania.go.gov.br/agora/confira-datas-dos-concertos-de-natal-da-orquestra-sinfonica-de-goiania-no-parque-mutirama",
+   "source": "Goiânia (Prefeitura)",
+   "date": "2026-12-02T14:04:17Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-07.47.45s.jpeg"
+  },
+  {
+   "title": "Uniube adquire prédio do antigo BRB na Avenida Goiás e abrirá campus para 3 mil alunos no Centro de Goiânia",
+   "url": "https://radiobandeirantesgoiania.com.br/uniube-adquire-predio-do-antigo-brb-na-avenida-goias-e-abrira-campus-para-3-mil-alunos-no-centro-de-goiania/",
+   "source": "Rádio Bandeirantes Goiânia",
+   "date": "2026-12-02T13:18:07Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://radiobandeirantesgoiania.com.br/wp-content/uploads/2026/12/Centro-de-Goiania-uniube-5.jpeg"
+  },
+  {
+   "title": "Mabel lança obras para avançar com BRT Norte-Sul e melhorar drenagem na Região Sul de Goiânia",
+   "url": "https://revistafactual.com.br/goiania/2026/12/02/mabel-lanca-obras-brt-norte-sul-goiania-drenagem-regiao-sul/",
+   "source": "Revista Factual",
+   "date": "2026-12-02T11:26:52Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://revistafactual.com.br/wp-content/uploads/2026/12/prefeito-sandro-mabel-lancamento-obras-brt-norte-sul-e-drenagem-regiao-sul-foto-joabe-mendonca.jpeg"
+  },
+  {
+   "title": "Distratos atingem 21,8% das vendas de imóveis de médio e alto padrão",
+   "url": "https://diariodopoder.com.br/dinheiro/e12-dinheiro/distratos-atingem-218-das-vendas-de-imoveis-de-medio-e-alto-padrao",
+   "source": "Diário do Poder",
+   "date": "2026-12-02T00:00:00Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://uploads.diariodopoder.com.br/2018/05/asa-norte-foto-arquivo-ebc-1.jpg"
   },
   {
    "title": "Conexão CBIC: segmentos apostam em futuro com industrialização, formação e atração de mão de obra",
@@ -56,6 +182,15 @@
    "img": "https://terrabrasilnoticias.com/wp-content/uploads/2026/12/foto-noticia-3.jpg"
   },
   {
+   "title": "Como os cavalos de elite moldam a moda e o mercado imobiliário em Goiás",
+   "url": "https://gazetadasemana.com.br/noticia/311394/como-os-cavalos-de-elite-moldam-a-moda-e-o-mercado-imobiliario-em-goias",
+   "source": "Gazeta da Semana",
+   "date": "2026-12-01T19:45:03Z",
+   "cat": "mercado",
+   "local": true,
+   "img": ""
+  },
+  {
    "title": "Mulheres conseguem na Justiça reserva de moradias em Goiás após serem desclassificadas",
    "url": "https://www.gynnoticias.com.br/juridico/mulheres-conseguem-na-justica-reserva-de-moradias-em-goias-apos-serem-desclassificadas/6175",
    "source": "GYN Noticias",
@@ -77,7 +212,7 @@
    "title": "Mabel anuncia investimento de R$ 92,4 milhões em drenagem e nova etapa do BRT na Região Sul de Goiânia",
    "url": "https://www.jornalopcao.com.br/goiania/mabel-anuncia-investimento-de-r-924-milhoes-em-drenagem-e-nova-etapa-do-brt-na-regiao-sul-de-goiania-901467/",
    "source": "Jornal Opção",
-   "date": "2026-12-01T18:21:13Z",
+   "date": "2026-12-01T18:21:00Z",
    "cat": "cidade",
    "local": true,
    "img": "https://cdn.jornalopcao.com.br/assets/2026/12/01181947/1796149186-whatsapp-image-2026-12-01-at-11-18-25.webp"
@@ -143,7 +278,8 @@
    "date": "2026-12-01T15:37:37Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Sandro Mabel planeja homenagens ao ex-prefeito Nion Albernaz em grandes obras de Goiânia",
@@ -171,6 +307,24 @@
    "cat": "cidade",
    "local": true,
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/sandro-mabel-inicia-intervencoes-de-drenagem-e-expansao-1796137008100-780x470.jpg"
+  },
+  {
+   "title": "Sandro Mabel prioriza conclusão da Leste-Oeste, prolongamento da Goiás Norte e novo Anel Viário Norte",
+   "url": "https://radiobandeirantesgoiania.com.br/sandro-mabel-prioriza-conclusao-da-leste-oeste-prolongamento-da-goias-norte-e-novo-anel-viario-norte/",
+   "source": "Rádio Bandeirantes Goiânia",
+   "date": "2026-12-01T14:53:59Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://radiobandeirantesgoiania.com.br/wp-content/uploads/2026/12/MABEL-PARTE-1-frame-at-4m30s.jpg"
+  },
+  {
+   "title": "Crédito imobiliário com recursos da poupança cresce 11,1% em outubro e soma R$ 15,1 bi, diz Abecip",
+   "url": "https://portas.com.br/noticias/credito-imobiliario-com-recursos-da-poupanca-cresce-111-em-outubro-e-soma-r-151-bi-diz-abecip/",
+   "source": "Portas",
+   "date": "2026-12-01T14:30:38Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://uploads.portas.com.br/2026/11/credito-imobiliario-2048x1365.jpg"
   },
   {
    "title": "Prefeito Sandro Mabel promete revitalizar Centro de Goiânia com novo padrão de fachadas e demolição de imóveis abandonados",
@@ -207,15 +361,6 @@
    "cat": "financiamento",
    "local": false,
    "img": "https://uploads.portas.com.br/2026/11/social-modelo-corte-foto-portas-330974.jpg"
-  },
-  {
-   "title": "Cresce demanda por apartamentos ultracompactos para moradia e locação em Goiânia",
-   "url": "https://www.paulomelo.blog.br/2026/11/cresce-demanda-por-apartamentos.html",
-   "source": "Blog do PAULO MELO",
-   "date": "2026-11-30T21:25:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtWrKteyzbEsgMX868h5BsM8LCKMox2rnpUAhXYAGm5IOMOfu2HKBjWLOZ2gcPRPsTzRQzjDoyCC8e-lSRIyTwuZMMb_sAu3msHqCB1ziCyAtlqWCRvnJX6VYxY3e1W-H5Kw4Q3khoZvitxFsgnRzJGRrBK9jp56uWMtS_qA6brd7X5YzmY-TrIbZSV2RY/w1600/Decorado%20Ryokan%20Flamboyant%20(Cr%C3%A9ditos%20-%20Divulga%C3%A7%C3%A3o%20Sousa%20Andrade).jpg"
   },
   {
    "title": "Brasília recebe nesta terça-feira a segunda edição do Conexão CBIC",
@@ -278,7 +423,8 @@
    "date": "2026-11-30T17:45:11Z",
    "cat": "mercado",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Obras de saneamento devem beneficiar mais de 90 mil moradores das regiões Oeste e Sudoeste de Goiânia",
@@ -306,6 +452,15 @@
    "cat": "mercado",
    "local": true,
    "img": "https://cdn.jornalopcao.com.br/assets/2024/01/WhatsApp-Image-2024-01-11-at-11.00.091.jpeg"
+  },
+  {
+   "title": "Prazo para aderir ao Refis de Aparecida de Goiânia e aproveitar ITBI reduzido termina nesta segunda-feira (30/11)",
+   "url": "https://revistafactual.com.br/cidades/2026/11/30/prazo-para-aderir-ao-refis-de-aparecida-de-goiania-e-aproveitar-itbi-reduzido-termina-nesta-segunda-feira-30-11/",
+   "source": "Revista Factual",
+   "date": "2026-11-30T14:56:35Z",
+   "cat": "regras",
+   "local": true,
+   "img": "https://revistafactual.com.br/wp-content/uploads/2026/09/vista-aerea-do-parque-da-familia-na-avenida-independencia-em-aparecida-de-goiania-foto-divulgacao-secom-aparecida.jpeg"
   },
   {
    "title": "Mercado imobiliário alia tecnologia e conversão de negócios",
@@ -353,13 +508,32 @@
    "img": "https://cdn.jornalopcao.com.br/assets/2026/11/30110900/1796036939-whatsapp-image-2026-11-30-at-08-07-55.webp"
   },
   {
+   "title": "Desconto no ITBI termina hoje (30/11) em Aparecida de Goiânia – Aproveite o Refis 2026",
+   "url": "https://onzedemaio.com.br/desconto-no-itbi-termina-hoje-30-11-em-aparecida-de-goiania-aproveite-o-refis-2026/",
+   "source": "Jornal Onze de Maio",
+   "date": "2026-11-30T09:48:32Z",
+   "cat": "regras",
+   "local": true,
+   "img": "https://onzedemaio.com.br/wp-content/uploads/2026/11/itbi-aparecida.jpeg"
+  },
+  {
+   "title": "Decoração de Natal pode render isenção de IPTU em Goiânia",
+   "url": "https://daqui.opopular.com.br/geral/decorac-o-de-natal-pode-render-isenc-o-de-iptu-em-goiania-1.3459852",
+   "source": "Daqui",
+   "date": "2026-11-30T08:00:00Z",
+   "cat": "regras",
+   "local": true,
+   "img": "https://daqui.opopular.com.br/image/policy:1.3459802:1790210887/image.jpg?f=3x2"
+  },
+  {
    "title": "Construtoras paraenses somam contratos de mais de 500 milhões de reais em Goiás",
    "url": "https://estadodoparaonline.com/construtoras-paraenses-somam-contratos-de-mais-de-500-milhoes-de-reais-em-goias/",
    "source": "Estado do Pará Online",
    "date": "2026-11-29T22:48:00Z",
    "cat": "mercado",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Contribuintes de Aparecida de Goiânia têm até esta segunda (30) para aderir ao Refis e aproveitar o ITBI reduzido",
@@ -378,15 +552,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/11/prefeitura-de-goiania-planeja-investir-bilhao-em-drenage-1795984625935-780x470.jpg"
-  },
-  {
-   "title": "Mabel anuncia quase R$ 1 bilhão para obras de drenagem em Goiânia",
-   "url": "https://www.goiania.go.gov.br/agora/mabel-anuncia-quase-r-1-bilhao-para-obras-de-drenagem-em-goiania",
-   "source": "Tribuna do Planalto",
-   "date": "2026-11-29T19:30:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-07.40.39.jpeg"
   },
   {
    "title": "Parque do Goiânia 2 ganha cenário natalino com árvore iluminada de 12 metros",
@@ -477,6 +642,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://opopular.com.br/image/policy:1.3485828:1795827577/image.jpg"
+  },
+  {
+   "title": "Vendas e lançamentos de imóveis crescem, mas juros freiam alto padrão no litoral de São Paulo e pelo Brasil",
+   "url": "https://www.atribuna.com.br/noticias/brasil-e-economia/vendas-e-lancamentos-de-imoveis-crescem-mas-juros-freiam-alto-padr-o-no-litoral-de-s-o-paulo-e-pelo-brasil-1.538326",
+   "source": "A Tribuna",
+   "date": "2026-11-28T19:57:00Z",
+   "cat": "lancamentos",
+   "local": false,
+   "img": "https://www.atribuna.com.br/image/policy:1.538405:1795890045/image.jpg?f=3x2"
   },
   {
    "title": "Praças da Região Noroeste de Goiânia passam por revitalização",
@@ -648,8 +822,7 @@
    "date": "2026-11-27T18:08:01Z",
    "cat": "cidade",
    "local": true,
-   "img": "",
-   "img_tried": true
+   "img": ""
   },
   {
    "title": "Black Friday chega ao mercado imobiliário com um ano de condomínio e ITU grátis",
@@ -659,15 +832,6 @@
    "cat": "mercado",
    "local": true,
    "img": "https://www.enquantoissoemgoias.com/arquivos/noticias/4724/black-friday-chega-ao-mercado-imobiliario-com-um-ano-de-condominio-e-itu-gratis.jpg"
-  },
-  {
-   "title": "Greve da Caixa impactou liberação de até 25% de crédito imobiliário no mês, mostra BC",
-   "url": "https://jornaldebrasilia.com.br/noticias/economia/greve-da-caixa-impactou-liberacao-de-ate-25-de-credito-imobiliario-no-mes-mostra-bc/",
-   "source": "Jornal de Brasília",
-   "date": "2026-11-27T16:30:01Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/11/25095447/byfotos-01a08c50-c8fc-7610-85d0-b2cd4a54cdd3-6.jpg"
   },
   {
    "title": "Aparecida ganha novo condomínio fechado com centenas de lotes",
@@ -695,6 +859,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://portalnoticiasgoias.com.br/wp-content/uploads/2026/11/mercado-aberto-avenida-paranaiba-vista-aerea.jpg"
+  },
+  {
+   "title": "Greve da Caixa impactou liberação de até 25% de crédito imobiliário no mês, mostra BC",
+   "url": "https://jornaldebrasilia.com.br/noticias/economia/greve-da-caixa-impactou-liberacao-de-ate-25-de-credito-imobiliario-no-mes-mostra-bc/",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-27T15:47:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/11/25095447/byfotos-01a08c50-c8fc-7610-85d0-b2cd4a54cdd3-6.jpg"
   },
   {
    "title": "Mercado Aberto da Avenida Paranaíba dará lugar a praça no Centro de Goiânia",
@@ -731,7 +904,8 @@
    "date": "2026-11-27T14:36:34Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Penedo conquista mais 130 casas do Minha Casa, Minha Vida e chega a 580 moradias",
@@ -912,7 +1086,8 @@
    "date": "2026-11-26T21:11:19Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Consumidora que adquiriu consórcio achando ser financiamento imobiliário deve ser indenizada",
@@ -1152,6 +1327,15 @@
    "img": "https://noticiatodahora.com.br/wp-content/uploads/2026/11/IMG-20261126-WA0012.jpg"
   },
   {
+   "title": "Mabel anuncia quase R$ 1 bilhão para obras de drenagem em Goiânia",
+   "url": "https://www.goiania.go.gov.br/agora/mabel-anuncia-quase-r-1-bilhao-para-obras-de-drenagem-em-goiania",
+   "source": "Jornal Opção",
+   "date": "2026-11-26T11:04:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-07.40.39.jpeg"
+  },
+  {
    "title": "CBIC e Ministério das Cidades discutem ampliação de investimentos em requalificação urbana",
    "url": "https://cbic.org.br/cbic-e-ministerio-das-cidades-discutem-ampliacao-de-investimentos-em-requalificacao-urbana/",
    "source": "CBIC - Câmara Brasileira da Indústria da Construção",
@@ -1177,188 +1361,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://aredacao.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-25-at-18.41.07.jpeg"
-  },
-  {
-   "title": "Goiânia lança aluguel social de até R$ 700 para mulheres vítimas de violência",
-   "url": "https://diariodegoias.com.br/goiania-lanca-aluguel-social-de-ate-r-700-para-mulheres-vitimas-de-violencia/555646/",
-   "source": "Diário de Goiás",
-   "date": "2026-11-25T21:13:42Z",
-   "cat": "lancamentos",
-   "local": true,
-   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/11/25211120/goiania-lanca-aluguel-social-de-ate-r-700-para-mulheres-vitimas-de-violencia.webp"
-  },
-  {
-   "title": "Goiânia inicia aluguel social para mulheres vítimas de violência com 60 vagas",
-   "url": "https://www.jornalopcao.com.br/ultimas-noticias/goiania-inicia-aluguel-social-para-mulheres-vitimas-de-violencia-com-60-vagas-899955/",
-   "source": "Jornal Opção",
-   "date": "2026-11-25T20:54:50Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/25195113/1795636272-aluguel-social-prefeitura-de-goiania-mulheres-vitima-violencia-domestica.webp"
-  },
-  {
-   "title": "Temporal provoca alagamentos, bloqueios no trânsito e quedas de árvores em Goiânia",
-   "url": "https://aredacao.com.br/temporal-provoca-alagamentos-bloqueios-no-transito-e-quedas-de-arvores-em-goiania/",
-   "source": "A Redação",
-   "date": "2026-11-25T20:49:07Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://aredacao.com.br/wp-content/uploads/2026/11/marginal-botafogo.jpg"
-  },
-  {
-   "title": "Mulheres vítimas de violência terão aluguel social para reconstruir suas vidas em Goiânia",
-   "url": "https://www.goiania.go.gov.br/agora/mulheres-vitimas-de-violencia-terao-aluguel-social-para-reconstruir-suas-vidas-em-goiania",
-   "source": "Goiânia (Prefeitura)",
-   "date": "2026-11-25T20:49:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-25-at-16.32.25-1.jpeg"
-  },
-  {
-   "title": "Itaú vai financiar imóveis pelo Minha Casa, Minha Vida, começando pela Faixa 3 e pelo Pró-Cotista",
-   "url": "https://diariodopara.com.br/seu-bolso/caixa-ganha-concorrente-itau-entra-no-minha-casa-minha-vida-para-renda-de-ate-r-12-mil/",
-   "source": "Diário do Pará",
-   "date": "2026-11-25T20:12:11Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://uploads.diariodopara.com.br/imagens/2026/11/Disputa-de-Financiamento-Habitacional-1-1000x563.png"
-  },
-  {
-   "title": "Vendas de novas moradias nos EUA disparam e atingem maior nível em 10 meses",
-   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/vendas-de-novas-moradias-nos-eua-disparam-e-atingem-maior-nivel-em-10-meses/",
-   "source": "CNN Brasil",
-   "date": "2026-11-25T18:47:42Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2025binary_LYNXMPEL7J0GQ-BASEIMAGE.jpg?w=800&h=533&crop=1"
-  },
-  {
-   "title": "Transparência: Painel do ITBI permite consultar valores de imóveis e baixar dados em Excel",
-   "url": "https://www.vitoria.es.gov.br/noticia/transparencia-painel-do-itbi-permite-consultar-valores-de-imoveis-e-baixar-dados-em-excel-57832",
-   "source": "Prefeitura de Vitória",
-   "date": "2026-11-25T17:55:00Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://www.vitoria.es.gov.br/recursos/imagens/banco/2026/11/25/150391/normal@2x.jpg"
-  },
-  {
-   "title": "Hidrolândia lidera ranking goiano de evolução imobiliária com alta expressiva",
-   "url": "https://jornalmetropolitan.com.br/hidrolandia-lidera-ranking-goiano-de-evolucao-imobiliaria/",
-   "source": "Jornal Metropolitan",
-   "date": "2026-11-25T17:53:12Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/11/hidrolandia-lidera-ranking-goiano-de-evolucao-imobiliari-1795629127174-780x470.webp"
-  },
-  {
-   "title": "Boom imobiliário coloca Hidrolândia diante do desafio de crescer com planejamento",
-   "url": "https://www.jornalopcao.com.br/ultimas-noticias/cidade-do-interior-de-goias-fica-em-primeiro-lugar-no-ranking-de-evolucao-do-mercado-imobiliario-899758/",
-   "source": "Jornal Opção",
-   "date": "2026-11-25T17:30:34Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/25125054/1795611054-80fecca6-9cd9-41cb-a365-916ec0fd35f3.webp"
-  },
-  {
-   "title": "Cidade do interior de Goiás fica em primeiro lugar no ranking de evolução do mercado imobiliário",
-   "url": "https://www.jornalopcao.com.br/ultimas-noticias/cidade-do-interior-de-goias-fica-em-primeiro-lugar-no-ranking-de-evolucao-do-mercado-imobiliario-899758/",
-   "source": "Jornal Opção",
-   "date": "2026-11-25T17:30:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/25125054/1795611054-80fecca6-9cd9-41cb-a365-916ec0fd35f3.webp"
-  },
-  {
-   "title": "Parque Leolídio Caiado recebe programação de Natal no Goiânia 2 neste sábado (28)",
-   "url": "https://www.enquantoissoemgoias.com/noticia/4688/cidades/parque-leolidio-caiado-recebe-programacao-de-natal-no-goiania-2-neste-sabado-28.html",
-   "source": "Enquanto isso em Goias",
-   "date": "2026-11-25T15:57:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.enquantoissoemgoias.com/arquivos/noticias/4688/parque-leolidio-caiado-recebe-programacao-de-natal-no-goiania-2-neste-sabado-28.png"
-  },
-  {
-   "title": "Teto de juros do financiamento imobiliário \"vai ser resolvido\", acredita presidente do Bradesco",
-   "url": "https://secovi.com.br/teto-de-juros-do-financiamento-imobiliario-vai-ser-resolvido-acredita-presidente-do-bradesco/",
-   "source": "SECOVI-SP",
-   "date": "2026-11-25T15:42:19Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://secovi.com.br/wp-content/uploads/2026/11/SLJ_3371.jpg"
-  },
-  {
-   "title": "Obras do BRT Norte-Sul são retomadas em Goiânia",
-   "url": "https://g1.globo.com/go/goias/videos-bom-dia-go/video/obras-do-brt-norte-sul-sao-retomadas-em-goiania-15279632.ghtml",
-   "source": "G1",
-   "date": "2026-11-25T13:30:59Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://s01.video.glbimg.com/x720/15279632.jpg"
-  },
-  {
-   "title": "Mais de 100 requerimentos são registrados em três semanas do programa de regularização de ITBI",
-   "url": "https://tubarao.sc.gov.br/mais-de-100-requerimentos-sao-registrados-em-tres-semanas-do-programa-de-regularizacao-de-itbi/",
-   "source": "Prefeitura de Tubarão",
-   "date": "2026-11-25T12:58:49Z",
-   "cat": "regras",
-   "local": false,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Prefeitura de Goianira quer pagar R$ 500 mil a mais por pavimentação; TCM barra",
-   "url": "https://www.g5news.com.br/politica/prefeitura-de-goianira-tenta-pagar-quase-r-500-mil-a-mais-por-pavimentacao-tcm-descobre-e-barra",
-   "source": "G5News",
-   "date": "2026-11-25T12:29:50Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Contribuintes têm até segunda (30) para aproveitar descontos do Refis e do ITBI em Aparecida",
-   "url": "https://diariodegoias.com.br/contribuintes-tem-ate-segunda-30-para-aproveitar-descontos-do-refis-e-do-itbi-em-aparecida/555559/",
-   "source": "Diário de Goiás",
-   "date": "2026-11-25T11:56:42Z",
-   "cat": "regras",
-   "local": true,
-   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/07/14175324/aparecida-de-goiania-arquivo-secom-e1752494437887.webp"
-  },
-  {
-   "title": "Black Friday movimenta mercado imobiliário de Goiânia com condições especiais na compra de imóveis",
-   "url": "https://gazetadasemana.com.br/noticia/310125/black-friday-movimenta-mercado-imobiliario-de-goiania-com-condicoes-especiais-na-compra-de-imoveis",
-   "source": "Gazeta da Semana",
-   "date": "2026-11-25T10:04:32Z",
-   "cat": "mercado",
-   "local": true,
-   "img": ""
-  },
-  {
-   "title": "Condomínio não é empresa",
-   "url": "https://secovi.com.br/condominio-nao-e-empresa/",
-   "source": "SECOVI-SP",
-   "date": "2026-11-25T08:01:07Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://secovi.com.br/wp-content/uploads/2026/11/20261125-coluna.png"
-  },
-  {
-   "title": "Cerrado Galeria inaugura duas exposições individuais em Goiânia",
-   "url": "https://aredacao.com.br/cerrado-galeria-inaugura-duas-exposicoes-individuais-em-goiania/",
-   "source": "A Redação",
-   "date": "2026-11-25T00:13:50Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://aredacao.com.br/wp-content/uploads/2026/11/1-20-300x191.jpg"
-  },
-  {
-   "title": "Minha Casa Minha Vida ganha impulso com lançamentos em Goiânia",
-   "url": "https://www.jornalhoraextra.com.br/destaques/minha-casa-minha-vida-ganha-impulso-com-lancamentos-em-goiania",
-   "source": "Jornal Hora Extra",
-   "date": "2026-11-24T23:55:39Z",
-   "cat": "lancamentos",
-   "local": true,
-   "img": "https://www.jornalhoraextra.com.br/wp-content/uploads/2026/11/MCMV-ag-Brasil.jpg"
   }
  ]
 }
