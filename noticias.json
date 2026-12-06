@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-06T02:03:10Z",
+ "updated": "2026-12-06T17:38:23Z",
  "items": [
+  {
+   "title": "CBF pode deixar de custear logística da Série B e gerar mais despesas para Goiás e Atlético",
+   "url": "https://diariodegoias.com.br/556638-2/556638/",
+   "source": "Diário de Goiás",
+   "date": "2026-12-06T11:10:00Z",
+   "cat": "regras",
+   "local": true,
+   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/08/31104226/55497782647_7113aedddd_k.webp"
+  },
   {
    "title": "Presidente da Codego, Luiz Antônio Oliveira articula expansão industrial, defende beneficiamento de terras raras e projeta Goiás para além dos incentivos fiscais",
    "url": "https://www.jornalopcao.com.br/entrevista/presidente-da-codego-luiz-antonio-oliveira-articula-expansao-industrial-defende-beneficiamento-de-terras-raras-e-projeta-goias-para-alem-dos-incentivos-fiscais-902404/",
@@ -14,7 +23,7 @@
    "title": "Entre a esperança da casa própria e a insegurança da ocupação, famílias aguardam regularização em Aparecida",
    "url": "https://www.jornalopcao.com.br/ultimas-noticias/entre-a-esperanca-da-casa-propria-e-a-inseguranca-da-ocupacao-familias-aguardam-regularizacao-em-aparecida-902499/",
    "source": "Jornal Opção",
-   "date": "2026-12-06T00:00:01Z",
+   "date": "2026-12-06T00:00:00Z",
    "cat": "mercado",
    "local": true,
    "img": "https://cdn.jornalopcao.com.br/assets/2026/12/04193423/1796412859-IMG_6690-scaled.jpg"
@@ -27,6 +36,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/IMG-20261205-WA0172-scaled.jpg"
+  },
+  {
+   "title": "Obras da UBS do Grajaú em Goiânia devem terminar cinco meses antes do prazo",
+   "url": "https://jornalmetropolitan.com.br/obras-da-ubs-do-grajau-em-goiania-devem-terminar-cinco-meses-antes-do/",
+   "source": "Jornal Metropolitan",
+   "date": "2026-12-05T19:59:37Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/obras-da-ubs-do-grajau-em-goiania-devem-terminar-cinco-m-1796500626692-780x470.webp"
   },
   {
    "title": "Como serão os estúdios de 20 m² no Centro de Goiânia que apostam em aluguel por temporada e terão lavanderia coletiva e piscina",
@@ -56,6 +74,24 @@
    "img": "https://www.maisgoias.com.br/wp-content/uploads/2026/12/avenida-urbana-com-motociclistas-e-abrigo-azul-1796480208.webp"
   },
   {
+   "title": "Mercado imobiliário do DF bate recorde de vendas e sinaliza retomada após retração pós-pandemia",
+   "url": "https://gpsbrasilia.com.br/mercado-imobiliario-df-recorde-vendas/",
+   "source": "GPS Brasília",
+   "date": "2026-12-05T14:29:14Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://gpsbrasilia.com.br/wp-content/uploads/2026/06/gpsbrasilia-economia-imobiliario-12062026.jpg"
+  },
+  {
+   "title": "Acordo entre União e Prefeitura de Goiânia prevê regularização de imóveis de 500 famílias no Jardim Novo Mundo",
+   "url": "https://www.jornalopcao.com.br/cidades/uniao-e-prefeitura-de-goiania-firmam-acordo-para-regularizar-imoveis-de-500-familias-no-jardim-novo-mundo-902658/",
+   "source": "Jornal Metropolitan",
+   "date": "2026-12-05T13:54:11Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/05125551/1796475350-5574d5b3-0c80-444b-8620-f2bdec54b254.webp"
+  },
+  {
    "title": "III Mostra Artística do Faego celebra a cultura goiana no Teatro Goiânia",
    "url": "https://aredacao.com.br/iii-mostra-artistica-do-faego-celebra-a-cultura-goiana-no-teatro-goiania/",
    "source": "A Redação",
@@ -65,13 +101,22 @@
    "img": "https://aredacao.com.br/wp-content/uploads/2026/12/FAEGO-300x200.jpeg"
   },
   {
-   "title": "Acordo entre União e Prefeitura de Goiânia prevê regularização de imóveis de 500 famílias no Jardim Novo Mundo",
-   "url": "https://www.jornalopcao.com.br/cidades/uniao-e-prefeitura-de-goiania-firmam-acordo-para-regularizar-imoveis-de-500-familias-no-jardim-novo-mundo-902658/",
-   "source": "Jornal Opção",
-   "date": "2026-12-05T13:38:54Z",
-   "cat": "mercado",
+   "title": "Projeto Tour City, da Prefeitura de Goiânia, contrata dois primeiros guias turísticos",
+   "url": "https://daqui.opopular.com.br/geral/projeto-tour-city-da-prefeitura-de-goiania-contrata-dois-primeiros-guias-turisticos-1.3473935",
+   "source": "Daqui",
+   "date": "2026-12-05T10:42:44Z",
+   "cat": "regras",
    "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/05125551/1796475350-5574d5b3-0c80-444b-8620-f2bdec54b254.webp"
+   "img": "https://daqui.opopular.com.br/image/policy:1.3473888:1793146449/image.jpg?f=3x2"
+  },
+  {
+   "title": "Decoração de Natal pode render isenção de IPTU em Goiânia",
+   "url": "https://daqui.opopular.com.br/geral/decorac-o-de-natal-pode-render-isenc-o-de-iptu-em-goiania-1.3459852",
+   "source": "Daqui",
+   "date": "2026-12-05T10:32:36Z",
+   "cat": "regras",
+   "local": true,
+   "img": "https://daqui.opopular.com.br/image/policy:1.3459802:1790210887/image.jpg?f=3x2"
   },
   {
    "title": "Recordista no Autódromo de Goiânia elogia novo asfalto, mas alerta para falta de aderência antes da final do MOTO1000 GP",
@@ -119,7 +164,7 @@
    "img": "https://www.dm.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-16.13.23-1024x613-1.jpeg"
   },
   {
-   "title": "IPTU: GDF diz que tem de corrigir valor de 722 mil imóveis - Capital S/A",
+   "title": "IPTU: GDF diz que tem de corrigir valor de 722 mil imóveis",
    "url": "https://blogs.correiobraziliense.com.br/capital-sa/2026/12/04/iptu-gdf-diz-que-tem-de-corrigir-valor-de-722-mil-imoveis/",
    "source": "Correio Braziliense",
    "date": "2026-12-04T15:36:41Z",
@@ -128,7 +173,7 @@
    "img": "https://blogs.correiobraziliense.com.br/capital-sa/wp-content/uploads/sites/59/2026/12/IPTU.jpeg"
   },
   {
-   "title": "IPTU: GDF diz que tem de corrigir valor de 722 mil imóveis",
+   "title": "IPTU: GDF diz que tem de corrigir valor de 722 mil imóveis - Capital S/A",
    "url": "https://blogs.correiobraziliense.com.br/capital-sa/2026/12/04/iptu-gdf-diz-que-tem-de-corrigir-valor-de-722-mil-imoveis/",
    "source": "Correio Braziliense",
    "date": "2026-12-04T15:36:41Z",
@@ -323,8 +368,7 @@
    "date": "2026-12-02T20:20:07Z",
    "cat": "financiamento",
    "local": false,
-   "img": "",
-   "img_tried": true
+   "img": ""
   },
   {
    "title": "Prefeitura de Joinville começa a distribuir os carnês do IPTU 2027",
@@ -378,8 +422,7 @@
    "date": "2026-12-02T16:19:00Z",
    "cat": "cidade",
    "local": true,
-   "img": "https://www.goiasemdia.com.br/arquivos_personalizados/gera_foto/metatag_redes_sociais/arquivos_personalizados/uploads/noticias/fotos/seguranca-no-transito-e-tema-de-visita-do-prefeito-de-goiania-ao-tce-go-d47da9cd26.jpg?v=3",
-   "img_tried": true
+   "img": "https://www.goiasemdia.com.br/arquivos_personalizados/gera_foto/metatag_redes_sociais/arquivos_personalizados/uploads/noticias/fotos/seguranca-no-transito-e-tema-de-visita-do-prefeito-de-goiania-ao-tce-go-d47da9cd26.jpg?v=3"
   },
   {
    "title": "Seller celebra 45 anos de protagonismo imobiliário",
@@ -514,8 +557,7 @@
    "date": "2026-12-01T20:20:00Z",
    "cat": "cidade",
    "local": true,
-   "img": "",
-   "img_tried": true
+   "img": ""
   },
   {
    "title": "FGTS reduz entrada e parcelas do imóvel financiado",
@@ -533,8 +575,7 @@
    "date": "2026-12-01T19:45:03Z",
    "cat": "mercado",
    "local": true,
-   "img": "",
-   "img_tried": true
+   "img": ""
   },
   {
    "title": "Mulheres conseguem na Justiça reserva de moradias em Goiás após serem desclassificadas",
@@ -543,8 +584,7 @@
    "date": "2026-12-01T19:42:00Z",
    "cat": "mercado",
    "local": true,
-   "img": "",
-   "img_tried": true
+   "img": ""
   },
   {
    "title": "Goiânia terá drenagem ampliada e mais 4,8 km de BRT na Região Sul",
@@ -598,8 +638,7 @@
    "date": "2026-12-01T17:29:39Z",
    "cat": "financiamento",
    "local": false,
-   "img": "",
-   "img_tried": true
+   "img": ""
   },
   {
    "title": "Expresso 360 | Prêmio Top Imobiliário 2026 reconhece empresas, profissionais e iniciativas que impulsionam o mercado imobiliário goiano",
@@ -618,6 +657,15 @@
    "cat": "financiamento",
    "local": false,
    "img": "https://portal6.com.br/wp-content/uploads/2026/10/842992-20261008-151223-a3c584.jpg"
+  },
+  {
+   "title": "Grupo goiano participa de projeto de revitalização do centro de Belo Horizonte",
+   "url": "https://stgnews.com.br/grupo-goiano-participa-de-projeto-de-revitalizacao-do-centro-de-belo-horizonte/",
+   "source": "STG News",
+   "date": "2026-12-01T16:35:09Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://stgnews.com.br/wp-content/uploads/2026/12/736172.webp"
   },
   {
    "title": "Prefeito Sandro Mabel descarta início de obras na Avenida T-63 sem construtora qualificada",
@@ -756,6 +804,15 @@
    "local": false,
    "img": "",
    "img_tried": true
+  },
+  {
+   "title": "Governo de Goiás vai ceder área da Saneago para obras de ampliação do OBA",
+   "url": "https://g1.globo.com/go/goias/videos-ja-2-edicao/video/governo-de-goias-vai-ceder-area-da-saneago-para-obras-de-ampliacao-do-oba-15295784.ghtml",
+   "source": "G1",
+   "date": "2026-12-01T00:20:12Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://s01.video.glbimg.com/x720/15295784.jpg"
   },
   {
    "title": "Cresce demanda por apartamentos ultracompactos para moradia e locação em Goiânia",
@@ -929,15 +986,6 @@
    "img": "https://onzedemaio.com.br/wp-content/uploads/2026/11/itbi-aparecida.jpeg"
   },
   {
-   "title": "Decoração de Natal pode render isenção de IPTU em Goiânia",
-   "url": "https://daqui.opopular.com.br/geral/decorac-o-de-natal-pode-render-isenc-o-de-iptu-em-goiania-1.3459852",
-   "source": "Daqui",
-   "date": "2026-11-30T08:00:00Z",
-   "cat": "regras",
-   "local": true,
-   "img": "https://daqui.opopular.com.br/image/policy:1.3459802:1790210887/image.jpg?f=3x2"
-  },
-  {
    "title": "Construtoras paraenses somam contratos de mais de 500 milhões de reais em Goiás",
    "url": "https://estadodoparaonline.com/construtoras-paraenses-somam-contratos-de-mais-de-500-milhoes-de-reais-em-goias/",
    "source": "Estado do Pará Online",
@@ -1045,6 +1093,15 @@
    "cat": "regras",
    "local": true,
    "img": "https://aparecida.go.gov.br/wp-content/uploads/2026/11/whatsapp-image-2026-11-24-at-09-38-37.jpeg"
+  },
+  {
+   "title": "Mercado Aberto da Avenida Paranaíba será transformado em praça em Goiânia",
+   "url": "https://revistazelo.com.br/mercado-aberto-da-avenida-paranaiba-sera-transformado-em-praca-em-goiania/",
+   "source": "Zelo - Portal de Noticias",
+   "date": "2026-11-29T01:30:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://revistazelo.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-10.37.27-1.jpeg"
   },
   {
    "title": "Perspectiva adversa não impede expansão de novos negócios em Goiás",
@@ -1289,8 +1346,7 @@
    "date": "2026-11-27T14:37:00Z",
    "cat": "regras",
    "local": false,
-   "img": "",
-   "img_tried": true
+   "img": ""
   },
   {
    "title": "Governador vistoria obra de rodovia e entrega sede da PM em Abadia de Goiás – Agência Brasil Central",
@@ -1301,69 +1357,6 @@
    "local": true,
    "img": "",
    "img_tried": true
-  },
-  {
-   "title": "Penedo conquista mais 130 casas do Minha Casa, Minha Vida e chega a 580 moradias",
-   "url": "https://penedo.al.gov.br/2026/11/27/penedo-conquista-mais-130-casas-do-minha-casa-minha-vida-e-chega-a-580-moradias/",
-   "source": "Prefeitura de Penedo / AL",
-   "date": "2026-11-27T14:35:07Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://penedo.al.gov.br/wp-content/uploads/2026/11/amanda_lima_e_ronaldo_lopes_minhacasaminhavida.jpg"
-  },
-  {
-   "title": "Centro de Goiânia ganha nova praça no lugar do antigo Mercado Aberto",
-   "url": "https://jornalmetropolitan.com.br/centro-de-goiania-ganha-nova-praca-no-lugar-do-antigo-mercado-aberto/",
-   "source": "Jornal Metropolitan",
-   "date": "2026-11-27T14:18:36Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/11/centro-de-goiania-ganha-nova-praca-no-lugar-do-antigo-me-1795788786376-720x470.jpg"
-  },
-  {
-   "title": "Prefeitura de Goiânia vai transformar antigo Mercado Aberto da Avenida Paranaíba em praça",
-   "url": "https://jornalmetropolitan.com.br/mercado-aberto-avenida-paranaiba-praca-goiania/",
-   "source": "Jornal Metropolitan",
-   "date": "2026-11-27T14:18:32Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/11/prefeitura-de-goiania-vai-transformar-antigo-mercado-abe-1795788831966-780x470.jpg"
-  },
-  {
-   "title": "Vendas de imóveis de médio e alto padrão caem 12,4% no terceiro trimestre",
-   "url": "https://portas.com.br/noticias/vendas-de-imoveis-de-medio-e-alto-padrao-caem-124-no-terceiro-trimestre/",
-   "source": "Portas",
-   "date": "2026-11-27T14:12:50Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://uploads.portas.com.br/2026/11/Vendas-de-imoveis-de-medio-e-alto-padrao-caem-124-no-terceiro-trimestre-1536x1152.jpg"
-  },
-  {
-   "title": "Mercado Aberto de Goiânia dará lugar a uma praça; veja o que muda no Centro",
-   "url": "https://gazetaculturismo.com.br/mercado-aberto-de-goiania-dara-lugar-a-uma-praca-veja-o-que-muda-no-centro-da-capital/36387/",
-   "source": "Gazeta Culturismo",
-   "date": "2026-11-27T13:54:45Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.gazetaculturismo.com.br/wp-content/uploads/2026/11/mercado-aberto-de-goiania-dara-lugar-a-uma-praca-veja-o-que-muda-no-centro-da-capital.webp"
-  },
-  {
-   "title": "Mercado Aberto da Avenida Paranaíba será transformado em praça em Goiânia",
-   "url": "https://revistazelo.com.br/mercado-aberto-da-avenida-paranaiba-sera-transformado-em-praca-em-goiania/",
-   "source": "Notícia Toda Hora",
-   "date": "2026-11-27T13:43:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://revistazelo.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-10.37.27-1.jpeg"
-  },
-  {
-   "title": "Goiânia transformará Mercado Aberto em praça pública com previsão para 2027",
-   "url": "https://jornalmetropolitan.com.br/mercado-aberto-goiania-praca-publica-mabel/",
-   "source": "Jornal Metropolitan",
-   "date": "2026-11-27T13:18:17Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/11/goiania-transformara-mercado-aberto-em-praca-publica-com-1795785187422-780x470.webp"
   }
  ]
 }
