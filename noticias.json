@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-05T17:44:22Z",
+ "updated": "2026-12-06T02:03:10Z",
  "items": [
+  {
+   "title": "Presidente da Codego, Luiz Antônio Oliveira articula expansão industrial, defende beneficiamento de terras raras e projeta Goiás para além dos incentivos fiscais",
+   "url": "https://www.jornalopcao.com.br/entrevista/presidente-da-codego-luiz-antonio-oliveira-articula-expansao-industrial-defende-beneficiamento-de-terras-raras-e-projeta-goias-para-alem-dos-incentivos-fiscais-902404/",
+   "source": "Jornal Opção",
+   "date": "2026-12-06T00:00:10Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/04180836/1796407712-img_5667-scaled.webp"
+  },
+  {
+   "title": "Entre a esperança da casa própria e a insegurança da ocupação, famílias aguardam regularização em Aparecida",
+   "url": "https://www.jornalopcao.com.br/ultimas-noticias/entre-a-esperanca-da-casa-propria-e-a-inseguranca-da-ocupacao-familias-aguardam-regularizacao-em-aparecida-902499/",
+   "source": "Jornal Opção",
+   "date": "2026-12-06T00:00:01Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/04193423/1796412859-IMG_6690-scaled.jpg"
+  },
+  {
+   "title": "Prefeitura devolve ipê-rosa e bacuri à Praça Ciro Lisita após cinco meses de recuperação",
+   "url": "https://www.goiania.go.gov.br/agora/prefeitura-devolve-ipe-rosa-e-bacuri-a-praca-ciro-lisita-apos-cinco-meses-de-recuperacao",
+   "source": "Goiânia (Prefeitura)",
+   "date": "2026-12-05T23:38:55Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/IMG-20261205-WA0172-scaled.jpg"
+  },
   {
    "title": "Como serão os estúdios de 20 m² no Centro de Goiânia que apostam em aluguel por temporada e terão lavanderia coletiva e piscina",
    "url": "https://portal6.com.br/2026/12/05/como-serao-os-estudios-de-20-m%C2%B2-no-centro-de-goiania-que-apostam-em-aluguel-por-temporada-e-terao-lavanderia-coletiva-e-piscina/",
@@ -296,7 +323,8 @@
    "date": "2026-12-02T20:20:07Z",
    "cat": "financiamento",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Prefeitura de Joinville começa a distribuir os carnês do IPTU 2027",
@@ -350,7 +378,8 @@
    "date": "2026-12-02T16:19:00Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "https://www.goiasemdia.com.br/arquivos_personalizados/gera_foto/metatag_redes_sociais/arquivos_personalizados/uploads/noticias/fotos/seguranca-no-transito-e-tema-de-visita-do-prefeito-de-goiania-ao-tce-go-d47da9cd26.jpg?v=3",
+   "img_tried": true
   },
   {
    "title": "Seller celebra 45 anos de protagonismo imobiliário",
@@ -485,7 +514,8 @@
    "date": "2026-12-01T20:20:00Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "FGTS reduz entrada e parcelas do imóvel financiado",
@@ -503,7 +533,8 @@
    "date": "2026-12-01T19:45:03Z",
    "cat": "mercado",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Mulheres conseguem na Justiça reserva de moradias em Goiás após serem desclassificadas",
@@ -512,7 +543,8 @@
    "date": "2026-12-01T19:42:00Z",
    "cat": "mercado",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Goiânia terá drenagem ampliada e mais 4,8 km de BRT na Região Sul",
@@ -566,7 +598,8 @@
    "date": "2026-12-01T17:29:39Z",
    "cat": "financiamento",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Expresso 360 | Prêmio Top Imobiliário 2026 reconhece empresas, profissionais e iniciativas que impulsionam o mercado imobiliário goiano",
@@ -702,7 +735,8 @@
    "date": "2026-12-01T05:00:30Z",
    "cat": "mercado",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Goiânia: Prefeitura inicia instalação de Wi-Fi gratuito em praças e parques",
@@ -1255,7 +1289,8 @@
    "date": "2026-11-27T14:37:00Z",
    "cat": "regras",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Governador vistoria obra de rodovia e entrega sede da PM em Abadia de Goiás – Agência Brasil Central",
@@ -1329,34 +1364,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/11/goiania-transformara-mercado-aberto-em-praca-publica-com-1795785187422-780x470.webp"
-  },
-  {
-   "title": "'Goiânia não é para amador': morador lista flat a R$ 650 mil, aluguel ruim por R$ 2.500 e R$ 40 por 2 horas de estacionamento e avisa quem vem de fora",
-   "url": "https://portal6.com.br/2026/11/27/goiania-nao-e-para-amador-morador-lista-flat-a-r-650-mil-aluguel-ruim-por-r-2-500-e-r-40-por-2-horas-de-estacionamento-e-avisa-quem-vem-de-fora/",
-   "source": "Portal 6",
-   "date": "2026-11-27T13:15:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://portal6.com.br/wp-content/uploads/2026/11/influencer-goiania.webp"
-  },
-  {
-   "title": "Caminho alternativo para caminhões vai ligar BR-060 à BR-153; veja as 6 obras em Goiânia",
-   "url": "https://www.maisgoias.com.br/cidades/goiania/caminho-alternativo-para-caminhoes-vai-ligar-br-060-a-br-153-veja-obras/",
-   "source": "Mais Goiás",
-   "date": "2026-11-27T13:14:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Mercado Aberto dará lugar a praça pública em Goiânia; obras estão previstas para maio de 2027, diz Mabel",
-   "url": "https://www.jornalopcao.com.br/goiania/mercado-aberto-goiania-praca-obras-2027-900447/",
-   "source": "Jornal Opção",
-   "date": "2026-11-27T12:51:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/11/27123057/1795782655-whatsapp-image-2026-11-27-at-09-28-12-2.webp"
   }
  ]
 }
