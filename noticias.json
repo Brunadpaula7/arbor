@@ -1,14 +1,140 @@
 {
- "updated": "2026-12-12T02:08:38Z",
+ "updated": "2026-12-13T00:52:09Z",
  "items": [
   {
-   "title": "Após colocar marcapasso, Carlos Alberto de Nóbrega se aposenta; SBT exibirá reprises da “Praça é Nossa”",
-   "url": "https://www.jornalopcao.com.br/cidades/apos-colocar-marcapasso-carlos-alberto-de-nobrega-se-aposenta-sbt-exibira-reprises-da-praca-904443/",
+   "title": "Wagner Neto pode assumir secretaria estadual? Vontade de Cristiano Galindo não falta",
+   "url": "https://www.jornalopcao.com.br/bastidores/wagner-neto-pode-assumir-secretaria-estadual-vontade-de-cristiano-galindo-nao-falta-904653/",
    "source": "Jornal Opção",
-   "date": "2026-12-11T22:02:03Z",
+   "date": "2026-12-13T00:00:03Z",
+   "cat": "regras",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2025/06/IMG_9493-scaled.jpg"
+  },
+  {
+   "title": "Parque Mutirama assume papel central nas festividades de Goiânia e concentra principais eventos",
+   "url": "https://jornalmetropolitan.com.br/parque-mutirama-centro-celebracoes-goiania/",
+   "source": "Jornal Metropolitan",
+   "date": "2026-12-12T21:18:59Z",
    "cat": "cidade",
    "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/11215026/1797025825-carlos-alberto-nobrega-sbt_7010-jpg.webp"
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/parque-mutirama-assume-papel-central-nas-festividades-de-1797110286611-780x470.webp"
+  },
+  {
+   "title": "‘Difícil acesso’: Comurg detalha estratégia de poda da gameleira que caiu na Praça da Cirrose",
+   "url": "https://www.maisgoias.com.br/cidades/goiania/dificil-acesso-comurg-detalha-estrategia-de-poda-da-gameleira-que-caiu-na-praca-da-cirrose/",
+   "source": "Mais Goiás",
+   "date": "2026-12-12T20:56:41Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.maisgoias.com.br/wp-content/uploads/2026/12/foto_1200x675-1797107604.webp"
+  },
+  {
+   "title": "Avenida T-63 passará por obras de R$ 52 milhões e terá mudanças no trânsito em Goiânia",
+   "url": "https://www.dm.com.br/cotidiano/obras-avenida-t63-interdicoes-transito-goiania/",
+   "source": "Diário da Manhã",
+   "date": "2026-12-12T20:40:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.dm.com.br/wp-content/uploads/2026/12/avenida-t-63.jpg"
+  },
+  {
+   "title": "Presidente da FIM elogia novo asfalto do Autódromo de Goiânia: “Está impecável”",
+   "url": "https://diariodegoias.com.br/presidente-da-fim-elogia-novo-asfalto-do-autodromo-de-goiania-esta-impecavel/557373/",
+   "source": "Diário de Goiás",
+   "date": "2026-12-12T17:40:28Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/1781128289/2026/03/motogp-pista.webp"
+  },
+  {
+   "title": "Avenida T-63 passará por obras de recuperação do asfalto em trecho de quase 2 km, em Goiânia",
+   "url": "https://www.cbngoiania.com.br/tarde-cbn/avenida-t-63-passara-por-obras-de-recuperac-o-do-asfalto-em-trecho-de-quase-2-km-em-goiania-1.3491110",
+   "source": "CBN Goiânia",
+   "date": "2026-12-12T17:29:45Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.cbngoiania.com.br/image/policy:1.3491111:1797095869/image.jpg?f=3x2"
+  },
+  {
+   "title": "Prefeitura dá início às obras de recapeamento da T-63, em Goiânia",
+   "url": "https://g1.globo.com/google/amp/go/goias/videos-ja-1-edicao/video/prefeitura-da-inicio-as-obras-de-recapeamento-da-t-63-em-goiania-15330035.ghtml",
+   "source": "G1",
+   "date": "2026-12-12T16:50:58Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://s04.video.glbimg.com/x720/15330035.jpg"
+  },
+  {
+   "title": "Avenida T-63, em Goiânia, terá asfalto recuperado em obra de R$ 5,2 milhões; veja como fica o trânsito na região",
+   "url": "https://revistafactual.com.br/goiania/2026/12/12/obras-avenida-t-63-goiania-asfalto-recuperado-como-fica-o-transito-na-regiao/",
+   "source": "Revista Factual",
+   "date": "2026-12-12T16:05:49Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://revistafactual.com.br/wp-content/uploads/2026/12/avenida-t-63-goiania-foto-alex-malheiros.jpeg"
+  },
+  {
+   "title": "Desisti do imóvel na planta. Quanto posso perder da entrada e das parcelas?",
+   "url": "https://exame.com/mercado-imobiliario/desisti-do-imovel-na-planta-quanto-posso-perder-da-entrada-e-das-parcelas/",
+   "source": "Exame",
+   "date": "2026-12-12T16:02:54Z",
+   "cat": "regras",
+   "local": false,
+   "img": ""
+  },
+  {
+   "title": "Obras na Avenida T-63 começam neste sábado e vão mudar o trânsito em Goiânia; veja os trechos",
+   "url": "https://curtamais.com.br/goiania/obras-na-avenida-t-63-transito/",
+   "source": "Curta Mais - Goiânia",
+   "date": "2026-12-12T15:55:51Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://curtamais.com.br/goiania/wp-content/uploads/sites/2/2026/12/whatsapp-image-2026-12-11-at-15-05-26-1797026333.webp"
+  },
+  {
+   "title": "Prefeito Sandro Mabel lança obra de R$ 5,2 milhões para recuperar asfalto da Avenida T-63 em Goiânia",
+   "url": "https://jornalmetropolitan.com.br/avenida-t63-recuperacao-asfalto-goiania/",
+   "source": "Jornal Metropolitan",
+   "date": "2026-12-12T14:23:58Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/prefeito-sandro-mabel-lanca-obra-de-r-5-2-milhoes-para-r-1797085212957-780x470.jpg"
+  },
+  {
+   "title": "Avenida T-63 terá pavimento recuperado em obra de R$ 5,2 milhões",
+   "url": "https://www.goiania.go.gov.br/agora/avenida-t-63-tera-pavimento-recuperado-em-obra-de-r-52-milhoes",
+   "source": "Goiânia (Prefeitura)",
+   "date": "2026-12-12T13:50:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-09.43.17.jpeg"
+  },
+  {
+   "title": "Goiás destina recursos milionários do Funproduzir para melhorias viárias em quatro municípios da região Metropolitana",
+   "url": "https://jornalmetropolitan.com.br/obras-viarias-funproduzir-goias/",
+   "source": "Jornal Metropolitan",
+   "date": "2026-12-12T13:18:47Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/goias-destina-recursos-milionarios-do-funproduzir-para-m-1797081246712-780x470.webp"
+  },
+  {
+   "title": "Obras na Avenida T-63 vão alterar trânsito em Goiânia",
+   "url": "https://noticiatodahora.com.br/obras-na-avenida-t-63-vao-alterar-transito-em-goiania/",
+   "source": "Notícia Toda Hora",
+   "date": "2026-12-12T11:19:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://noticiatodahora.com.br/wp-content/uploads/2026/12/1.webp"
+  },
+  {
+   "title": "Receita e Comitê Gestor definem como estimar o valor de imóveis sem referência oficial",
+   "url": "https://portas.com.br/noticias/reforma-tributaria-venda-imoveis-redutor-ajuste/",
+   "source": "Portas",
+   "date": "2026-12-11T23:05:55Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://portas.com.br/wp-content/uploads/2026/03/iStock-1415840859.jpg"
   },
   {
    "title": "Obras na avenida T-63 vão alterar trânsito em Goiânia; veja trechos que serão interditados",
@@ -47,13 +173,13 @@
    "img": ""
   },
   {
-   "title": "Obras de R$ 100 milhões na Marginal Botafogo preveem retenção de 225 milhões de litros de água da chuva; entenda",
-   "url": "https://www.jornalopcao.com.br/infraestrutura/obras-de-r-100-milhoes-na-marginal-botafogo-preveem-retencao-de-225-milhoes-de-litros-de-agua-da-chuva-entenda-904244/",
-   "source": "Jornal Opção",
-   "date": "2026-12-11T16:36:37Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/11145258/1797000777-1782321457-chatgpt-image-24-de-jun-de-2026-14_17_28.webp"
+   "title": "Revisão do Plano Diretor: situação das grotas da capital é debatida na Câmara",
+   "url": "https://g1.globo.com/al/alagoas/videos-ab-2-edicao/video/revisao-do-plano-diretor-situacao-das-grotas-da-capital-e-debatida-na-camara-15327249.ghtml",
+   "source": "G1",
+   "date": "2026-12-11T16:16:52Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://s02.video.glbimg.com/x720/15327249.jpg"
   },
   {
    "title": "Residencial Vila Nova II",
@@ -63,6 +189,15 @@
    "cat": "mercado",
    "local": false,
    "img": ""
+  },
+  {
+   "title": "Vendas de imóveis novos em São Paulo caem 25,9% em outubro, e oferta chega a 102,4 mil unidades",
+   "url": "https://portas.com.br/noticias/vendas-imoveis-novos-sp-outubro-2026/",
+   "source": "Portas",
+   "date": "2026-12-11T12:25:22Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://uploads.portas.com.br/2026/12/social-buonaventura1955-istock-331524.jpg"
   },
   {
    "title": "Centro Operacional de Trânsito de Goiânia adota novo número de WhatsApp",
@@ -108,6 +243,15 @@
    "cat": "lancamentos",
    "local": false,
    "img": "https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/08/478e9c35-minha-casa-minha-vida-chega-a-58-dos-lancamentos-de-imoveis-e-bate-recorde.webp"
+  },
+  {
+   "title": "Núcleo de Desenvolvimento de Mulheres do Secovi-SP",
+   "url": "https://secovi.com.br/evento/nucleo-de-desenvolvimento-de-mulheres-do-secovisp-2027/",
+   "source": "Secovi-SP",
+   "date": "2026-12-10T21:10:46Z",
+   "cat": "mercado",
+   "local": false,
+   "img": ""
   },
   {
    "title": "Revelados os 100+ Mais influentes do mercado imobiliário em 2026",
@@ -236,6 +380,15 @@
    "img": "https://www.infomoney.com.br/wp-content/uploads/2026/07/construcao.png?fit=1000%2C635&quality=70&strip=all"
   },
   {
+   "title": "Secovi-SP divulga dados de outubro do mercado imobiliário",
+   "url": "https://secovi.com.br/secovi-sp-divulga-dados-de-outubro-do-mercado-imobiliario/",
+   "source": "Secovi-SP",
+   "date": "2026-12-10T08:00:00Z",
+   "cat": "mercado",
+   "local": false,
+   "img": ""
+  },
+  {
    "title": "Classe média perde força e Minha Casa Minha Vida deve ganhar mais espaço em 2027",
    "url": "https://www.infomoney.com.br/minhas-financas/classe-media-perde-forca-e-minha-casa-minha-vida-deve-ganhar-mais-espaco-em-2027/",
    "source": "InfoMoney",
@@ -243,6 +396,15 @@
    "cat": "financiamento",
    "local": false,
    "img": "https://www.infomoney.com.br/wp-content/uploads/2025/04/53804115232_02913618b5_o.jpg?fit=1170%2C700&quality=70&strip=all"
+  },
+  {
+   "title": "Goiânia atualiza número de WhatsApp para receber pedidos e denúncias de trânsito",
+   "url": "https://cbngoiania.com.br/cbn-goiania/goiania-atualiza-numero-de-whatsapp-para-receber-pedidos-e-denuncias-de-transito-1.3489817",
+   "source": "CBN Goiânia",
+   "date": "2026-12-10T00:47:02Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cbngoiania.com.br/image/policy:1.3488966:1796831383/image.jpg?f=3x2"
   },
   {
    "title": "MP-BA aponta que Seabra está há mais de uma década sem atualizar o Plano Diretor",
@@ -287,7 +449,8 @@
    "date": "2026-12-09T19:24:00Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Shoppings de Goiás manterão horários de funcionamento apesar da escala 5×2, afirma Secovi",
@@ -715,7 +878,7 @@
   {
    "title": "Consciente Construtora e Incorporadora conquista três reconhecimentos no Prêmio Top Imobiliário 2026",
    "url": "https://www.paulomelo.blog.br/2026/12/consciente-construtora-e-incorporadora.html",
-   "source": "Sala da Notícia",
+   "source": "Portal Revista Kdea 360",
    "date": "2026-12-07T19:06:22Z",
    "cat": "lancamentos",
    "local": false,
@@ -767,6 +930,15 @@
    "img": "https://universo.coop/wp-content/uploads/2026/12/jk1-1536x813-1.jpg"
   },
   {
+   "title": "Retrospectiva 2026: sob o comando de Karla Moreira, Santa Terezinha de Goiás avança em obras, habitação, saúde e valorização cultural",
+   "url": "https://tvcbrasil.com.br/noticia/45939/retrospectiva-2026-sob-o-comando-de-karla-moreira-santa-terezinha-de-goias-avanca-em-obras-habitacao-saude-e-valorizacao-cultural",
+   "source": "TVC Brasil",
+   "date": "2026-12-07T14:47:10Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://tvcbrasil.com.br/images/noticias/45939/ceace9a5fd98e77466e7dad4a781d4d6.jpg"
+  },
+  {
    "title": "Procura por programa de incentivo à regularização do ITBI segue intensa em Tubarão",
    "url": "https://tubarao.sc.gov.br/procura-por-programa-de-incentivo-a-regularizacao-do-itbi-segue-intensa-em-tubarao/",
    "source": "Prefeitura de Tubarão",
@@ -811,6 +983,15 @@
    "cat": "regras",
    "local": false,
    "img": "https://images.jota.info/wp-content/uploads/2026/11/holding-imobiliaria-reforma-tributaria-mudanca.jpg"
+  },
+  {
+   "title": "Agentes de endemias vão visitar cerca de 5 mil imóveis em Aparecida",
+   "url": "https://g1.globo.com/go/goias/videos-bom-dia-go/video/agentes-de-endemias-vao-visitar-cerca-de-5-mil-imoveis-em-aparecida-15313401.ghtml",
+   "source": "G1",
+   "date": "2026-12-07T12:18:21Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://s02.video.glbimg.com/x720/15313401.jpg"
   },
   {
    "title": "GARE11 negocia venda de sete imóveis por R$ 490 milhões",
@@ -1171,186 +1352,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://cdn.jornalopcao.com.br/assets/2026/12/03124433/1796301869-whatsapp-image-2026-12-03-at-09-42-50-scaled.webp"
-  },
-  {
-   "title": "As mudanças de Mabel estão melhorando o trânsito de Goiânia? Sim, mas o desafio está longe de terminar",
-   "url": "https://folhaz.com.br/blog-do-coelho/mudancas-mabel-melhoram-transito-goiania-desafio-mobilidade/",
-   "source": "Folha Z",
-   "date": "2026-12-03T10:47:39Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://folhaz.com.br/wp-content/uploads/2026/12/transito-goiania-sinaleito-inteligente.jpeg"
-  },
-  {
-   "title": "Duas construtoras do Pará acumulam contratos de mais de R$ 500 mi em Goiás",
-   "url": "https://www.portalolavodutra.com.br/materias/duas_construtoras_do_para_acumulam_contratos_de_mais_de_r$_500_mi_em_goias",
-   "source": "Coluna Olavo Dutra",
-   "date": "2026-12-03T09:04:09Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://www.portalolavodutra.com.br/uploads/6b0c17b9a1030.webp"
-  },
-  {
-   "title": "Incorporadora Vê Moradia Estudantil Como 'Produto Anticrise' do Mercado Imobiliário e Mira R$ 1 Bilhão até 2030",
-   "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/altma-expande-moradia-estudantil/",
-   "source": "Forbes Brasil",
-   "date": "2026-12-03T08:00:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://forbes.com.br/wp-content/uploads/2026/12/Novo-Tamanho-Site-11-1200x675.jpg"
-  },
-  {
-   "title": "CBIC apresenta questionamentos ao Ministério do Trabalho e Emprego sobre a implementação da escala 5×2",
-   "url": "https://cbic.org.br/cbic-apresenta-questionamentos-ao-ministerio-do-trabalho-e-emprego-sobre-a-implementacao-da-escala-5x2/",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "date": "2026-12-02T22:28:34Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://cbic.org.br/wp-content/uploads/2026/12/ser2155-scaled-e1796237605752.jpg"
-  },
-  {
-   "title": "Incorporadoras e administradoras devem atuar juntas desde a concepção do empreendimento, defendem vice-presidentes do Secovi-SP",
-   "url": "https://secovi.com.br/incorporadoras-e-administradoras-devem-atuar-juntas-desde-a-concepcao-do-empreendimento-defendem-vice-presidentes-do-secovi-sp/",
-   "source": "SECOVI-SP",
-   "date": "2026-12-02T21:28:09Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://secovi.com.br/wp-content/uploads/2026/12/SLJ_3765-scaled.jpg"
-  },
-  {
-   "title": "Orçamento do FGTS de R$ 144,5 bilhões desafia planejamento do crédito imobiliário",
-   "url": "https://brasilinovador.com.br/orcamento-do-fgts-de-r-1445-bilhoes-para-2027-projeta-sustentacao-da-habitacao-popular-e-desafia-planejamento-do-credito-imobiliario/",
-   "source": "Brasil Inovador",
-   "date": "2026-12-02T21:20:09Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://brasilinovador.com.br/wp-content/uploads/2026/09/brasil-inovador-11.jpg"
-  },
-  {
-   "title": "Prefeitura de Joinville começa a distribuir os carnês do IPTU 2027",
-   "url": "https://www.joinville.sc.gov.br/noticias/prefeitura-de-joinville-comeca-a-distribuir-os-carnes-do-iptu-2027/",
-   "source": "Prefeitura de Joinville",
-   "date": "2026-12-02T19:47:00Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://www.joinville.sc.gov.br/wp-content/uploads/2026/12/iptu-800x533.jpeg"
-  },
-  {
-   "title": "Obras da segunda etapa do BRT Norte-Sul começam em Goiânia",
-   "url": "https://noticias.r7.com/goias/obras-da-segunda-etapa-do-brt-norte-sul-comecam-em-goiania-02122026/",
-   "source": "R7",
-   "date": "2026-12-02T18:29:31Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/Z2YAAVJDTVHFJBSMUZJCYIZ65Y.jpg?smart=true&auth=46fbb4543742b781709c70282822840bebff09f0fb09dbfe0a8222fe8b067938&width=1200&height=630"
-  },
-  {
-   "title": "Obras de revitalização transformam praça da Vila Redenção em Goiânia",
-   "url": "https://jornalmetropolitan.com.br/revitalizacao-renova-estrutura-de-praca-na-vila-redencao/",
-   "source": "Jornal Metropolitan",
-   "date": "2026-12-02T18:15:15Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/obras-de-revitalizacao-transformam-praca-da-vila-redenca-1796235248929-780x470.jpg"
-  },
-  {
-   "title": "Atibaia Construída documenta mais de 60 imóveis históricos e ganha lançamento no Cine Foto Clube",
-   "url": "https://www.circuitodenoticias.com.br/noticia/atibaia-construidadocumenta-mais-de-60-imoveis-historicos-e-ganha-lancamento-no-cine-foto-clube",
-   "source": "Circuito de Notícias",
-   "date": "2026-12-02T16:58:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://painel.circuitodenoticias.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-14.50.57.jpeg"
-  },
-  {
-   "title": "Mercado imobiliário de Niterói supera R$ 2 bilhões em vendas",
-   "url": "https://errejotanoticias.com.br/mercado-imobiliario-de-niteroi-supera-r-2-bilhoes-em-vendas/",
-   "source": "ErreJota Notícias",
-   "date": "2026-12-02T16:40:00Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://errejotanoticias.com.br/wp-content/uploads/2026/12/premio-ademi-3.jpeg"
-  },
-  {
-   "title": "Segurança no trânsito é tema de visita do prefeito de Goiânia ao TCE-GO",
-   "url": "https://www.goiasemdia.com.br/noticias/seguranca-no-transito-e-tema-de-visita-do-prefeito-de-goiania-ao-tce-go",
-   "source": "Portal Goiás em Dia",
-   "date": "2026-12-02T16:19:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.goiasemdia.com.br/arquivos_personalizados/gera_foto/metatag_redes_sociais/arquivos_personalizados/uploads/noticias/fotos/seguranca-no-transito-e-tema-de-visita-do-prefeito-de-goiania-ao-tce-go-d47da9cd26.jpg?v=3"
-  },
-  {
-   "title": "Mabel aposta em obras para melhorar trânsito e resolver gargalos de Goiânia",
-   "url": "https://www.diariodeaparecida.com.br/2026/12/02/mabel-aposta-em-obras-para-melhorar-transito-e-resolver-gargalos-de-goiania/",
-   "source": "Diario de Aparecida",
-   "date": "2026-12-02T14:57:09Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://i0.wp.com/www.diariodeaparecida.com.br/wp-content/uploads/2026/12/Sandro-Mabel-Reproducao.jpg?fit=768%2C511&ssl=1"
-  },
-  {
-   "title": "Confira datas dos concertos de Natal da Orquestra Sinfônica de Goiânia no Parque Mutirama",
-   "url": "https://www.goiania.go.gov.br/agora/confira-datas-dos-concertos-de-natal-da-orquestra-sinfonica-de-goiania-no-parque-mutirama",
-   "source": "Goiânia (Prefeitura)",
-   "date": "2026-12-02T14:04:17Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-07.47.45s.jpeg"
-  },
-  {
-   "title": "Uniube adquire prédio do antigo BRB na Avenida Goiás e abrirá campus para 3 mil alunos no Centro de Goiânia",
-   "url": "https://radiobandeirantesgoiania.com.br/uniube-adquire-predio-do-antigo-brb-na-avenida-goias-e-abrira-campus-para-3-mil-alunos-no-centro-de-goiania/",
-   "source": "Rádio Bandeirantes Goiânia",
-   "date": "2026-12-02T13:18:07Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://radiobandeirantesgoiania.com.br/wp-content/uploads/2026/12/Centro-de-Goiania-uniube-5.jpeg"
-  },
-  {
-   "title": "ALTMA conquista Top de Marketing ADVB-PR com case de moradia universitária",
-   "url": "https://adnews.com.br/post/altma-conquista-top-de-marketing-advb-pr-com-case-de-moradia-universitaria",
-   "source": "AdNews Brasil",
-   "date": "2026-12-02T12:57:23Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://adnews.nyc3.digitaloceanspaces.com/media/f7a554aa750db70eff15b78b6e6dc991.webp"
-  },
-  {
-   "title": "Mabel lança obras para avançar com BRT Norte-Sul e melhorar drenagem na Região Sul de Goiânia",
-   "url": "https://revistafactual.com.br/goiania/2026/12/02/mabel-lanca-obras-brt-norte-sul-goiania-drenagem-regiao-sul/",
-   "source": "Revista Factual",
-   "date": "2026-12-02T11:26:52Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://revistafactual.com.br/wp-content/uploads/2026/12/prefeito-sandro-mabel-lancamento-obras-brt-norte-sul-e-drenagem-regiao-sul-foto-joabe-mendonca.jpeg"
-  },
-  {
-   "title": "SFH: entenda como funciona o Sistema Financeiro de Habitação",
-   "url": "https://www.serasa.com.br/credito/blog/sfh/",
-   "source": "Serasa",
-   "date": "2026-12-02T08:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://cdn.builder.io/api/v1/image/assets%2Fb212bb18f00a40869a6cd42f77cbeefc%2F6250421412bb4732a8c321988e359f8c"
-  },
-  {
-   "title": "Habitação: Minha Casa Minha Vida registra mais de 7 mil inscrições em dois dias",
-   "url": "https://maraba.pa.gov.br/habitacao-minha-casa-minha-vida/",
-   "source": "Prefeitura de Marabá",
-   "date": "2026-12-02T08:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": ""
-  },
-  {
-   "title": "Seller celebra 45 anos de protagonismo imobiliário",
-   "url": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/02/seller-celebra-45-anos-de-protagonismo-imobiliario-1.ghtml",
-   "source": "Valor Econômico",
-   "date": "2026-12-02T08:00:00Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png"
   }
  ]
 }
