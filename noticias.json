@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-13T00:52:09Z",
+ "updated": "2026-12-14T00:29:54Z",
  "items": [
+  {
+   "title": "Famílias vulneráveis poderão receber apoio para reformar calçadas em Goiânia",
+   "url": "https://opopular.com.br/cidades/familias-vulneraveis-poder-o-receber-apoio-para-reformar-calcadas-em-goiania-1.3491289",
+   "source": "O Popular",
+   "date": "2026-12-13T22:50:03Z",
+   "cat": "cidade",
+   "local": true,
+   "img": ""
+  },
+  {
+   "title": "Programa Conquista Mais Verde avança e leva arborização à praça do loteamento Terras do Remanso",
+   "url": "https://arenadenoticias.com.br/noticia/189508/programa-conquista-mais-verde-avanca-e-leva-arborizacao-a-praca-do-loteamento-terras-do-remanso",
+   "source": "Arena de Notícias",
+   "date": "2026-12-13T22:16:04Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://str1.lnmimg.net/img/2026/12/13/abd34ea49aa617528a396eb1bd0fd1c7.webp"
+  },
+  {
+   "title": "Monitori avalia queda de 1,3% nos lançamentos e avanço de 5,3% nas vendas do setor imobiliário",
+   "url": "https://brasilinovador.com.br/monitori-avalia-queda-de-13-nos-lancamentos-e-avanco-de-53-nas-vendas-do-setor-imobiliario/",
+   "source": "Brasil Inovador",
+   "date": "2026-12-13T18:10:07Z",
+   "cat": "lancamentos",
+   "local": false,
+   "img": "https://brasilinovador.com.br/wp-content/uploads/2026/09/brasil-inovador-11.jpg"
+  },
+  {
+   "title": "Goiânia soma R$ 1,2 bilhão em obras e serviços em diferentes fases de licitação",
+   "url": "https://diariodegoias.com.br/goiania-soma-r-12-bilhao-em-obras-e-servicos-em-diferentes-fases-de-licitacao/557448/",
+   "source": "Diário de Goiás",
+   "date": "2026-12-13T17:25:51Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/13172258/08a11dd5-6b47-4ba5-9cdf-c1c0859172b5.webp"
+  },
+  {
+   "title": "Parque de Exposições de Goiânia passará por revitalização a partir de janeiro",
+   "url": "https://www.jornalopcao.com.br/ultimas-noticias/parque-de-exposicoes-de-goiania-passara-por-revitalizacao-a-partir-de-janeiro-904699/",
+   "source": "Jornal Opção",
+   "date": "2026-12-13T16:12:21Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2025/05/IMG_1815-scaled.jpg"
+  },
+  {
+   "title": "Tasso Jayme assume nova gestão da SGPA com projetos de modernização do Parque Agropecuário de Goiânia",
+   "url": "https://aredacao.com.br/tasso-jayme-assume-nova-gestao-da-sgpa-com-projetos-de-modernizacao-do-parque-agropecuario-de-goiania/",
+   "source": "A Redação",
+   "date": "2026-12-13T14:54:38Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://aredacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.36.12.jpeg"
+  },
+  {
+   "title": "LCI perde isenção em 2027 e pode deixar a parcela do imóvel mais cara; veja a conta",
+   "url": "https://exame.com/mercado-imobiliario/com-ir-de-5-na-lci-financiar-imovel-de-r-375-mil-pode-exigir-renda-de-r-128-mil/",
+   "source": "Exame",
+   "date": "2026-12-13T13:04:13Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": ""
+  },
+  {
+   "title": "Carta de Brasília propõe destinar imóveis públicos ociosos à habitação popular e à geração de receitas",
+   "url": "https://www.jornalopcao.com.br/ultimas-noticias/carta-de-brasilia-propoe-destinar-imoveis-publicos-ociosos-a-habitacao-popular-e-a-geracao-de-receitas-904678/",
+   "source": "Jornal Opção",
+   "date": "2026-12-13T12:47:46Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/08/19212944/1787174983-whatsapp-image-2026-08-19-at-17-45-36-1.webp"
+  },
   {
    "title": "Wagner Neto pode assumir secretaria estadual? Vontade de Cristiano Galindo não falta",
    "url": "https://www.jornalopcao.com.br/bastidores/wagner-neto-pode-assumir-secretaria-estadual-vontade-de-cristiano-galindo-nao-falta-904653/",
@@ -18,15 +90,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/parque-mutirama-assume-papel-central-nas-festividades-de-1797110286611-780x470.webp"
-  },
-  {
-   "title": "‘Difícil acesso’: Comurg detalha estratégia de poda da gameleira que caiu na Praça da Cirrose",
-   "url": "https://www.maisgoias.com.br/cidades/goiania/dificil-acesso-comurg-detalha-estrategia-de-poda-da-gameleira-que-caiu-na-praca-da-cirrose/",
-   "source": "Mais Goiás",
-   "date": "2026-12-12T20:56:41Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.maisgoias.com.br/wp-content/uploads/2026/12/foto_1200x675-1797107604.webp"
   },
   {
    "title": "Avenida T-63 passará por obras de R$ 52 milhões e terá mudanças no trânsito em Goiânia",
@@ -173,6 +236,15 @@
    "img": ""
   },
   {
+   "title": "Distratos imobiliários crescem no Brasil com juros, crédito restrito e atrasos",
+   "url": "https://oglobo.globo.com/patrocinado/pulse-brand/noticia/2026/12/11/distratos-imobiliarios-crescem-no-brasil-com-juros-credito-restrito-e-atrasos-1.ghtml",
+   "source": "O GLOBO",
+   "date": "2026-12-11T16:31:43Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://s2-oglobo.glbimg.com/JSeoMgxdLVUSPYPjXIPPxiF6Um8=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/I/l/HJdDz1TPSV10sCMBqonQ/144780.jpg"
+  },
+  {
    "title": "Revisão do Plano Diretor: situação das grotas da capital é debatida na Câmara",
    "url": "https://g1.globo.com/al/alagoas/videos-ab-2-edicao/video/revisao-do-plano-diretor-situacao-das-grotas-da-capital-e-debatida-na-camara-15327249.ghtml",
    "source": "G1",
@@ -180,6 +252,24 @@
    "cat": "regras",
    "local": false,
    "img": "https://s02.video.glbimg.com/x720/15327249.jpg"
+  },
+  {
+   "title": "Taxa do lixo abaixo de R$ 9? Estudo aponta que sete em cada dez imóveis de Goiânia poderiam pagar menos",
+   "url": "https://www.maisgoias.com.br/cidades/goiania/estudo-do-ifg-propoe-taxa-do-lixo-entre-r-887-e-r-1544-em-goiania/",
+   "source": "Mais Goiás",
+   "date": "2026-12-11T16:11:10Z",
+   "cat": "financiamento",
+   "local": true,
+   "img": "https://uploads.maisgoias.com.br/2026/11/coleta-lixo-goiania-mais-goias-1795804471.webp"
+  },
+  {
+   "title": "Mabel diz que, se a Câmara rejeitar os projetos, Goiânia pode ter de devolver R$ 200 milhões e ficar sem obras na Marginal Botafogo",
+   "url": "https://www.jornalopcao.com.br/ultimas-noticias/mabel-diz-que-se-a-camara-rejeitar-os-projetos-goiania-pode-ter-de-devolver-r-200-milhoes-e-ficar-sem-obras-na-marginal-botafogo-904200/",
+   "source": "Jornal Opção",
+   "date": "2026-12-11T13:15:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2025/05/IMG_9613-scaled.jpg"
   },
   {
    "title": "Residencial Vila Nova II",
@@ -251,6 +341,16 @@
    "date": "2026-12-10T21:10:46Z",
    "cat": "mercado",
    "local": false,
+   "img": "",
+   "img_tried": true
+  },
+  {
+   "title": "Secovi-SP: mercado imobiliário tem queda nos lançamentos e nas vendas em outubro",
+   "url": "https://investalk.bb.com.br/radar/secovi-sp-mercado-imobiliario-tem-queda-nos-lancamentos-e-nas-vendas-em-outubro-2",
+   "source": "InvesTalk",
+   "date": "2026-12-10T21:01:00Z",
+   "cat": "lancamentos",
+   "local": false,
    "img": ""
   },
   {
@@ -261,6 +361,15 @@
    "cat": "mercado",
    "local": false,
    "img": "https://imobireport.com.br/app/uploads/2026/12/Revelados-os-100-Mais-influentes-do-mercado-imobiliario-em-2026-B.jpeg"
+  },
+  {
+   "title": "Secovi-SP orienta empresas a priorizar caixa e liquidez em 2027, ano de juros altos e inflação pressionada",
+   "url": "https://secovi.com.br/secovi-sp-orienta-empresas-a-priorizar-caixa-e-liquidez-em-2027-ano-de-juros-altos-e-inflacao-pressionada/",
+   "source": "Secovi-SP",
+   "date": "2026-12-10T19:50:24Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": ""
   },
   {
    "title": "Sorteio de 200 moradias do Minha Casa, Minha Vida será realizado nesta sexta-feira (11) em Timon",
@@ -314,7 +423,17 @@
    "date": "2026-12-10T13:14:00Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
+  },
+  {
+   "title": "Classe média perde força e Minha Casa Minha Vida deve ganhar mais espaço em 2027",
+   "url": "https://www.infomoney.com.br/minhas-financas/classe-media-perde-forca-e-minha-casa-minha-vida-deve-ganhar-mais-espaco-em-2027/",
+   "source": "InfoMoney",
+   "date": "2026-12-10T13:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://www.infomoney.com.br/wp-content/uploads/2025/04/53804115232_02913618b5_o.jpg?fit=1170%2C700&quality=70&strip=all"
   },
   {
    "title": "Governo de Goiás prevê R$ 39,6 milhões para obras na Região Metropolitana de Goiânia",
@@ -387,15 +506,6 @@
    "cat": "mercado",
    "local": false,
    "img": ""
-  },
-  {
-   "title": "Classe média perde força e Minha Casa Minha Vida deve ganhar mais espaço em 2027",
-   "url": "https://www.infomoney.com.br/minhas-financas/classe-media-perde-forca-e-minha-casa-minha-vida-deve-ganhar-mais-espaco-em-2027/",
-   "source": "InfoMoney",
-   "date": "2026-12-10T01:25:16Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://www.infomoney.com.br/wp-content/uploads/2025/04/53804115232_02913618b5_o.jpg?fit=1170%2C700&quality=70&strip=all"
   },
   {
    "title": "Goiânia atualiza número de WhatsApp para receber pedidos e denúncias de trânsito",
@@ -486,7 +596,8 @@
    "date": "2026-12-09T13:22:00Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Trincheira pode ser construída no lugar de rotatória, em Goiânia",
@@ -759,6 +870,15 @@
    "img": "https://uploads.portas.com.br/2026/12/social-bcbsbcaio-acquestaistock-331100-1.jpg"
   },
   {
+   "title": "Dengue: Aparecida e Goiânia fazem força-tarefa e visitam cinco mil imóveis",
+   "url": "https://onzedemaio.com.br/dengue-aparecida-e-goiania-fazem-forca-tarefa-e-visitam-cinco-mil-imoveis/",
+   "source": "Jornal Onze de Maio",
+   "date": "2026-12-08T08:37:28Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://onzedemaio.com.br/wp-content/uploads/2026/12/Agentes-da-dengue-procuram-focos-do-mosquito.jpeg"
+  },
+  {
    "title": "Quasar Cia. de Dança estreia espetáculo “PUTZ!” e revisita obra de 1999 em Goiânia",
    "url": "https://revistazelo.com.br/quasar-cia-de-danca-estreia-espetaculo-putz-e-revisita-obra-de-1999-em-goiania/",
    "source": "Zelo - Portal de Noticias",
@@ -831,6 +951,15 @@
    "img": "https://cdn.jornalopcao.com.br/assets/2023/04/Condominio-Jardins-1-Foto-de-Euler-de-Franca-Belem.jpg"
   },
   {
+   "title": "Prefeituras de Aparecida e Goiânia fazem força-tarefa contra a dengue em cinco mil imóveis",
+   "url": "https://aredacao.com.br/prefeituras-de-aparecida-e-goiania-fazem-forca-tarefa-contra-a-dengue-em-cinco-mil-imoveis/",
+   "source": "Transmissão Política",
+   "date": "2026-12-07T21:36:07Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://aredacao.com.br/wp-content/uploads/2026/12/8-4-300x191.jpg"
+  },
+  {
    "title": "Goiânia terá mais de R$ 3 bilhões em obras até 2028, diz secretário",
    "url": "https://transmissaopolitica.com.br/cidades/2026/12/07/goiania-3-bilhoes-obras-2028-jarbas-rodrigues/",
    "source": "Transmissão Política",
@@ -865,15 +994,6 @@
    "cat": "mercado",
    "local": true,
    "img": "https://portalnoticiasgoias.com.br/wp-content/uploads/2026/12/camara-aparecida-aprova-entrada-agentes-imoveis-dengue.jpg"
-  },
-  {
-   "title": "Prefeituras de Aparecida e Goiânia fazem força-tarefa contra a dengue em cinco mil imóveis",
-   "url": "https://aredacao.com.br/prefeituras-de-aparecida-e-goiania-fazem-forca-tarefa-contra-a-dengue-em-cinco-mil-imoveis/",
-   "source": "Prefeitura de Aparecida de Goiânia",
-   "date": "2026-12-07T19:48:28Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://aredacao.com.br/wp-content/uploads/2026/12/8-4-300x191.jpg"
   },
   {
    "title": "Consciente Construtora e Incorporadora conquista três reconhecimentos no Prêmio Top Imobiliário 2026",
@@ -967,6 +1087,15 @@
    "img": "https://uploads.portas.com.br/2026/12/social-camorim-atrai-construtoras-e-amplia-vendas-no-rio-331275.jpg"
   },
   {
+   "title": "Vai financiar a casa própria? Esperar 2027 pode sair mais caro",
+   "url": "https://grupoabcnews.com.br/noticia/48011/vai-financiar-a-casa-propria-esperar-2027-pode-sair-mais-caro",
+   "source": "Portal ABC News",
+   "date": "2026-12-07T14:06:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": ""
+  },
+  {
    "title": "Mabel entrega extensão do Cmei Condomínio Rio Branco com 140 vagas",
    "url": "https://www.goiania.go.gov.br/agora/mabel-entrega-extensao-do-cmei-condominio-rio-branco-com-140-vagas",
    "source": "Goiânia (Prefeitura)",
@@ -1003,6 +1132,15 @@
    "img": "https://cdn.clubefii.com.br/press/wp-content/uploads/2026/12/07/pao-acucar-angelica.jpg"
   },
   {
+   "title": "Dois em cada três moradores de Goiânia vivem em ruas com obstáculos nas calçadas",
+   "url": "https://www.maisgoias.com.br/cidades/goiania/dois-em-cada-tres-moradores-de-goiania-vivem-em-ruas-com-obstaculos-nas-calcadas/",
+   "source": "POSITIVA FM",
+   "date": "2026-12-07T12:08:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.maisgoias.com.br/wp-content/uploads/2026/12/avenida-urbana-com-motociclistas-e-abrigo-azul-1796480208.webp"
+  },
+  {
    "title": "Como funciona uma imobiliária que trabalha só com imóveis na planta e em obras",
    "url": "https://www.ultimahoraonline.com.br/noticia/como-funciona-uma-imobiliaria-que-trabalha-so-com-imoveis-na-planta-e-em-obras",
    "source": "Ultima Hora Online",
@@ -1028,6 +1166,15 @@
    "cat": "regras",
    "local": true,
    "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/08/31104226/55497782647_7113aedddd_k.webp"
+  },
+  {
+   "title": "Brinquedos são doados a crianças no Parque Mutirama, em Goiânia",
+   "url": "https://g1.globo.com/go/goias/videos-ja-2-edicao/video/brinquedos-sao-doados-a-criancas-no-parque-mutirama-em-goiania-15312253.ghtml",
+   "source": "G1",
+   "date": "2026-12-06T00:49:22Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://s02.video.glbimg.com/x720/15312253.jpg"
   },
   {
    "title": "Presidente da Codego, Luiz Antônio Oliveira articula expansão industrial, defende beneficiamento de terras raras e projeta Goiás para além dos incentivos fiscais",
@@ -1073,15 +1220,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://portal6.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-17.51.22.webp"
-  },
-  {
-   "title": "Dois em cada três moradores de Goiânia vivem em ruas com obstáculos nas calçadas",
-   "url": "https://www.maisgoias.com.br/cidades/goiania/dois-em-cada-tres-moradores-de-goiania-vivem-em-ruas-com-obstaculos-nas-calcadas/",
-   "source": "Mais Goiás",
-   "date": "2026-12-05T15:40:01Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.maisgoias.com.br/wp-content/uploads/2026/12/avenida-urbana-com-motociclistas-e-abrigo-azul-1796480208.webp"
   },
   {
    "title": "Mercado imobiliário do DF bate recorde de vendas e sinaliza retomada após retração pós-pandemia",
@@ -1165,15 +1303,6 @@
    "img": "https://www.dm.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-16.13.23-1024x613-1.jpeg"
   },
   {
-   "title": "IPTU: GDF diz que tem de corrigir valor de 722 mil imóveis - Capital S/A",
-   "url": "https://blogs.correiobraziliense.com.br/capital-sa/2026/12/04/iptu-gdf-diz-que-tem-de-corrigir-valor-de-722-mil-imoveis/",
-   "source": "Correio Braziliense",
-   "date": "2026-12-04T15:36:41Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://blogs.correiobraziliense.com.br/capital-sa/wp-content/uploads/sites/59/2026/12/IPTU.jpeg"
-  },
-  {
    "title": "IPTU: GDF diz que tem de corrigir valor de 722 mil imóveis",
    "url": "https://blogs.correiobraziliense.com.br/capital-sa/2026/12/04/iptu-gdf-diz-que-tem-de-corrigir-valor-de-722-mil-imoveis/",
    "source": "Correio Braziliense",
@@ -1226,132 +1355,6 @@
    "cat": "mercado",
    "local": true,
    "img": "https://opopular.com.br/image/policy:1.3487962:1796346820/image.jpg"
-  },
-  {
-   "title": "Empresa é suspeita de vender mesmo apartamento para mais de um cliente em Goiânia",
-   "url": "https://daqui.opopular.com.br/geral/empresa-e-suspeita-de-vender-mesmo-apartamento-para-mais-de-um-cliente-em-goiania-1.3228111",
-   "source": "Daqui",
-   "date": "2026-12-04T08:00:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://daqui.opopular.com.br/image/policy:1.3227691:1738763935/image.jpg?f=3x2"
-  },
-  {
-   "title": "Decoração de Natal pode render isenção de IPTU em Goiânia",
-   "url": "https://daqui.opopular.com.br/geral/decorac-o-de-natal-pode-render-isenc-o-de-iptu-em-goiania-1.3459852",
-   "source": "Daqui",
-   "date": "2026-12-04T08:00:00Z",
-   "cat": "regras",
-   "local": true,
-   "img": "https://daqui.opopular.com.br/image/policy:1.3459802:1790210887/image.jpg?f=3x2"
-  },
-  {
-   "title": "BRT de Goiânia terá ônibus biarticulados 100% elétricos",
-   "url": "https://daqui.opopular.com.br/geral/brt-de-goiania-tera-onibus-biarticulados-100-eletricos-1.3298984",
-   "source": "Daqui",
-   "date": "2026-12-04T08:00:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://daqui.opopular.com.br/image/policy:1.3290486:1753062838/image.jpg?f=3x2"
-  },
-  {
-   "title": "Transporte coletivo tem potencial de expansão de mais de 300% na Grande Goiânia",
-   "url": "https://daqui.opopular.com.br/geral/transporte-coletivo-tem-potencial-de-expans-o-de-mais-de-300-na-grande-goiania-1.3290496",
-   "source": "Daqui",
-   "date": "2026-12-04T08:00:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://daqui.opopular.com.br/image/policy:1.3290486:1753062838/image.jpg?f=3x2"
-  },
-  {
-   "title": "Trânsito terá interdições durante Pecuária de Goiânia",
-   "url": "https://daqui.opopular.com.br/geral/transito-tera-interdic-es-durante-pecuaria-de-goiania-1.3409861",
-   "source": "Daqui",
-   "date": "2026-12-04T08:00:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://daqui.opopular.com.br/image/policy:1.3409728:1778719835/image.jpg?f=3x2"
-  },
-  {
-   "title": "Praça Tamandaré, onde Goiânia corria antes de aprender a buzinar",
-   "url": "https://www.jornalopcao.com.br/colunas-e-blogs/bolha/praca-tamandare-onde-goiania-corria-antes-de-aprender-a-buzinar-902215/",
-   "source": "Jornal Opção",
-   "date": "2026-12-03T20:25:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/03200603/1796328361-whatsapp-image-2026-12-03-at-17-05-48.webp"
-  },
-  {
-   "title": "Por que a Murray Lançamentos escolheu atuar só com lançamentos imobiliários",
-   "url": "https://www.correioweb.com.br/networking-e-negocios/2026/12/7548675-por-que-a-murray-lancamentos-escolheu-atuar-so-com-lancamentos-imobiliarios.html",
-   "source": "CorreioWeb",
-   "date": "2026-12-03T18:13:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://midias.correioweb.com.br/_midias/jpg/2026/12/03/8fb64f90-0a36-428c-8b7f-70fe6800bcf2-68358344.jpeg"
-  },
-  {
-   "title": "Como saber se a imobiliária é confiável antes de comprar apartamento na planta",
-   "url": "https://aqui.uai.com.br/networking-e-negocios/como-saber-se-a-imobiliaria-e-confiavel-antes-de-comprar-apartamento-na-planta/amp/",
-   "source": "Portal UAI",
-   "date": "2026-12-03T18:13:00Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://aqui.uai.com.br/wp-content/uploads/2026/12/Network-Negocios_8fb64f90-0a36-428c-8b7f-70fe6800bcf2.jpeg"
-  },
-  {
-   "title": "Prata (MG) recebe loteamento Cidade Jardim com 491 lotes",
-   "url": "https://portaldoval.com.br/noticia/27184/prata-mg-recebe-loteamento-cidade-jardim-com-491-lotes",
-   "source": "Portal do Val",
-   "date": "2026-12-03T17:07:28Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://str1.lnmimg.net/img/2026/12/03/0be01804fafb032d11e9b5299d0802c2.webp?w=700&h=393"
-  },
-  {
-   "title": "XP Asset amplia atuação no Rio com R$ 240 milhões em investimentos imobiliários",
-   "url": "https://www.infomoney.com.br/onde-investir/xp-asset-amplia-atuacao-no-rio-com-r-240-milhoes-em-investimentos-imobiliarios/",
-   "source": "InfoMoney",
-   "date": "2026-12-03T16:03:42Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://www.infomoney.com.br/wp-content/uploads/2026/10/17265.jpg"
-  },
-  {
-   "title": "Residencial Campo das Flores I avança com sorteio de endereços para 192 famílias",
-   "url": "https://senadorcanedo.go.gov.br/residencial-campo-das-flores-i-avanca-com-sorteio-de-enderecos-para-192-familias/",
-   "source": "Prefeitura Municipal de Senador Canedo",
-   "date": "2026-12-03T13:25:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://senadorcanedo.go.gov.br/wp-content/uploads/2026/10/campo-das-flores.jpeg"
-  },
-  {
-   "title": "Grant Thornton traça cenário do crédito imobiliário em 2027",
-   "url": "https://portaldoval.com.br/noticia/27173/grant-thornton-traca-cenario-do-credito-imobiliario-em-2027",
-   "source": "Portal do Val",
-   "date": "2026-12-03T13:24:07Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://str1.lnmimg.net/img/2026/12/03/5368a8367c4695f8e97eb740cc3ebb2c.webp?w=700&h=393"
-  },
-  {
-   "title": "Décimo terceiro pode aproximar famílias da casa própria",
-   "url": "https://valoramazonico.com/2026/12/03/decimo-terceiro-salario-casa-propria-manaus/",
-   "source": "Portal Valor Amazônico",
-   "date": "2026-12-03T13:19:02Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://valoramazonico.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-15.45.07.jpeg"
-  },
-  {
-   "title": "Orçamento de Goiânia para 2027 prevê viaduto na Perimetral Norte e revitalização da Rua 8",
-   "url": "https://www.jornalopcao.com.br/ultimas-noticias/orcamento-de-goiania-para-2027-preve-viaduto-na-perimetral-norte-e-revitalizacao-da-rua-8-902039/",
-   "source": "Jornal Opção",
-   "date": "2026-12-03T12:45:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/03124433/1796301869-whatsapp-image-2026-12-03-at-09-42-50-scaled.webp"
   }
  ]
 }
