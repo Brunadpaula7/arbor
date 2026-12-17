@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-17T01:42:02Z",
+ "updated": "2026-12-17T15:36:16Z",
  "items": [
+  {
+   "title": "Prefeitura de Goiânia reduz tempo de deslocamento e elimina gargalos históricos do trânsito",
+   "url": "https://www.goiania.go.gov.br/agora/prefeitura-de-goiania-reduz-tempo-de-deslocamento-e-elimina-gargalos-historicos-do-transito",
+   "source": "Goiânia (Prefeitura)",
+   "date": "2026-12-17T14:55:46Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-11.27.00.jpeg"
+  },
+  {
+   "title": "Mercado imobiliário movimenta R$ 264 bilhões e cresce fora dos polos tradicionais do Brasil",
+   "url": "https://www.bra1.com.br/economia/id-751004/mercado_imobiliario_movimenta_r_264_bilhoes_e_cresce_fora_dos_polos_tradicionais_do_brasil",
+   "source": "Bra1",
+   "date": "2026-12-17T14:45:27Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/751004.webp"
+  },
+  {
+   "title": "Prefeitura de Goiânia melhora mobilidade com redução de gargalos no trânsito",
+   "url": "https://noticiatodahora.com.br/prefeitura-de-goiania-melhora-mobilidade-com-reducao-de-gargalos-no-transito/",
+   "source": "Notícia Toda Hora",
+   "date": "2026-12-17T14:25:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://noticiatodahora.com.br/wp-content/uploads/2026/12/imagem-236.jpg"
+  },
+  {
+   "title": "Steel Frame favorece a industrialização da construção civil",
+   "url": "https://portaldoval.com.br/noticia/27624/steel-frame-favorece-a-industrializacao-da-construcao-civil",
+   "source": "Portal do Val",
+   "date": "2026-12-17T13:48:38Z",
+   "cat": "mercado",
+   "local": false,
+   "img": ""
+  },
+  {
+   "title": "Câmara aprova MP do Desenrola 3.0 e texto vai a sanção presidencial",
+   "url": "https://aredacao.com.br/camara-aprova-mp-do-desenrola-3-0-texto-vai-a-sancao-presidencial/",
+   "source": "A Redação",
+   "date": "2026-12-17T13:30:30Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://aredacao.com.br/wp-content/uploads/2026/09/camara-dos-deputados-do-brasil-300x197.jpeg"
+  },
+  {
+   "title": "Construtora nascida em Goiânia virou a maior do país, vendeu apartamentos na planta em centenas de cidades e quebrou em 1999 deixando milhares de famílias sem imóvel",
+   "url": "https://oantagonista.com.br/ladooa/entretenimento/construtora-nascida-em-goiania-virou-a-maior-do-pais-vendeu-apartamentos-na-planta-em-centenas-de-cidades-e-quebrou-em-1999-deixando-milhares-de-familias-sem-imovel/",
+   "source": "O Antagonista",
+   "date": "2026-12-17T09:13:00Z",
+   "cat": "mercado",
+   "local": true,
+   "img": ""
+  },
+  {
+   "title": "Prefeitura de Goiânia promove mudanças no trânsito e alerta sobre direção segura",
+   "url": "https://jornalmetropolitan.com.br/prefeitura-de-goiania-promove-mudancas-no-transito/",
+   "source": "Jornal Metropolitan",
+   "date": "2026-12-17T03:21:32Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/prefeitura-de-goiania-promove-mudancas-no-transito-e-ale-1797477595668-780x470.webp"
+  },
+  {
+   "title": "Prefeitura de Goiânia está melhorando o trânsito e alerta para direção responsável",
+   "url": "https://www.jornalopcao.com.br/publieditorial/prefeitura-de-goiania-esta-melhorando-o-transito-e-alerta-para-direcao-responsavel-905319/",
+   "source": "Jornal Opção",
+   "date": "2026-12-17T03:00:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/15173223/1797355940-praca-ciro-lisita-scaled.webp"
+  },
+  {
+   "title": "Prefeitura recebe Ministério das Cidades e articula novos investimentos em habitação",
+   "url": "https://arenadenoticias.com.br/noticia/190052/prefeitura-recebe-ministerio-das-cidades-e-articula-novos-investimentos-em-habitacao",
+   "source": "Arena de Notícias",
+   "date": "2026-12-17T01:44:06Z",
+   "cat": "mercado",
+   "local": false,
+   "img": ""
+  },
   {
    "title": "Nove gols do milésimo: Cristiano Ronaldo marca dois em vitória do Al-Nassr e chega 991 gols na carreira",
    "url": "https://www.maisgoias.com.br/esportes/futebol/futebol-internacional/nove-gols-milesimo-cristiano-ronaldo-marca-dois-vitoria-al-nassr-chega-991-gols-carreira/",
@@ -38,13 +119,13 @@
    "img": "https://cdn.jornalopcao.com.br/assets/2026/12/16215259/1797457978-whatsapp-image-2026-12-16-at-15-58-50.webp"
   },
   {
-   "title": "Valparaíso ganha 24º Batalhão dos Bombeiros, nova viatura e obras de R$ 1,9 milhão",
-   "url": "https://diariodegoias.com.br/valparaiso-ganha-24o-batalhao-dos-bombeiros-nova-viatura-e-obras-de-r-19-milhao/557828/",
-   "source": "Diário de Goiás",
-   "date": "2026-12-16T20:32:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/16183736/24-bbm-valparaiso_bombeiros-5.webp"
+   "title": "Sophia Martins leva liderança feminina e visão estratégica do mercado imobiliário ao Aurora Day, no Jockey Club de São Paulo",
+   "url": "https://arenadenoticias.com.br/noticia/190018/sophia-martins-leva-lideranca-feminina-e-visao-estrategica-do-mercado-imobiliario-ao-aurora-day-no-jockey-club-de-sao-paulo",
+   "source": "Arena de Notícias",
+   "date": "2026-12-16T21:53:18Z",
+   "cat": "mercado",
+   "local": false,
+   "img": ""
   },
   {
    "title": "Maskan explica como usar o FGTS no primeiro imóvel",
@@ -153,6 +234,15 @@
    "cat": "mercado",
    "local": true,
    "img": "https://cdn.jornalopcao.com.br/assets/2023/10/WhatsApp-Image-2023-10-05-at-09.10.36.jpeg"
+  },
+  {
+   "title": "Cooperativas habitacionais em Goiás reduzem custo de imóveis em até 42%",
+   "url": "https://universo.coop/cooperativas-habitacionais-em-goias-reduzem-custo-de-imoveis-em-ate-42/",
+   "source": "Universo",
+   "date": "2026-12-16T12:44:47Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://universo.coop/wp-content/uploads/2026/12/jk1-1536x813-1.jpg"
   },
   {
    "title": "Mabel entrega 150 escrituras e Goiânia chega a 10 mil imóveis regularizados",
@@ -264,7 +354,7 @@
    "img": ""
   },
   {
-   "title": "Parques e ruas arborizadas impulsionam qualidade de vida em Goiânia, cidade entre os destinos globais para…",
+   "title": "Parques e ruas arborizadas impulsionam qualidade de vida em Goiânia, cidade entre os destinos globais para 2027",
    "url": "https://gazetadasemana.com.br/noticia/313712/parques-e-ruas-arborizadas-impulsionam-qualidade-de-vida-em-goiania-cidade-entre-os-destinos-globais-para-2027",
    "source": "Gazeta da Semana",
    "date": "2026-12-15T18:26:10Z",
@@ -334,6 +424,15 @@
    "cat": "regras",
    "local": false,
    "img": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/3/2024/12/IPTU-ON_LINE_2025ab-300x169.jpeg"
+  },
+  {
+   "title": "CMN pode adiar novas regras do crédito imobiliário por um ano, dizem fontes",
+   "url": "https://portas.com.br/noticias/cmn-pode-adiar-novas-regras-do-credito-imobiliario-por-um-ano-dizem-fontes/",
+   "source": "Portas",
+   "date": "2026-12-15T14:13:02Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://uploads.portas.com.br/2026/12/social-cmn-pode-adiar-novas-regras-do-credito-imobiliario-por-um-ano-dizem-fontes-331649.jpg"
   },
   {
    "title": "Casa própria em 2027: como o FGTS entra (ou não) no plano",
@@ -478,6 +577,24 @@
    "cat": "cidade",
    "local": true,
    "img": "https://cdn.jornalopcao.com.br/assets/2026/12/14164051/1797266457-1797266450-imagem_ampliada_2x-1-scaled-1.webp"
+  },
+  {
+   "title": "Receita e Comitê Gestor definem como estimar o valor de imóveis sem referência oficial",
+   "url": "https://portas.com.br/noticias/reforma-tributaria-venda-imoveis-redutor-ajuste/",
+   "source": "Portas",
+   "date": "2026-12-14T16:39:10Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://portas.com.br/wp-content/uploads/2026/03/iStock-1415840859.jpg"
+  },
+  {
+   "title": "Vendas de imóveis novos em São Paulo caem 25,9% em outubro, e oferta chega a 102,4 mil unidades",
+   "url": "https://portas.com.br/noticias/vendas-imoveis-novos-sp-outubro-2026/",
+   "source": "Portas",
+   "date": "2026-12-14T16:39:05Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://uploads.portas.com.br/2026/12/social-buonaventura1955-istock-331524.jpg"
   },
   {
    "title": "SFH: entenda como funciona o Sistema Financeiro de Habitação",
@@ -657,8 +774,7 @@
    "date": "2026-12-13T13:04:13Z",
    "cat": "financiamento",
    "local": false,
-   "img": "",
-   "img_tried": true
+   "img": ""
   },
   {
    "title": "Carta de Brasília propõe destinar imóveis públicos ociosos à habitação popular e à geração de receitas",
@@ -833,15 +949,6 @@
    "img": "https://www.ocafezinho.com/wp-content/uploads/2026/12/cl-capa-321329.jpg"
   },
   {
-   "title": "Receita e Comitê Gestor definem como estimar o valor de imóveis sem referência oficial",
-   "url": "https://portas.com.br/noticias/reforma-tributaria-venda-imoveis-redutor-ajuste/",
-   "source": "Portas",
-   "date": "2026-12-11T23:05:55Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://portas.com.br/wp-content/uploads/2026/03/iStock-1415840859.jpg"
-  },
-  {
    "title": "Obras na avenida T-63 vão alterar trânsito em Goiânia; veja trechos que serão interditados",
    "url": "https://www.maisgoias.com.br/cidades/goiania/obras-na-avenida-t-63-vao-alterar-transito-em-goiania-veja-trechos-que-serao-interditados/",
    "source": "Mais Goiás",
@@ -931,15 +1038,6 @@
    "cat": "mercado",
    "local": false,
    "img": ""
-  },
-  {
-   "title": "Vendas de imóveis novos em São Paulo caem 25,9% em outubro, e oferta chega a 102,4 mil unidades",
-   "url": "https://portas.com.br/noticias/vendas-imoveis-novos-sp-outubro-2026/",
-   "source": "Portas",
-   "date": "2026-12-11T12:25:22Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://uploads.portas.com.br/2026/12/social-buonaventura1955-istock-331524.jpg"
   },
   {
    "title": "Centro Operacional de Trânsito de Goiânia adota novo número de WhatsApp",
@@ -1260,106 +1358,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://radiobandeirantesgoiania.com.br/wp-content/uploads/2026/12/Prefeitura-de-Goiania-ativa-novo-numero-de-WhatsApp-para-denuncias-e-ocorrencias-no-transito.jpeg"
-  },
-  {
-   "title": "Denza inaugura concessionária em Goiânia com portfólio de veículos premium eletrificados",
-   "url": "https://revistazelo.com.br/denza-inaugura-concessionaria-em-goiania-com-portfolio-de-veiculos-premium-eletrificados/",
-   "source": "Zelo - Portal de Noticias",
-   "date": "2026-12-09T13:24:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://revistazelo.com.br/wp-content/uploads/2026/12/image002.jpg"
-  },
-  {
-   "title": "Prefeitura de Goiânia pretende licitar obras dos piscinões do Córrego Botafogo no início de 2027",
-   "url": "https://positivafm.com.br/noticias/44645/prefeitura-de-goiania-pretende-licitar-obras-dos-piscinoes-do-corrego-botafogo-no-inicio-de-2027",
-   "source": "POSITIVA FM",
-   "date": "2026-12-09T13:22:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Trincheira pode ser construída no lugar de rotatória, em Goiânia",
-   "url": "https://g1.globo.com/google/amp/go/goias/videos-bom-dia-go/video/trincheira-pode-ser-construida-no-lugar-de-rotatoria-em-goiania-15319993.ghtml",
-   "source": "G1",
-   "date": "2026-12-09T13:09:11Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://s02.video.glbimg.com/x720/15319993.jpg"
-  },
-  {
-   "title": "Mercado imobiliário de Goiânia cresce acima da média nacional e atrai investidores; entenda o cenário de valorização",
-   "url": "https://diariodegoias.com.br/mercado-imobiliario-de-goiania-cresce-atrai-investidores-valorizacao/556992/",
-   "source": "Diário de Goiás",
-   "date": "2026-12-09T12:47:39Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/09124654/mercado-imobiliario-goiania.webp"
-  },
-  {
-   "title": "Goiânia: Sandro Mabel envia à Câmara projeto de R$ 69,8 milhões para obras de macrodrenagem no Córrego Botafogo",
-   "url": "https://sdnews.com.br/noticia/17888/goiania-sandro-mabel-envia-a-camara-projeto-de-rs-69-8-milhoes-para-obras-de-macrodrenagem-no-correg.html",
-   "source": "Portal Serra Dourada News",
-   "date": "2026-12-09T12:15:12Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://sdnews.com.br/imagem-social/posts/2026/12/17888_goiania-sandro-mabel-envia-a-camara-projeto-de-rs-69-8-milhoes-para-obras-de-macrodrenagem-no-correg-5ac8b261.jpeg.jpg?v=og4-1796818643-l0"
-  },
-  {
-   "title": "Goiânia: Centro Operacional de Trânsito adota novo número para atendimento à população",
-   "url": "https://sdnews.com.br/noticia/17886/goiania-centro-operacional-de-transito-adota-novo-numero-para-atendimento-a-populacao-17886.html",
-   "source": "Portal Serra Dourada News",
-   "date": "2026-12-09T12:09:52Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://sdnews.com.br/imagem-social/posts/2026/12/17886_goiania-centro-operacional-de-transito-adota-novo-numero-para-atendimento-a-populacao-bf65c43e.jpeg.jpg?v=og4-1796818308-l0"
-  },
-  {
-   "title": "Projeto de empréstimo de R$ 100 milhões para obras na Marginal Botafogo gera divergências na Câmara de Goiânia",
-   "url": "https://cbngoiania.com.br/cbn-goiania/projeto-de-emprestimo-de-r-100-milh-es-para-obras-na-marginal-botafogo-gera-divergencias-na-camara-de-goiania-1.3489657",
-   "source": "CBN Goiânia",
-   "date": "2026-12-09T10:09:18Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cbngoiania.com.br/image/policy:1.3361344:1796810132/image.jpg?f=3x2"
-  },
-  {
-   "title": "Secovi Goiás se une à Prefeitura de Goiânia em combate à dengue e à chikungunya e reforça ações em condomínios",
-   "url": "https://sdnews.com.br/amp/noticia/17879/secovi-goias-se-une-a-prefeitura-de-goiania-em-combate-a-dengue-e-a-chikungunya-e-reforca-acoes-em-c",
-   "source": "Portal Serra Dourada News",
-   "date": "2026-12-09T02:47:24Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://sdnews.com.br/imagem-social/posts/2026/12/17879_secovi-goias-se-une-a-prefeitura-de-goiania-em-combate-a-dengue-e-a-chikungunya-e-reforca-acoes-em-c-7784273e.jpeg.jpg?v=og4-1796784604-l0"
-  },
-  {
-   "title": "Venda de imóveis sobe mais de 50% em 9 meses",
-   "url": "https://daqui.opopular.com.br/geral/venda-de-imoveis-sobe-mais-de-50-em-9-meses-1.3489638",
-   "source": "Daqui",
-   "date": "2026-12-09T01:58:59Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://daqui.opopular.com.br/image/policy:1.3459285:1790117985/image.jpg?f=3x2"
-  },
-  {
-   "title": "Goiânia registra alta nas vendas de imóveis e se consolida como destaque no mercado imobiliário",
-   "url": "https://cbngoiania.com.br/cbn-goiania/cenario-economico/goiania-registra-alta-nas-vendas-de-imoveis-e-se-consolida-como-destaque-no-mercado-imobiliario-1.3489403",
-   "source": "CBN Goiânia",
-   "date": "2026-12-09T00:21:26Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://cbngoiania.com.br/image/policy:1.2545914:1784654871/image.jpg?f=3x2"
-  },
-  {
-   "title": "Pequenas reformas de imóveis movimenta o mercado da construção civil no noroeste de SP",
-   "url": "https://g1.globo.com/google/amp/sp/sao-jose-do-rio-preto-aracatuba/videos-tem-noticias-2-edicao/video/pequenas-reformas-de-imoveis-movimenta-o-mercado-da-construcao-civil-no-noroeste-de-sp-15318873.ghtml",
-   "source": "G1",
-   "date": "2026-12-08T23:01:49Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://s02.video.glbimg.com/x720/15318873.jpg"
   }
  ]
 }
