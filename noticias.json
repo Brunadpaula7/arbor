@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-17T15:36:16Z",
+ "updated": "2026-12-18T00:10:48Z",
  "items": [
+  {
+   "title": "Câmara aprova projeto para reduzir desperdício na construção civil em Goiânia",
+   "url": "https://ohoje.com/2026/12/17/camara-aprova-projeto-para-reduzir-desperdicio-na-construcao-civil-em-goiania/",
+   "source": "O Hoje",
+   "date": "2026-12-17T23:36:24Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://ohoje.com/wp-content/uploads/2026/12/foto-politica-9d58cd-1200px.webp"
+  },
+  {
+   "title": "Márcio Corrêa confirma mais de R$ 101 milhões para obras de drenagem e contenção de encostas em Anápolis e cobra agilidade do governo federal",
+   "url": "https://www.jornalopcao.com.br/ultimas-noticias/marcio-correa-confirma-mais-de-r-101-milhoes-para-obras-de-drenagem-e-contencao-de-encostas-em-anapolis-e-cobra-agilidade-do-governo-federal-906138/",
+   "source": "Jornal Opção",
+   "date": "2026-12-17T22:52:02Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/17212039/1797542438-whatsapp-image-2026-12-17-at-18-10-47.webp"
+  },
+  {
+   "title": "Conselho do FGTS corta juros do Minha Casa, Minha Vida e eleva teto dos imóveis",
+   "url": "https://bpmoney.com.br/economia/conselho-fgts-reduz-juros-minha-casa-minha-vida-aumenta-teto-imoveis/",
+   "source": "BPMoney",
+   "date": "2026-12-17T22:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://uploads.bpmoney.com.br/2026/04/Sem-titulo.png"
+  },
+  {
+   "title": "Governo reduz juros do Minha Casa, Minha Vida e eleva teto dos imóveis",
+   "url": "https://veja.abril.com.br/economia/governo-reduz-juros-do-minha-casa-minha-vida-e-eleva-teto-dos-imoveis/",
+   "source": "VEJA",
+   "date": "2026-12-17T21:13:56Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://veja.abril.com.br/wp-content/uploads/2024/05/21995838-high.jpeg.jpg?quality=70&strip=info&resize=1200,630&crop=1"
+  },
+  {
+   "title": "FGTS amplia teto dos imóveis e reduz juros do Minha Casa, Minha Vida",
+   "url": "https://paraibabusiness.com.br/fgts-amplia-teto-dos-imoveis-e-reduz-juros-do-minha-casa-minha-vida/",
+   "source": "Paraíba Business",
+   "date": "2026-12-17T20:40:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://paraibabusiness.com.br/atual/wp-content/uploads/2026/12/d14933296a7d4bbf6bf5deb7135f6df7.webp"
+  },
+  {
+   "title": "Global Chaina? Marx e o mercado imobiliário da China",
+   "url": "https://outraspalavras.net/outras-cidades/global-chaina-marx-e-o-mercado-imobiliario-da-china/",
+   "source": "Outras Palavras",
+   "date": "2026-12-17T18:52:07Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4981219258368986408_y.jpg"
+  },
+  {
+   "title": "Cleabedais Mantovani enfatiza a segurança nas operações do mercado imobiliário",
+   "url": "https://panoramagocomunicacao.com.br/cleabedais-mantovani-enfatiza-a-seguranca-nas-operacoes-do-mercado-imobiliario/",
+   "source": "Panoramagocomunicacao",
+   "date": "2026-12-17T18:43:53Z",
+   "cat": "mercado",
+   "local": false,
+   "img": ""
+  },
+  {
+   "title": "Concurso de Natal dará até 100% de desconto no IPTU para imóveis vencedores em Goiânia",
+   "url": "https://www.gynnoticias.com.br/politica/concurso-de-natal-dara-ate-100-de-desconto-no-iptu-para-imoveis-vencedores-em-goiania/6541",
+   "source": "GYN Noticias",
+   "date": "2026-12-17T16:43:00Z",
+   "cat": "regras",
+   "local": true,
+   "img": "https://cdn.gynnoticias.com.br/storage/webdisco/2026/12/17/800x600/34f249ca3af6762149a4d50ecdb11025.png"
+  },
+  {
+   "title": "Aparecida abre licitação para dois viadutos na BR-153 que devem desafogar o trânsito na Grande Goiânia",
+   "url": "https://www.jornalopcao.com.br/ultimas-noticias/aparecida-abre-licitacao-para-dois-viadutos-na-br-153-que-devem-desafogar-o-transito-na-grande-goiania-905936/",
+   "source": "Jornal Opção",
+   "date": "2026-12-17T15:38:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/17153651/1797521810-trecho-br-153.webp"
+  },
   {
    "title": "Prefeitura de Goiânia reduz tempo de deslocamento e elimina gargalos históricos do trânsito",
    "url": "https://www.goiania.go.gov.br/agora/prefeitura-de-goiania-reduz-tempo-de-deslocamento-e-elimina-gargalos-historicos-do-transito",
@@ -43,8 +124,17 @@
    "source": "A Redação",
    "date": "2026-12-17T13:30:30Z",
    "cat": "mercado",
-   "local": true,
+   "local": false,
    "img": "https://aredacao.com.br/wp-content/uploads/2026/09/camara-dos-deputados-do-brasil-300x197.jpeg"
+  },
+  {
+   "title": "Agentes de trânsito passam a usar spray de pimenta e arma de choque em Goiânia; veja as regras",
+   "url": "https://www.educativaipora.com.br/news-agentes-de-transito-passam-a-usar-spray-de-pimenta-e-arma-de-choque-em-goiania-veja-as-regras",
+   "source": "Educativaipora",
+   "date": "2026-12-17T11:29:17Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://s2-g1.glbimg.com/gfvQBlMfYdtO1HwNMEIGfYHB5O4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/U/9lBzkZRB66bIaaVFwRdQ/arma-choque-agentes-transito-goiania.jpg"
   },
   {
    "title": "Construtora nascida em Goiânia virou a maior do país, vendeu apartamentos na planta em centenas de cidades e quebrou em 1999 deixando milhares de famílias sem imóvel",
@@ -80,7 +170,8 @@
    "date": "2026-12-17T01:44:06Z",
    "cat": "mercado",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Nove gols do milésimo: Cristiano Ronaldo marca dois em vitória do Al-Nassr e chega 991 gols na carreira",
@@ -95,7 +186,7 @@
    "title": "Mabel sanciona lei que autoriza empréstimo de R$ 590 milhões para obras de drenagem em Goiânia",
    "url": "https://www.jornalopcao.com.br/ultimas-noticias/mabel-sanciona-lei-que-autoriza-emprestimo-de-r-590-milhoes-para-obras-de-drenagem-em-goiania-905827/",
    "source": "Jornal Opção",
-   "date": "2026-12-16T22:26:34Z",
+   "date": "2026-12-16T22:26:00Z",
    "cat": "cidade",
    "local": true,
    "img": "https://cdn.jornalopcao.com.br/assets/2026/04/14113852/1776166731-whatsapp-image-2026-04-13-at-19-11-46.webp"
@@ -126,6 +217,15 @@
    "cat": "mercado",
    "local": false,
    "img": ""
+  },
+  {
+   "title": "Grupo do CUB da CBIC debate impactos da redução da jornada de trabalho nos custos da construção",
+   "url": "https://cbic.org.br/grupo-do-cub-da-cbic-debate-impactos-da-reducao-da-jornada-de-trabalho-nos-custos-da-construcao/",
+   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
+   "date": "2026-12-16T21:16:31Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://cbic.org.br/wp-content/uploads/2026/12/captura-de-tela-2026-12-16-154011.png"
   },
   {
    "title": "Maskan explica como usar o FGTS no primeiro imóvel",
@@ -496,6 +596,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/aparecida-de-goiania-abre-licitacao-de-r-41-8-milhoes-pa-1797294127944-780x470.webp"
+  },
+  {
+   "title": "Carreta com carga de vidro tomba no Anel Viário, em Aparecida de Goiânia",
+   "url": "https://g1.globo.com/go/goias/videos-ja-2-edicao/video/carreta-com-carga-de-vidro-tomba-no-anel-viario-em-aparecida-de-goiania-15334711.ghtml",
+   "source": "G1",
+   "date": "2026-12-14T23:06:13Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://s04.video.glbimg.com/x720/15334711.jpg"
   },
   {
    "title": "Sistema de metronização prioriza ônibus em Goiânia e garante maioria de sinais abertos nos corredores BRT",
@@ -1100,7 +1209,8 @@
    "date": "2026-12-10T21:10:46Z",
    "cat": "mercado",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Secovi-SP: mercado imobiliário tem queda nos lançamentos e nas vendas em outubro",
@@ -1248,116 +1358,6 @@
    "cat": "mercado",
    "local": false,
    "img": "https://www.seudinheiro.com/uploads/2022/06/Juros-de-financiamentos-imobiliarios-nos-Estados-Unidos.png"
-  },
-  {
-   "title": "Vale a pena comprar imóvel agora? Esperar 2027 pode custar R$ 32 mil a mais",
-   "url": "https://exame.com/mercado-imobiliario/com-selic-mantida-vale-comprar-imovel-agora-ou-esperar-2027/",
-   "source": "Exame",
-   "date": "2026-12-10T08:02:29Z",
-   "cat": "mercado",
-   "local": false,
-   "img": ""
-  },
-  {
-   "title": "Juros altos podem frear lançamentos de imóveis de médio e alto padrão em 2027",
-   "url": "https://www.infomoney.com.br/business/juros-altos-podem-frear-lancamentos-de-imoveis-de-medio-e-alto-padrao-em-2027/",
-   "source": "InfoMoney",
-   "date": "2026-12-10T08:00:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://www.infomoney.com.br/wp-content/uploads/2026/07/construcao.png?fit=1000%2C635&quality=70&strip=all"
-  },
-  {
-   "title": "Secovi-SP divulga dados de outubro do mercado imobiliário",
-   "url": "https://secovi.com.br/secovi-sp-divulga-dados-de-outubro-do-mercado-imobiliario/",
-   "source": "Secovi-SP",
-   "date": "2026-12-10T08:00:00Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Goiânia atualiza número de WhatsApp para receber pedidos e denúncias de trânsito",
-   "url": "https://cbngoiania.com.br/cbn-goiania/goiania-atualiza-numero-de-whatsapp-para-receber-pedidos-e-denuncias-de-transito-1.3489817",
-   "source": "CBN Goiânia",
-   "date": "2026-12-10T00:47:02Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cbngoiania.com.br/image/policy:1.3488966:1796831383/image.jpg?f=3x2"
-  },
-  {
-   "title": "MP-BA aponta que Seabra está há mais de uma década sem atualizar o Plano Diretor",
-   "url": "https://itamarajunoticias.com.br/editorial/bahia/plano-diretor-de-seabra-esta-ha-mais-de-dez-anos-sem-revisao-aponta-mp-ba/",
-   "source": "Itamaraju Notícias",
-   "date": "2026-12-09T20:43:29Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://itamarajunoticias.com.br/wp-content/uploads/in-share-previews/630025-d5b9641d05b555e1.jpg"
-  },
-  {
-   "title": "CBIC promove reunião técnica sobre impactos da redução da jornada de trabalho no cálculo do CUB",
-   "url": "https://cbic.org.br/cbic-promove-reuniao-tecnica-sobre-impactos-da-reducao-da-jornada-de-trabalho-no-calculo-do-cub/",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "date": "2026-12-09T20:19:12Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://cbic.org.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-22103-pm.jpeg"
-  },
-  {
-   "title": "Governo pede R$ 39,6 milhões para obras rodoviárias em quatro cidades de Goiás",
-   "url": "https://diariodegoias.com.br/governo-pede-r-396-milhoes-para-obras-rodoviarias-em-quatro-cidades-de-goias/557032/",
-   "source": "Diário de Goiás",
-   "date": "2026-12-09T20:00:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/09184754/alego.webp"
-  },
-  {
-   "title": "Antes dos shoppings, a Avenida 85 já era destino de compras em Goiânia",
-   "url": "https://www.maisgoias.com.br/cidades/goiania/antes-da-44-a-moda-de-goiania-passava-pela-avenida-85-conheca-essa-historia/",
-   "source": "Mais Goiás",
-   "date": "2026-12-09T19:31:44Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.maisgoias.com.br/wp-content/uploads/2026/12/avenida-urbana-rumo-ao-monumento-d0b0d0b1d180d0b8-d0b0d2add18bd4a5-1796813925.webp"
-  },
-  {
-   "title": "Em meio à intervenção, comitiva conhece ônibus elétricos e revitalização de terminais em Goiânia",
-   "url": "https://midiamax.com.br/politica/2026/meio-intervencao-comitiva-conhece-onibus-eletricos-revitalizacao-terminais-goiania/",
-   "source": "Midiamax",
-   "date": "2026-12-09T19:24:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Shoppings de Goiás manterão horários de funcionamento apesar da escala 5×2, afirma Secovi",
-   "url": "https://www.jornalopcao.com.br/ultimas-noticias/shoppings-de-goias-manterao-horarios-de-funcionamento-apesar-da-escala-5x2-afirma-secovi-903776/",
-   "source": "Jornal Opção",
-   "date": "2026-12-09T18:55:30Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/05/11185644/1778525799-site232730x1300px5-scaled-shopping-cerrado-scaled.avif"
-  },
-  {
-   "title": "Expansão imobiliária coloca Goiânia entre os mercados mais valorizados do País e projeta pressão sobre preços em 2027",
-   "url": "https://www.dm.com.br/economia/expansao-imobiliaria-coloca-goiania-entre-os-mercados-mais-valorizados-do-pais-e-projeta-pressao-sobre-precos-em-2027/",
-   "source": "Diário da Manhã",
-   "date": "2026-12-09T14:38:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://www.dm.com.br/wp-content/uploads/2026/12/Copia-de-f1.-2026-12-09T112618.041.png"
-  },
-  {
-   "title": "Prefeitura de Goiânia ativa novo número de WhatsApp para denúncias e ocorrências no trânsito",
-   "url": "https://radiobandeirantesgoiania.com.br/prefeitura-de-goiania-ativa-novo-numero-de-whatsapp-para-denuncias-e-ocorrencias-no-transito/",
-   "source": "Rádio Bandeirantes Goiânia",
-   "date": "2026-12-09T14:00:02Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://radiobandeirantesgoiania.com.br/wp-content/uploads/2026/12/Prefeitura-de-Goiania-ativa-novo-numero-de-WhatsApp-para-denuncias-e-ocorrencias-no-transito.jpeg"
   }
  ]
 }
