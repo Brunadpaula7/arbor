@@ -1735,6 +1735,19 @@
     <link rel="stylesheet" href="watercolor.css">
     <link rel="stylesheet" href="arbor-ui.css?v=50">
     <link rel="stylesheet" href="selecao.css?v=20261202b">
+    <style>
+        /* Abertura: título compacto e assinatura oficial completa. */
+        #home .hero-copy h1{font-size:clamp(2.6rem,4vw,4rem);line-height:1.1}
+        #home .hero-visual{max-width:420px!important}
+        @media(max-width:900px){
+            #home .hero-copy h1{font-size:clamp(2rem,4.6vw,3rem)}
+            #home .hero-visual{max-width:300px!important}
+        }
+        @media(max-width:600px){
+            #home .hero-copy h1{font-size:clamp(2rem,8.6vw,2.5rem);max-width:100%}
+            #home .hero-visual{width:min(100%,280px)}
+        }
+    </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="wc-soft" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.011" numOctaves="3" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="70" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="9"/></filter><filter id="wc-edge" x="-5%" y="-100%" width="110%" height="300%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.09" numOctaves="3" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="34" xChannelSelector="R" yChannelSelector="G"/></filter></defs></svg>
@@ -1786,7 +1799,7 @@
             </div>
         </div>
         <div class="hero-visual reveal">
-            <a id="hero-property" class="hero-property is-brand" href="#imoveis" aria-label="Explorar os imóveis da Arbor"><img id="hero-property-img" src="assets/arbor-arvore-creme.png" alt="Árvore da Arbor: uma só raiz" fetchpriority="high"><span id="hero-property-caption" class="hero-caption"></span></a>
+            <a id="hero-property" class="hero-property is-brand" href="#imoveis" aria-label="Explorar os imóveis da Arbor"><img id="hero-property-img" src="assets/arbor-logo-lema-creme.png" width="640" height="613" alt="Arbor Imóveis — Uma só raiz. Um só propósito." fetchpriority="high"><span id="hero-property-caption" class="hero-caption"></span></a>
         
         </div>
     </section>
@@ -4740,7 +4753,7 @@ window.ArborAtualizarEmpreendimentos = () => {
     renderSelecao(); renderDestinos(); applyFilters();
     if (state.activeProp) renderDetailContent(state.activeProp);
     const cover = state.all.find(p => p.photos?.[0] && /^https:\/\//.test(p.photos[0]));
-    if (cover) {
+    if (cover && !$('hero-property').classList.contains('is-brand')) {
         const name = decodeEnterpriseText(getPropertyDisplayName(cover));
         $('hero-property').setAttribute('aria-label', 'Ver ' + name);
         $('hero-property-img').alt = name;
