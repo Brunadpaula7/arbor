@@ -1736,16 +1736,22 @@
     <link rel="stylesheet" href="arbor-ui.css?v=50">
     <link rel="stylesheet" href="selecao.css?v=20261202b">
     <style>
-        /* Abertura: título compacto e assinatura oficial completa. */
-        #home .hero-copy h1{font-size:clamp(2.6rem,4vw,4rem);line-height:1.1}
-        #home .hero-visual{max-width:420px!important}
+        /* Abertura compacta com a assinatura oficial sem árvore. */
+        #home.hero{min-height:0;padding:112px 5vw 58px!important;align-items:center;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:5vw}
+        #home .hero-copy{max-width:700px}
+        #home .hero-copy h1{font-size:clamp(2.4rem,3.6vw,3.5rem);line-height:1.1}
+        #home .hero-visual{width:100%;max-width:380px!important;aspect-ratio:auto;align-self:center}
+        #home .hero-property{min-height:0}
         @media(max-width:900px){
-            #home .hero-copy h1{font-size:clamp(2rem,4.6vw,3rem)}
+            #home.hero{padding:106px 5vw 46px!important;gap:28px}
+            #home .hero-copy h1{font-size:clamp(2rem,4.2vw,2.8rem)}
             #home .hero-visual{max-width:300px!important}
         }
         @media(max-width:600px){
-            #home .hero-copy h1{font-size:clamp(2rem,8.6vw,2.5rem);max-width:100%}
-            #home .hero-visual{width:min(100%,280px)}
+            #home.hero{grid-template-columns:1fr;padding:96px 22px 34px!important;gap:24px}
+            #home .hero-copy h1{font-size:clamp(2rem,8.2vw,2.5rem);max-width:100%}
+            #home .hero-visual{width:min(100%,240px);justify-self:start;margin:0}
+            #home .hero-actions{margin-top:18px}
         }
     </style>
 </head>
@@ -1799,7 +1805,7 @@
             </div>
         </div>
         <div class="hero-visual reveal">
-            <a id="hero-property" class="hero-property is-brand" href="#imoveis" aria-label="Explorar os imóveis da Arbor"><img id="hero-property-img" src="assets/arbor-logo-lema-creme.png" width="640" height="613" alt="Arbor Imóveis — Uma só raiz. Um só propósito." fetchpriority="high"><span id="hero-property-caption" class="hero-caption"></span></a>
+            <a id="hero-property" class="hero-property is-brand" href="#imoveis" aria-label="Explorar os imóveis da Arbor"><img id="hero-property-img" src="assets/arbor-wordmark-creme.svg" width="850" height="224" alt="Arbor Imóveis" fetchpriority="high"><span id="hero-property-caption" class="hero-caption"></span></a>
         
         </div>
     </section>
