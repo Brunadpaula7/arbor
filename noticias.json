@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-19T18:59:30Z",
+ "updated": "2026-12-19T23:42:54Z",
  "items": [
+  {
+   "title": "Déficit habitacional cresce 7% e chega a 183 mil famílias em Goiás",
+   "url": "https://diariodegoias.com.br/deficit-habitacional-cresce-7-e-chega-a-183-mil-familias-em-goias/558119/",
+   "source": "Diário de Goiás",
+   "date": "2026-12-19T21:00:00Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/19110233/deficit-habitacional.webp"
+  },
+  {
+   "title": "A Praça É Nossa vai continuar fora do SBT, diz filho de Carlos Alberto de Nóbrega; vídeo",
+   "url": "https://www.maisgoias.com.br/entretenimento/televisao/a-praca-e-nossa-vai-continuar-fora-do-sbt-diz-filho-de-carlos-alberto-de-nobrega-video/",
+   "source": "Mais Goiás",
+   "date": "2026-12-19T20:41:21Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.maisgoias.com.br/wp-content/uploads/2026/12/foto-2026-12-19t173714-095-1797712641.webp"
+  },
   {
    "title": "Comurg entrega campo reformado e amplia obras em outros cinco espaços esportivos",
    "url": "https://www.goiania.go.gov.br/agora/comurg-entrega-campo-reformado-e-amplia-obras-em-outros-cinco-espacos-esportivos",
@@ -35,7 +53,7 @@
    "date": "2026-12-19T00:34:11Z",
    "cat": "mercado",
    "local": false,
-   "img": ""
+   "img": "https://i0.wp.com/www.diariodeaparecida.com.br/wp-content/uploads/2026/12/Legenda-1-2.jpeg?fit=1280%2C720&ssl=1"
   },
   {
    "title": "Aparecida de Goiânia firma acordo para regularizar imóveis de 1,1 mil famílias",
@@ -355,8 +373,8 @@
   {
    "title": "Prefeitura de Goiânia reduz tempo de deslocamento e elimina gargalos históricos do trânsito",
    "url": "https://www.goiania.go.gov.br/agora/prefeitura-de-goiania-reduz-tempo-de-deslocamento-e-elimina-gargalos-historicos-do-transito",
-   "source": "Goiânia (Prefeitura)",
-   "date": "2026-12-17T14:55:46Z",
+   "source": "Goiania",
+   "date": "2026-12-17T14:55:00Z",
    "cat": "cidade",
    "local": true,
    "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-11.27.00.jpeg"
@@ -396,6 +414,15 @@
    "cat": "mercado",
    "local": false,
    "img": "https://aredacao.com.br/wp-content/uploads/2026/09/camara-dos-deputados-do-brasil-300x197.jpeg"
+  },
+  {
+   "title": "ATÉ 30 DE DEZEMBRO Programa Meu Imóvel Legal garante desconto de 25% no ITBI em Cabedelo",
+   "url": "https://cabedelo.pb.gov.br/programa-meu-imovel-legal-garante-desconto-de-25-no-itbi-em-cabedelo/",
+   "source": "Prefeitura de Cabedelo - PB",
+   "date": "2026-12-17T12:58:00Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://cabedelo.pb.gov.br/wp-content/uploads/2026/11/imovel-legal-02.png"
   },
   {
    "title": "Agentes de trânsito passam a usar spray de pimenta e arma de choque em Goiânia; veja as regras",
@@ -1327,33 +1354,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://www.maisgoias.com.br/wp-content/uploads/2026/12/foto-2026-12-11t185637-104-1797026204.webp"
-  },
-  {
-   "title": "Prefeitura de Niterói sorteia apartamentos do Residencial Viver Melhor, no Baldeador",
-   "url": "https://niteroi.rj.gov.br/prefeitura-de-niteroi-sorteia-apartamentos-do-residencial-viver-melhor-no-baldeador/",
-   "source": "Prefeitura Municipal de Niterói",
-   "date": "2026-12-11T20:30:44Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://niteroi.rj.gov.br/wp-content/uploads/2026/12/LACC8220-1.jpg"
-  },
-  {
-   "title": "Déficit habitacional cresce 7% e atinge 183 mil famílias em Goiás",
-   "url": "https://diariodegoias.com.br/deficit-habitacional-cresce-7-e-atinge-183-mil-familias-em-goias/557282/",
-   "source": "Diário de Goiás",
-   "date": "2026-12-11T20:00:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/11190231/deficit-habitacional-goias.webp"
-  },
-  {
-   "title": "Goiânia marca 18 anos da expansão nacional do Brasil Salomão e Matthes Advocacia",
-   "url": "https://www.migalhas.com.br/quentes/470392/goiania-marca-18-anos-da-expansao-nacional-do-brasil-salomao",
-   "source": "Migalhas",
-   "date": "2026-12-11T18:08:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__11__SL__cropped_t51krg1f.mss.jpeg._PROC_CP75CCH31622400.jpeg?v=20261211155954"
   }
  ]
 }
