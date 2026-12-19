@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:52:05Z",
+ "updated": "2026-12-19T18:59:30Z",
  "items": [
   {
    "title": "Comurg entrega campo reformado e amplia obras em outros cinco espaços esportivos",
@@ -110,15 +110,6 @@
    "img": "https://cdn.jornalopcao.com.br/assets/2026/12/18191858/1797621536-5x-s2taaqsagwuvlfedjlkltg31ksaycb4j-vo37z0v5muqxsqciictxphgj-ogstu0gw0_eldfith58ebsa67osjey2mmcasf8-gvra85k6mo8rueeheaphvkz6i9rv-ne7chdnuwk1x0wria-dl_uhnnusdkstpnvxlm2k4hcae9mhrw3wg.webp"
   },
   {
-   "title": "Minha Casa, Minha Vida terá juros menores e imóveis de até R$ 290 mil nas Faixas 1 e 2",
-   "url": "https://portas.com.br/noticias/minha-casa-minha-vida-novos-juros-tetos/",
-   "source": "Portas",
-   "date": "2026-12-18T17:35:05Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://uploads.portas.com.br/2026/12/Modelo-corte-foto-Portas-2-1.png"
-  },
-  {
    "title": "Adiamento do início de novas regras de financiamento imobiliário ainda pode ser discutido em 2026, dizem fontes",
    "url": "https://valor.globo.com/financas/noticia/2026/12/18/adiamento-do-inicio-de-novas-regras-de-financiamento-imobiliario-ainda-pode-ser-discutido-em-2026-dizem-fontes.ghtml",
    "source": "Valor Econômico",
@@ -139,8 +130,8 @@
   {
    "title": "Harmony Esthétique estreia em Goiânia e planeja expansão para São Paulo e Dubai",
    "url": "https://oglobo.globo.com/patrocinado/pulse-brand/noticia/2026/12/18/harmony-esthetique-estreia-em-goiania-e-planeja-expansao-para-sao-paulo-e-dubai-1.ghtml",
-   "source": "O GLOBO",
-   "date": "2026-12-18T15:40:04Z",
+   "source": "Panoramagocomunicacao",
+   "date": "2026-12-18T15:41:07Z",
    "cat": "cidade",
    "local": true,
    "img": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg"
@@ -252,6 +243,15 @@
    "cat": "mercado",
    "local": true,
    "img": "https://ohoje.com/wp-content/uploads/2026/12/foto-politica-9d58cd-1200px.webp"
+  },
+  {
+   "title": "Minha Casa, Minha Vida terá juros menores e imóveis de até R$ 290 mil nas Faixas 1 e 2",
+   "url": "https://portas.com.br/noticias/minha-casa-minha-vida-novos-juros-tetos/",
+   "source": "Portas",
+   "date": "2026-12-17T23:30:02Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://uploads.portas.com.br/2026/12/Modelo-corte-foto-Portas-2-1.png"
   },
   {
    "title": "Márcio Corrêa confirma mais de R$ 101 milhões para obras de drenagem e contenção de encostas em Anápolis e cobra agilidade do governo federal",
@@ -1263,8 +1263,7 @@
    "date": "2026-12-12T13:50:00Z",
    "cat": "cidade",
    "local": true,
-   "img": "",
-   "img_tried": true
+   "img": ""
   },
   {
    "title": "Goiás destina recursos milionários do Funproduzir para melhorias viárias em quatro municípios da região Metropolitana",
