@@ -1,20 +1,56 @@
 {
- "updated": "2026-12-18T15:35:43Z",
+ "updated": "2026-12-19T00:05:27Z",
  "items": [
   {
-   "title": "Retirada de árvores na Praça da Cirrose avança com remoção de raízes",
-   "url": "https://aredacao.com.br/retirada-de-arvores-na-praca-da-cirrose-avanca-com-remocao-de-raizes/",
-   "source": "A Redação",
-   "date": "2026-12-18T15:05:04Z",
-   "cat": "cidade",
+   "title": "Aparecida de Goiânia firma acordo para regularizar imóveis de 1,1 mil famílias",
+   "url": "https://jornalmetropolitan.com.br/regularizacao-fundiaria-aparecida-goiania/",
+   "source": "Jornal Metropolitan",
+   "date": "2026-12-18T23:27:42Z",
+   "cat": "mercado",
    "local": true,
-   "img": "https://aredacao.com.br/wp-content/uploads/2026/12/arvore-300x300.jpeg"
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/aparecida-de-goiania-firma-acordo-para-regularizar-imove-1797636308810-780x470.jpg"
+  },
+  {
+   "title": "Imóveis atingidos por alagamentos em Suzano terão isenção de IPTU em 2027",
+   "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/18/imoveis-atingidos-por-alagamentos-em-suzano-terao-isencao-de-iptu-em-2027.ghtml",
+   "source": "G1",
+   "date": "2026-12-18T22:58:04Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://s2-g1.glbimg.com/YTL1kZ2_t6zVabK11GaMT1oKClw=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/6/A161iQRNOPxeiBp7hBDw/whatsapp-image-2026-12-17-at-17.19.09.jpeg"
+  },
+  {
+   "title": "Comprou imóvel e a construtora não entregou? Veja quando é possível suspender parcelas e exigir o dinheiro de volta",
+   "url": "https://www.jornalopcao.com.br/cidades/comprou-imovel-e-a-construtora-nao-entregou-veja-quando-e-possivel-suspender-parcelas-e-exigir-o-dinheiro-de-volta-906418/",
+   "source": "Jornal Opção",
+   "date": "2026-12-18T22:57:57Z",
+   "cat": "financiamento",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/08/19212944/1787174983-whatsapp-image-2026-08-19-at-17-45-36-1.webp"
+  },
+  {
+   "title": "Prefeitura e MP-Go assinam acordo para regularizar imóveis do Virgínia Park, Setor dos Estados e Assentamento Norberto Teixeira",
+   "url": "https://aparecida.go.gov.br/prefeitura-e-mp-go-assinam-acordo-para-regularizar-imoveis-do-virginia-park-setor-dos-estados-e-assentamento-norberto-teixeira",
+   "source": "Prefeitura de Aparecida de Goiânia",
+   "date": "2026-12-18T21:23:07Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://aparecida.go.gov.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-18-at-18-06-36.jpeg"
+  },
+  {
+   "title": "Setor imobiliário cresce em 2026, mas prevê recuo em 2027",
+   "url": "https://portaldoval.com.br/noticia/27722/setor-imobiliario-cresce-em-2026-mas-preve-recuo-em-2027",
+   "source": "Portal do Val",
+   "date": "2026-12-18T21:15:22Z",
+   "cat": "mercado",
+   "local": false,
+   "img": ""
   },
   {
    "title": "Mobilidade urbana como ferramenta de desenvolvimento municipal em Goiânia",
    "url": "https://aredacao.com.br/mobilidade-urbana-como-ferramenta-de-desenvolvimento-municipal-em-goiania/",
    "source": "A Redação",
-   "date": "2026-12-18T15:00:47Z",
+   "date": "2026-12-18T21:04:12Z",
    "cat": "cidade",
    "local": true,
    "img": "https://aredacao.com.br/wp-content/uploads/2026/12/Foto-Joao-Victor-Carneiro-e1797590621450-300x201.jpeg"
@@ -23,10 +59,73 @@
    "title": "Leandro Vilela e MPGO firmam acordo para regularizar imóveis de mil famílias em Aparecida de Goiânia",
    "url": "https://aredacao.com.br/leandro-vilela-e-mpgo-firmam-acordo-para-regularizar-imoveis-de-mil-familias-em-aparecida-de-goiania/",
    "source": "A Redação",
-   "date": "2026-12-18T14:28:58Z",
+   "date": "2026-12-18T20:59:22Z",
    "cat": "mercado",
    "local": true,
    "img": "https://aredacao.com.br/wp-content/uploads/2026/08/leandro-300x210.jpg"
+  },
+  {
+   "title": "Expansão de Goiânia pela GO-020 impulsiona crescimento de Bela Vista de Goiás; veja números",
+   "url": "https://www.maisgoias.com.br/cidades/expansao-de-goiania-pela-go-020-impulsiona-crescimento-de-bela-vista-de-goias-veja-numeros/",
+   "source": "Mais Goiás",
+   "date": "2026-12-18T19:37:55Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.maisgoias.com.br/wp-content/uploads/2026/12/imagem-principal-1797621735-scaled.webp"
+  },
+  {
+   "title": "Inteligência artificial no Registro de Imóveis: Quem impõe os limites à máquina?",
+   "url": "https://www.migalhas.com.br/depeso/470863/inteligencia-artificial-no-registro-de-imoveis-quem-impoe-os-limites",
+   "source": "Migalhas",
+   "date": "2026-12-18T19:25:42Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470863AT1AP11.jpg?v=20261218160717"
+  },
+  {
+   "title": "Adaptar sem expulsar: moradia e justiça climática em Goiânia",
+   "url": "https://www.jornalopcao.com.br/metropole/adaptar-sem-expulsar-moradia-e-justica-climatica-em-goiania-906352/",
+   "source": "Jornal Opção",
+   "date": "2026-12-18T19:19:16Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/18191858/1797621536-5x-s2taaqsagwuvlfedjlkltg31ksaycb4j-vo37z0v5muqxsqciictxphgj-ogstu0gw0_eldfith58ebsa67osjey2mmcasf8-gvra85k6mo8rueeheaphvkz6i9rv-ne7chdnuwk1x0wria-dl_uhnnusdkstpnvxlm2k4hcae9mhrw3wg.webp"
+  },
+  {
+   "title": "Minha Casa, Minha Vida terá juros menores e imóveis de até R$ 290 mil nas Faixas 1 e 2",
+   "url": "https://portas.com.br/noticias/minha-casa-minha-vida-novos-juros-tetos/",
+   "source": "Portas",
+   "date": "2026-12-18T17:35:05Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://uploads.portas.com.br/2026/12/Modelo-corte-foto-Portas-2-1.png"
+  },
+  {
+   "title": "Adiamento do início de novas regras de financiamento imobiliário ainda pode ser discutido em 2026, dizem fontes",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/18/adiamento-do-inicio-de-novas-regras-de-financiamento-imobiliario-ainda-pode-ser-discutido-em-2026-dizem-fontes.ghtml",
+   "source": "Valor Econômico",
+   "date": "2026-12-18T16:45:55Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://s2-valor.glbimg.com/U5QkyMVLt5DHnj21-8k63DwL4n8=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2021/y/Z/hhmSjhSqA04kVhBbLBNQ/money-2724245-1920.jpg"
+  },
+  {
+   "title": "Mudanças no Minha Casa, Minha Vida impulsionam ações de incorporadoras. Veja quais são as mais beneficiadas",
+   "url": "https://investnews.com.br/investimentos/mudancas-no-minha-casa-minha-vida-impulsionam-acoes-de-incorporadoras-veja-quais-sao-as-mais-beneficiadas/",
+   "source": "InvestNews",
+   "date": "2026-12-18T15:51:53Z",
+   "cat": "lancamentos",
+   "local": false,
+   "img": "https://media.investnews.com.br/uploads/2023/08/foto-aproximada-de-uma-pessoa-pensando-em-comprar-ou-vender-uma-casa-1200x630.jpg"
+  },
+  {
+   "title": "Novas regras do Minha Casa Minha Vida podem liberar até R$ 28 mil a mais no financiamento; veja o que muda",
+   "url": "https://bpmoney.com.br/economia/minha-casa-minha-vida-novas-regras-ate-28-mil-a-mais-financiamento/",
+   "source": "BPMoney",
+   "date": "2026-12-18T15:14:41Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://uploads.bpmoney.com.br/2026/12/55051807141_71998cd76d_o_0-scaled.jpg"
   },
   {
    "title": "Comurg entrega campo reformado e amplia obras em outros cinco espaços esportivos em Goiânia",
@@ -74,15 +173,6 @@
    "img": "https://ciberjornal.com.br/wp-content/uploads/2026/12/image-1.png"
   },
   {
-   "title": "Prefeitura de Goiânia está melhorando o trânsito e alerta para direção responsável",
-   "url": "https://www.jornalopcao.com.br/publieditorial/prefeitura-de-goiania-esta-melhorando-o-transito-e-alerta-para-direcao-responsavel-2-905931/",
-   "source": "Jornal Opção",
-   "date": "2026-12-18T03:00:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/17143749/1797518269-1797355940-praca-ciro-lisita-scaled-1.webp"
-  },
-  {
    "title": "Construtora Tenda lança 1,1 mil moradias em Goiânia e atinge R$ 500 milhões em VGV no estado",
    "url": "https://brasilinovador.com.br/construtora-tenda-lanca-11-mil-moradias-em-goiania-e-atinge-r-500-milhoes-em-vgv-no-estado/",
    "source": "Brasil Inovador",
@@ -108,15 +198,6 @@
    "cat": "mercado",
    "local": true,
    "img": "https://ohoje.com/wp-content/uploads/2026/12/foto-politica-9d58cd-1200px.webp"
-  },
-  {
-   "title": "Minha Casa, Minha Vida terá juros menores e imóveis de até R$ 290 mil nas Faixas 1 e 2",
-   "url": "https://portas.com.br/noticias/minha-casa-minha-vida-novos-juros-tetos/",
-   "source": "Portas",
-   "date": "2026-12-17T23:30:02Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://uploads.portas.com.br/2026/12/Modelo-corte-foto-Portas-2-1.png"
   },
   {
    "title": "Márcio Corrêa confirma mais de R$ 101 milhões para obras de drenagem e contenção de encostas em Anápolis e cobra agilidade do governo federal",
@@ -164,6 +245,15 @@
    "img": ""
   },
   {
+   "title": "Duas cidades do litoral despontam como novos polos imobiliários de SC, onde o setor cresce 4 vezes mais que no país",
+   "url": "https://www.nsctotal.com.br/economia/duas-cidades-do-litoral-despontam-como-novos-polos-imobiliarios-de-sc-onde-o-setor-cresce-4-vezes-mais-que-no-pais",
+   "source": "NSC Total",
+   "date": "2026-12-17T19:11:19Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://img.nsctotal.com.br/wp-content/uploads/2026/12/Penha-.jpg"
+  },
+  {
    "title": "Global Chaina? Marx e o mercado imobiliário da China",
    "url": "https://outraspalavras.net/outras-cidades/global-chaina-marx-e-o-mercado-imobiliario-da-china/",
    "source": "Outras Palavras",
@@ -180,6 +270,15 @@
    "cat": "mercado",
    "local": false,
    "img": ""
+  },
+  {
+   "title": "Americanos e europeus descobrem cidade paradisíaca de SC e fazem venda de imóveis dispararem em 40%",
+   "url": "https://www.nsctotal.com.br/economia/americanos-e-europeus-descobrem-cidade-paradisiaca-de-sc-e-fazem-venda-de-imoveis-dispararem-em-40",
+   "source": "NSC Total",
+   "date": "2026-12-17T18:30:45Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://img.nsctotal.com.br/wp-content/uploads/2026/12/Porto-Belo-Aerea.jpg"
   },
   {
    "title": "Concurso de Natal dará até 100% de desconto no IPTU para imóveis vencedores em Goiânia",
@@ -272,6 +371,15 @@
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/prefeitura-de-goiania-promove-mudancas-no-transito-e-ale-1797477595668-780x470.webp"
   },
   {
+   "title": "Prefeitura de Goiânia está melhorando o trânsito e alerta para direção responsável",
+   "url": "https://www.jornalopcao.com.br/publieditorial/prefeitura-de-goiania-esta-melhorando-o-transito-e-alerta-para-direcao-responsavel-2-905931/",
+   "source": "Jornal Opção",
+   "date": "2026-12-17T03:00:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/17143749/1797518269-1797355940-praca-ciro-lisita-scaled-1.webp"
+  },
+  {
    "title": "Prefeitura recebe Ministério das Cidades e articula novos investimentos em habitação",
    "url": "https://arenadenoticias.com.br/noticia/190052/prefeitura-recebe-ministerio-das-cidades-e-articula-novos-investimentos-em-habitacao",
    "source": "Arena de Notícias",
@@ -326,6 +434,15 @@
    "local": false,
    "img": "",
    "img_tried": true
+  },
+  {
+   "title": "Lista revela os 100 mais influentes do mercado imobiliário",
+   "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/15/lista-revela-os-100-mais-influentes-do-mercado-imobiliario-1.ghtml",
+   "source": "Terra",
+   "date": "2026-12-16T21:34:00Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg"
   },
   {
    "title": "Grupo do CUB da CBIC debate impactos da redução da jornada de trabalho nos custos da construção",
@@ -606,15 +723,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://www.dm.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-17-at-11.41.25.jpeg"
-  },
-  {
-   "title": "Lista revela os 100 mais influentes do mercado imobiliário",
-   "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/15/lista-revela-os-100-mais-influentes-do-mercado-imobiliario-1.ghtml",
-   "source": "Valor Econômico",
-   "date": "2026-12-15T16:40:53Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg"
   },
   {
    "title": "T-63, em Goiânia, passa por obras de reconstrução do asfalto",
@@ -1104,6 +1212,15 @@
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/prefeito-sandro-mabel-lanca-obra-de-r-5-2-milhoes-para-r-1797085212957-780x470.jpg"
   },
   {
+   "title": "Avenida T-63 terá pavimento recuperado em obra de R$ 5,2 milhões – Agência Goiânia Agora de Notícias",
+   "url": "https://www.goiania.go.gov.br/agora/avenida-t-63-tera-pavimento-recuperado-em-obra-de-r-52-milhoes",
+   "source": "Goiania",
+   "date": "2026-12-12T13:50:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": ""
+  },
+  {
    "title": "Goiás destina recursos milionários do Funproduzir para melhorias viárias em quatro municípios da região Metropolitana",
    "url": "https://jornalmetropolitan.com.br/obras-viarias-funproduzir-goias/",
    "source": "Jornal Metropolitan",
@@ -1238,126 +1355,6 @@
    "cat": "financiamento",
    "local": true,
    "img": "https://uploads.maisgoias.com.br/2026/11/coleta-lixo-goiania-mais-goias-1795804471.webp"
-  },
-  {
-   "title": "238ª casa do Minha Casa Minha Vida Reconstrução é entregue",
-   "url": "https://www.pelotas.com.br/noticia/238a-casa-do-minha-casa-minha-vida-reconstrucao-e-entregue",
-   "source": "Prefeitura de Pelotas",
-   "date": "2026-12-11T15:12:35Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://publicador-api.pelotas.com.br/storage/209699997976424e62f71795a69669a38d93eeab.jpeg"
-  },
-  {
-   "title": "Mabel diz que, se a Câmara rejeitar os projetos, Goiânia pode ter de devolver R$ 200 milhões e ficar sem obras na Marginal Botafogo",
-   "url": "https://www.jornalopcao.com.br/ultimas-noticias/mabel-diz-que-se-a-camara-rejeitar-os-projetos-goiania-pode-ter-de-devolver-r-200-milhoes-e-ficar-sem-obras-na-marginal-botafogo-904200/",
-   "source": "Jornal Opção",
-   "date": "2026-12-11T13:15:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2025/05/IMG_9613-scaled.jpg"
-  },
-  {
-   "title": "Residencial Vila Nova II",
-   "url": "https://www.fortaleza.ce.gov.br/noticias/residencial-vila-nova-ii-prefeitura-de-fortaleza-publica-lista-de-candidatos-a-184-novas-moradias-do-minha-casa-minha-vida",
-   "source": "Prefeitura de Fortaleza",
-   "date": "2026-12-11T13:10:23Z",
-   "cat": "mercado",
-   "local": false,
-   "img": ""
-  },
-  {
-   "title": "Vendas de imóveis novos em São Paulo caem 25,9% em outubro, e oferta chega a 102,4 mil unidades",
-   "url": "https://portas.com.br/noticias/vendas-imoveis-novos-sp-outubro-2026/",
-   "source": "Portas",
-   "date": "2026-12-11T12:25:22Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://uploads.portas.com.br/2026/12/social-buonaventura1955-istock-331524.jpg"
-  },
-  {
-   "title": "Centro Operacional de Trânsito de Goiânia adota novo número de WhatsApp",
-   "url": "https://www.arrozdefyesta.net/vem-ai/centro-operacional-de-transito-de-goiania-adota-novo-numero-de-whatsapp",
-   "source": "Arroz de Fyesta",
-   "date": "2026-12-11T12:06:50Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.arrozdefyesta.net/images/assets/noticias/2026/12/6b1b952390eeb.jpg"
-  },
-  {
-   "title": "Obra de drenagem entregue em Trindade promete resolver problema de quatro décadas",
-   "url": "https://tribunadoplanalto.com.br/obra-de-drenagem-entregue-em-trindade-promete-resolver-problema-de-quatro-decadas/",
-   "source": "Tribuna do Planalto",
-   "date": "2026-12-11T11:51:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.tribunadoplanalto.com.br/2026/12/11115109/Obra-de-drenagem-entregue-em-Trindade-promete-resolver-problema-de-quatro-decadas.jpg"
-  },
-  {
-   "title": "“O mosquito não respeita muros”: Edinho propõe acesso a imóveis fechados em Aparecida",
-   "url": "https://folhaz.com.br/politica/aparecida/edinho-propoe-acesso-imoveis-fechados-combate-dengue-aparecida/",
-   "source": "Folha Z",
-   "date": "2026-12-11T11:30:21Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://folhaz.com.br/wp-content/uploads/2026/09/edinho-carvalho-vereador-goiania.jpg"
-  },
-  {
-   "title": "Alego aprova crédito de R$ 39,6 milhões do Governo de Goiás para obras na Grande Goiânia",
-   "url": "https://transmissaopolitica.com.br/politica-goiana/2026/12/10/alego-aprova-credito-obras-grande-goiania/",
-   "source": "Transmissão Política",
-   "date": "2026-12-10T23:28:06Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://transmissaopolitica.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-20-19-06.webp"
-  },
-  {
-   "title": "Mercado imobiliário de São Paulo registra queda nos lançamentos e nas vendas em outubro",
-   "url": "https://timesbrasil.com.br/brasil/mercado-imobiliario-de-sao-paulo-registra-queda-nos-lancamentos-e-nas-vendas-em-outubro/",
-   "source": "Times Brasil | CNBC",
-   "date": "2026-12-10T23:11:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/08/478e9c35-minha-casa-minha-vida-chega-a-58-dos-lancamentos-de-imoveis-e-bate-recorde.webp"
-  },
-  {
-   "title": "Como comprar imóveis retomados pela Caixa com financiamento e uso do FGTS",
-   "url": "https://portaln10.com.br/economia/habitacao-imoveis/caixa-imoveis-retomados-financiamento-fgts-minha-casa-minha-vida-359616/",
-   "source": "Portal N10",
-   "date": "2026-12-10T22:59:13Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://portaln10.com.br/wp-content/uploads/2026/12/caixa-sao-miguel-rn-arquivo.webp"
-  },
-  {
-   "title": "Núcleo de Desenvolvimento de Mulheres do Secovi-SP",
-   "url": "https://secovi.com.br/evento/nucleo-de-desenvolvimento-de-mulheres-do-secovisp-2027/",
-   "source": "Secovi-SP",
-   "date": "2026-12-10T21:10:46Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Secovi-SP: mercado imobiliário tem queda nos lançamentos e nas vendas em outubro",
-   "url": "https://investalk.bb.com.br/radar/secovi-sp-mercado-imobiliario-tem-queda-nos-lancamentos-e-nas-vendas-em-outubro-2",
-   "source": "InvesTalk",
-   "date": "2026-12-10T21:01:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Secovi-SP orienta empresas a priorizar caixa e liquidez em 2027, ano de juros altos e inflação pressionada",
-   "url": "https://secovi.com.br/secovi-sp-orienta-empresas-a-priorizar-caixa-e-liquidez-em-2027-ano-de-juros-altos-e-inflacao-pressionada/",
-   "source": "Secovi-SP",
-   "date": "2026-12-10T19:50:24Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "",
-   "img_tried": true
   }
  ]
 }
