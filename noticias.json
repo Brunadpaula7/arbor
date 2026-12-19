@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-19T00:05:27Z",
+ "updated": "2026-12-19T14:52:05Z",
  "items": [
+  {
+   "title": "Comurg entrega campo reformado e amplia obras em outros cinco espaços esportivos",
+   "url": "https://www.goiania.go.gov.br/agora/comurg-entrega-campo-reformado-e-amplia-obras-em-outros-cinco-espacos-esportivos",
+   "source": "Goiânia (Prefeitura)",
+   "date": "2026-12-19T13:51:22Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-09.49.24.jpeg"
+  },
+  {
+   "title": "Desconto do 13º e FGTS: como juntar recursos e comprar seu apartamento MRV",
+   "url": "https://www.cnnbrasil.com.br/economia/money/negocios/desconto-do-13o-e-fgts-como-juntar-recursos-e-comprar-seu-apartamento-mrv/",
+   "source": "CNN Brasil",
+   "date": "2026-12-19T13:00:28Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/Grand-Reserva-Paulista-.-Foto-Nitro-Imagens-5.jpg?w=1200&h=630&crop=1"
+  },
+  {
+   "title": "Prefeitura de Goiânia está melhorando o trânsito e alerta para direção responsável",
+   "url": "https://www.jornalopcao.com.br/publieditorial/prefeitura-de-goiania-esta-melhorando-o-transito-e-alerta-para-direcao-responsavel-2-905931/",
+   "source": "Jornal Opção",
+   "date": "2026-12-19T03:00:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/17143749/1797518269-1797355940-praca-ciro-lisita-scaled-1.webp"
+  },
+  {
+   "title": "Acordo entre Prefeitura e Ministério Público regulariza imóveis em três áreas de Aparecida",
+   "url": "https://www.diariodeaparecida.com.br/2026/12/18/acordo-entre-prefeitura-e-ministerio-publico-regulariza-imoveis-em-tres-areas-de-aparecida/",
+   "source": "Diario de Aparecida",
+   "date": "2026-12-19T00:34:11Z",
+   "cat": "mercado",
+   "local": false,
+   "img": ""
+  },
   {
    "title": "Aparecida de Goiânia firma acordo para regularizar imóveis de 1,1 mil famílias",
    "url": "https://jornalmetropolitan.com.br/regularizacao-fundiaria-aparecida-goiania/",
@@ -45,24 +81,6 @@
    "cat": "mercado",
    "local": false,
    "img": ""
-  },
-  {
-   "title": "Mobilidade urbana como ferramenta de desenvolvimento municipal em Goiânia",
-   "url": "https://aredacao.com.br/mobilidade-urbana-como-ferramenta-de-desenvolvimento-municipal-em-goiania/",
-   "source": "A Redação",
-   "date": "2026-12-18T21:04:12Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://aredacao.com.br/wp-content/uploads/2026/12/Foto-Joao-Victor-Carneiro-e1797590621450-300x201.jpeg"
-  },
-  {
-   "title": "Leandro Vilela e MPGO firmam acordo para regularizar imóveis de mil famílias em Aparecida de Goiânia",
-   "url": "https://aredacao.com.br/leandro-vilela-e-mpgo-firmam-acordo-para-regularizar-imoveis-de-mil-familias-em-aparecida-de-goiania/",
-   "source": "A Redação",
-   "date": "2026-12-18T20:59:22Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://aredacao.com.br/wp-content/uploads/2026/08/leandro-300x210.jpg"
   },
   {
    "title": "Expansão de Goiânia pela GO-020 impulsiona crescimento de Bela Vista de Goiás; veja números",
@@ -119,6 +137,15 @@
    "img": "https://media.investnews.com.br/uploads/2023/08/foto-aproximada-de-uma-pessoa-pensando-em-comprar-ou-vender-uma-casa-1200x630.jpg"
   },
   {
+   "title": "Harmony Esthétique estreia em Goiânia e planeja expansão para São Paulo e Dubai",
+   "url": "https://oglobo.globo.com/patrocinado/pulse-brand/noticia/2026/12/18/harmony-esthetique-estreia-em-goiania-e-planeja-expansao-para-sao-paulo-e-dubai-1.ghtml",
+   "source": "O GLOBO",
+   "date": "2026-12-18T15:40:04Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg"
+  },
+  {
    "title": "Novas regras do Minha Casa Minha Vida podem liberar até R$ 28 mil a mais no financiamento; veja o que muda",
    "url": "https://bpmoney.com.br/economia/minha-casa-minha-vida-novas-regras-ate-28-mil-a-mais-financiamento/",
    "source": "BPMoney",
@@ -128,6 +155,24 @@
    "img": "https://uploads.bpmoney.com.br/2026/12/55051807141_71998cd76d_o_0-scaled.jpg"
   },
   {
+   "title": "Mobilidade urbana como ferramenta de desenvolvimento municipal em Goiânia",
+   "url": "https://aredacao.com.br/mobilidade-urbana-como-ferramenta-de-desenvolvimento-municipal-em-goiania/",
+   "source": "A Redação",
+   "date": "2026-12-18T15:00:47Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://aredacao.com.br/wp-content/uploads/2026/12/Foto-Joao-Victor-Carneiro-e1797590621450-300x201.jpeg"
+  },
+  {
+   "title": "Leandro Vilela e MPGO firmam acordo para regularizar imóveis de mil famílias em Aparecida de Goiânia",
+   "url": "https://aredacao.com.br/leandro-vilela-e-mpgo-firmam-acordo-para-regularizar-imoveis-de-mil-familias-em-aparecida-de-goiania/",
+   "source": "A Redação",
+   "date": "2026-12-18T14:28:58Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://aredacao.com.br/wp-content/uploads/2026/08/leandro-300x210.jpg"
+  },
+  {
    "title": "Comurg entrega campo reformado e amplia obras em outros cinco espaços esportivos em Goiânia",
    "url": "https://aredacao.com.br/comurg-entrega-campo-reformado-e-amplia-obras-em-outros-cinco-espacos-esportivos-em-goiania/",
    "source": "A Redação",
@@ -135,6 +180,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://aredacao.com.br/wp-content/uploads/2026/12/campo-300x169.jpg"
+  },
+  {
+   "title": "Com metade dos lançamentos imobiliários de SP, Zona Sul ganha novo empreendimento com quase 700 unidades em…",
+   "url": "https://gazetadepinheiros.com.br/noticia/20434/com-metade-dos-lancamentos-imobiliarios-de-sp-zona-sul-ganha-novo-empreendimento-com-quase-700-unidades-em-santo-amaro",
+   "source": "Gazeta de Pinheiros",
+   "date": "2026-12-18T12:49:11Z",
+   "cat": "lancamentos",
+   "local": false,
+   "img": ""
   },
   {
    "title": "NATIV Parque Areião conquista dois prêmios no TOP Imobiliário 2026",
@@ -359,7 +413,7 @@
    "date": "2026-12-17T09:13:00Z",
    "cat": "mercado",
    "local": true,
-   "img": ""
+   "img": "https://cdn.oantagonista.com/uploads/2026/12/oa17-06-13-0.jpg"
   },
   {
    "title": "Prefeitura de Goiânia promove mudanças no trânsito e alerta sobre direção segura",
@@ -369,15 +423,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/prefeitura-de-goiania-promove-mudancas-no-transito-e-ale-1797477595668-780x470.webp"
-  },
-  {
-   "title": "Prefeitura de Goiânia está melhorando o trânsito e alerta para direção responsável",
-   "url": "https://www.jornalopcao.com.br/publieditorial/prefeitura-de-goiania-esta-melhorando-o-transito-e-alerta-para-direcao-responsavel-2-905931/",
-   "source": "Jornal Opção",
-   "date": "2026-12-17T03:00:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/17143749/1797518269-1797355940-praca-ciro-lisita-scaled-1.webp"
   },
   {
    "title": "Prefeitura recebe Ministério das Cidades e articula novos investimentos em habitação",
@@ -434,15 +479,6 @@
    "local": false,
    "img": "",
    "img_tried": true
-  },
-  {
-   "title": "Lista revela os 100 mais influentes do mercado imobiliário",
-   "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/15/lista-revela-os-100-mais-influentes-do-mercado-imobiliario-1.ghtml",
-   "source": "Terra",
-   "date": "2026-12-16T21:34:00Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg"
   },
   {
    "title": "Grupo do CUB da CBIC debate impactos da redução da jornada de trabalho nos custos da construção",
@@ -723,6 +759,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://www.dm.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-17-at-11.41.25.jpeg"
+  },
+  {
+   "title": "Lista revela os 100 mais influentes do mercado imobiliário",
+   "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/15/lista-revela-os-100-mais-influentes-do-mercado-imobiliario-1.ghtml",
+   "source": "O GLOBO",
+   "date": "2026-12-15T16:40:48Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg"
   },
   {
    "title": "T-63, em Goiânia, passa por obras de reconstrução do asfalto",
@@ -1218,7 +1263,8 @@
    "date": "2026-12-12T13:50:00Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Goiás destina recursos milionários do Funproduzir para melhorias viárias em quatro municípios da região Metropolitana",
@@ -1275,15 +1321,6 @@
    "img": "https://www.ocafezinho.com/wp-content/uploads/2026/12/cl-capa-321329.jpg"
   },
   {
-   "title": "Receita e Comitê Gestor definem como estimar o valor de imóveis sem referência oficial",
-   "url": "https://portas.com.br/noticias/reforma-tributaria-venda-imoveis-redutor-ajuste/",
-   "source": "Portas",
-   "date": "2026-12-11T23:05:55Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://portas.com.br/wp-content/uploads/2026/03/iStock-1415840859.jpg"
-  },
-  {
    "title": "Obras na avenida T-63 vão alterar trânsito em Goiânia; veja trechos que serão interditados",
    "url": "https://www.maisgoias.com.br/cidades/goiania/obras-na-avenida-t-63-vao-alterar-transito-em-goiania-veja-trechos-que-serao-interditados/",
    "source": "Mais Goiás",
@@ -1318,43 +1355,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__11__SL__cropped_t51krg1f.mss.jpeg._PROC_CP75CCH31622400.jpeg?v=20261211155954"
-  },
-  {
-   "title": "Mercado imobiliário de Praia Grande: o que os números mostram",
-   "url": "https://panoramagocomunicacao.com.br/mercado-imobiliario-de-praia-grande-o-que-os-numeros-mostram/",
-   "source": "Panoramagocomunicacao",
-   "date": "2026-12-11T17:13:11Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Distratos imobiliários crescem no Brasil com juros, crédito restrito e atrasos",
-   "url": "https://oglobo.globo.com/patrocinado/pulse-brand/noticia/2026/12/11/distratos-imobiliarios-crescem-no-brasil-com-juros-credito-restrito-e-atrasos-1.ghtml",
-   "source": "O GLOBO",
-   "date": "2026-12-11T16:31:43Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://s2-oglobo.glbimg.com/JSeoMgxdLVUSPYPjXIPPxiF6Um8=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/I/l/HJdDz1TPSV10sCMBqonQ/144780.jpg"
-  },
-  {
-   "title": "Revisão do Plano Diretor: situação das grotas da capital é debatida na Câmara",
-   "url": "https://g1.globo.com/al/alagoas/videos-ab-2-edicao/video/revisao-do-plano-diretor-situacao-das-grotas-da-capital-e-debatida-na-camara-15327249.ghtml",
-   "source": "G1",
-   "date": "2026-12-11T16:16:52Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://s02.video.glbimg.com/x720/15327249.jpg"
-  },
-  {
-   "title": "Taxa do lixo abaixo de R$ 9? Estudo aponta que sete em cada dez imóveis de Goiânia poderiam pagar menos",
-   "url": "https://www.maisgoias.com.br/cidades/goiania/estudo-do-ifg-propoe-taxa-do-lixo-entre-r-887-e-r-1544-em-goiania/",
-   "source": "Mais Goiás",
-   "date": "2026-12-11T16:11:10Z",
-   "cat": "financiamento",
-   "local": true,
-   "img": "https://uploads.maisgoias.com.br/2026/11/coleta-lixo-goiania-mais-goias-1795804471.webp"
   }
  ]
 }
