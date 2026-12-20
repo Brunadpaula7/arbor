@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-19T23:42:54Z",
+ "updated": "2026-12-20T15:01:17Z",
  "items": [
+  {
+   "title": "Vídeo: tamanduá-bandeira é flagrado passeando em calçada no Cidade Jardim, em Goiânia",
+   "url": "https://www.maisgoias.com.br/cidades/goiania/video-tamandua-bandeira-e-flagrado-passeando-em-calcada-no-cidade-jardim-em-goiania/",
+   "source": "Mais Goiás",
+   "date": "2026-12-20T14:31:41Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.maisgoias.com.br/wp-content/uploads/2026/12/unknown-1797773150.webp"
+  },
+  {
+   "title": "Dez anos de ‘A Bruxa’, uma obra-prima do terror folclórico",
+   "url": "https://www.jornalopcao.com.br/ultimas-noticias/dez-anos-de-a-bruxa-uma-obra-prima-do-terror-folclorico-906760/",
+   "source": "Jornal Opção",
+   "date": "2026-12-20T13:36:20Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/20133025/1797773424-the-witch-featured-e1635192712583.webp"
+  },
+  {
+   "title": "Orquestra Sinfônica de Goiânia segue com programação de concertos no Natal do Parque Mutirama",
+   "url": "https://www.jornalopcao.com.br/cultura/orquestra-sinfonica-de-goiania-segue-com-programacao-de-concertos-no-natal-do-parque-mutirama-906755/",
+   "source": "Jornal Opção",
+   "date": "2026-12-20T12:54:36Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/20125413/1797771251-whatsapp-image-2026-12-20-at-07-58-24.webp"
+  },
+  {
+   "title": "Orquestra Sinfônica de Goiânia realiza concertos gratuitos no Natal do Parque Mutirama",
+   "url": "https://aredacao.com.br/orquestra-sinfonica-de-goiania-realiza-concertos-gratuitos-no-natal-do-parque-mutirama/",
+   "source": "A Redação",
+   "date": "2026-12-20T12:38:30Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://aredacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-07.58.24-300x200.jpeg"
+  },
   {
    "title": "Déficit habitacional cresce 7% e chega a 183 mil famílias em Goiás",
    "url": "https://diariodegoias.com.br/deficit-habitacional-cresce-7-e-chega-a-183-mil-familias-em-goias/558119/",
@@ -9,15 +45,6 @@
    "cat": "mercado",
    "local": true,
    "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/19110233/deficit-habitacional.webp"
-  },
-  {
-   "title": "A Praça É Nossa vai continuar fora do SBT, diz filho de Carlos Alberto de Nóbrega; vídeo",
-   "url": "https://www.maisgoias.com.br/entretenimento/televisao/a-praca-e-nossa-vai-continuar-fora-do-sbt-diz-filho-de-carlos-alberto-de-nobrega-video/",
-   "source": "Mais Goiás",
-   "date": "2026-12-19T20:41:21Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.maisgoias.com.br/wp-content/uploads/2026/12/foto-2026-12-19t173714-095-1797712641.webp"
   },
   {
    "title": "Comurg entrega campo reformado e amplia obras em outros cinco espaços esportivos",
@@ -36,15 +63,6 @@
    "cat": "financiamento",
    "local": false,
    "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/Grand-Reserva-Paulista-.-Foto-Nitro-Imagens-5.jpg?w=1200&h=630&crop=1"
-  },
-  {
-   "title": "Prefeitura de Goiânia está melhorando o trânsito e alerta para direção responsável",
-   "url": "https://www.jornalopcao.com.br/publieditorial/prefeitura-de-goiania-esta-melhorando-o-transito-e-alerta-para-direcao-responsavel-2-905931/",
-   "source": "Jornal Opção",
-   "date": "2026-12-19T03:00:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/17143749/1797518269-1797355940-praca-ciro-lisita-scaled-1.webp"
   },
   {
    "title": "Acordo entre Prefeitura e Ministério Público regulariza imóveis em três áreas de Aparecida",
@@ -197,7 +215,8 @@
    "date": "2026-12-18T12:49:11Z",
    "cat": "lancamentos",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "NATIV Parque Areião conquista dois prêmios no TOP Imobiliário 2026",
@@ -452,6 +471,15 @@
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/prefeitura-de-goiania-promove-mudancas-no-transito-e-ale-1797477595668-780x470.webp"
   },
   {
+   "title": "Prefeitura de Goiânia está melhorando o trânsito e alerta para direção responsável",
+   "url": "https://www.jornalopcao.com.br/publieditorial/prefeitura-de-goiania-esta-melhorando-o-transito-e-alerta-para-direcao-responsavel-2-905931/",
+   "source": "Jornal Opção",
+   "date": "2026-12-17T03:00:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/17143749/1797518269-1797355940-praca-ciro-lisita-scaled-1.webp"
+  },
+  {
    "title": "Prefeitura recebe Ministério das Cidades e articula novos investimentos em habitação",
    "url": "https://arenadenoticias.com.br/noticia/190052/prefeitura-recebe-ministerio-das-cidades-e-articula-novos-investimentos-em-habitacao",
    "source": "Arena de Notícias",
@@ -519,8 +547,8 @@
   {
    "title": "Maskan explica como usar o FGTS no primeiro imóvel",
    "url": "https://www.nbnoticias.com.br/noticia/132610/maskan-explica-como-usar-o-fgts-no-primeiro-imovel",
-   "source": "Portal do Val",
-   "date": "2026-12-16T19:11:58Z",
+   "source": "Terra",
+   "date": "2026-12-16T20:34:00Z",
    "cat": "financiamento",
    "local": false,
    "img": "https://str1.lnmimg.net/img/2026/12/16/aa699cfa28f18399509bafafb140c258.webp?w=700&h=467"
@@ -553,6 +581,15 @@
    "img": ""
   },
   {
+   "title": "Câmara de Taubaté muda Plano Diretor",
+   "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/videos-link-vanguarda/video/camara-de-taubate-muda-plano-diretor-15339805.ghtml",
+   "source": "G1",
+   "date": "2026-12-16T16:30:19Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://s02.video.glbimg.com/x720/15339805.jpg"
+  },
+  {
    "title": "Prefeitura de Goiânia treina agentes de trânsito para usar armas de choque",
    "url": "https://g1.globo.com/go/goias/videos-ja-1-edicao/video/prefeitura-de-goiania-treina-agentes-de-transito-para-usar-armas-de-choque-15339757.ghtml",
    "source": "G1",
@@ -560,6 +597,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://s02.video.glbimg.com/x720/15339757.jpg"
+  },
+  {
+   "title": "Cooperativismo habitacional avança com imóveis de luxo a preço de custo",
+   "url": "https://tribunahoje.com/noticias/cooperativas/2026/12/16/201171-cooperativismo-habitacional-avanca-com-imoveis-de-luxo-a-preco-de-custo",
+   "source": "Tribuna Hoje",
+   "date": "2026-12-16T16:08:00Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://img.tribunahoje.com/_WcZrUWI_gwQsWdY_F8H3mlTuE0=/300x300/smart/s3.tribunahoje.com/uploads/imagens/predio-goias-960x540jpg.webp"
   },
   {
    "title": "Maskan explica parceria com a Caixa no crédito habitacional",
@@ -689,6 +735,15 @@
    "img": "https://cdn.jornalopcao.com.br/assets/2023/08/alteracoes-no-transito-de-goiania.jpeg"
   },
   {
+   "title": "Prefeitura de Goiânia inicia obras do novo asfalto na Avenida T-63",
+   "url": "https://www.goiania.go.gov.br/agora/prefeitura-de-goiania-inicia-obras-do-novo-asfalto-na-avenida-t-63",
+   "source": "Transmissão Política",
+   "date": "2026-12-15T20:01:38Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-15.26.20.jpeg"
+  },
+  {
    "title": "Câmara aprova empréstimo de R$ 590 milhões para Mabel e mudanças nas regras do IPTU em Goiânia",
    "url": "https://diariodegoias.com.br/camara-aprova-emprestimo-de-r-590-milhoes-para-mabel-e-mudancas-nas-regras-do-iptu-em-goiania/557663/",
    "source": "Diário de Goiás",
@@ -725,22 +780,14 @@
    "img": "https://media.gazetadopovo.com.br/2026/12/15155019/predio-goias.jpg"
   },
   {
-   "title": "Prefeitura de Goiânia inicia obras do novo asfalto na Avenida T-63",
-   "url": "https://www.goiania.go.gov.br/agora/prefeitura-de-goiania-inicia-obras-do-novo-asfalto-na-avenida-t-63",
-   "source": "Prefeitura de Goiânia",
-   "date": "2026-12-15T18:46:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-15.26.20.jpeg"
-  },
-  {
    "title": "Tecnologia construtiva reduz em seis meses prazo de obra em empreendimento de Goiânia",
    "url": "https://revistakdea360.com.br/noticia/110624/tecnologia-construtiva-reduz-em-seis-meses-prazo-de-obra-em-empreendimento-de-goiania",
    "source": "Portal Revista Kdea 360",
    "date": "2026-12-15T18:39:36Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Parques e ruas arborizadas impulsionam qualidade de vida em Goiânia, cidade entre os destinos globais para 2027",
@@ -1037,7 +1084,8 @@
    "date": "2026-12-14T12:52:04Z",
    "cat": "regras",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Imóvel econômico, médio e alto padrão: o que define cada segmento",
@@ -1309,51 +1357,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://uploads.maisgoias.com.br/2026/12/detento-x-paisagismo-c-1797036329.webp"
-  },
-  {
-   "title": "Mabel lança obra de R$ 5,2 milhões para recuperar Avenida T-63, em Goiânia",
-   "url": "https://diariodegoias.com.br/mabel-lanca-obra-de-r-52-milhoes-para-recuperar-avenida-t-63-em-goiania/557331/",
-   "source": "Diário de Goiás",
-   "date": "2026-12-12T12:00:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/12112618/1-mabel-lanca-obra-de-r-52-milhoes-para-recuperar-avenida-t-63-em-goiania.webp"
-  },
-  {
-   "title": "Obras na Avenida T-63 vão alterar trânsito em Goiânia",
-   "url": "https://noticiatodahora.com.br/obras-na-avenida-t-63-vao-alterar-transito-em-goiania/",
-   "source": "Notícia Toda Hora",
-   "date": "2026-12-12T11:19:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://noticiatodahora.com.br/wp-content/uploads/2026/12/1.webp"
-  },
-  {
-   "title": "Fundo do BTG assume projetos da You,inc e tenta reduzir exposição à crise da incorporadora",
-   "url": "https://www.estadao.com.br/economia/negocios/btg-assume-projetos-youinc/",
-   "source": "Estadão",
-   "date": "2026-12-12T08:30:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://www.estadao.com.br/resizer/v2/TXDOCSFG7BCFBJOY46Q633QOWE.jpg?quality=80&auth=b017513f47f808d7300a2869db15f84c5523a53caf78808bb9eabcb12ba72724&width=1200&height=630&smart=true"
-  },
-  {
-   "title": "Construtora oferece pedágio 12,6% abaixo do teto entre Goiânia e Brasília",
-   "url": "https://www.ocafezinho.com/2026-12-11/construtora-oferece-pedagio-126-abaixo-do-teto-entre-goiania-e-brasilia/",
-   "source": "O Cafezinho",
-   "date": "2026-12-12T02:05:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://www.ocafezinho.com/wp-content/uploads/2026/12/cl-capa-321329.jpg"
-  },
-  {
-   "title": "Obras na avenida T-63 vão alterar trânsito em Goiânia; veja trechos que serão interditados",
-   "url": "https://www.maisgoias.com.br/cidades/goiania/obras-na-avenida-t-63-vao-alterar-transito-em-goiania-veja-trechos-que-serao-interditados/",
-   "source": "Mais Goiás",
-   "date": "2026-12-11T22:01:10Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.maisgoias.com.br/wp-content/uploads/2026/12/foto-2026-12-11t185637-104-1797026204.webp"
   }
  ]
 }
