@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-21T00:10:22Z",
+ "updated": "2026-12-21T18:36:30Z",
  "items": [
+  {
+   "title": "Queima total: o declínio do comércio de rua expõe a falência de um modelo urbano que já não cabe no século XXI",
+   "url": "https://www.jornalopcao.com.br/reportagem-especial/queima-total-o-declinio-do-comercio-de-rua-expoe-a-falencia-de-um-modelo-urbano-que-ja-nao-cabe-no-seculo-xxi-906971/",
+   "source": "Jornal Opção",
+   "date": "2026-12-21T15:58:52Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/21154717/1797868036-whatsapp-image-2026-12-21-at-12-28-06.webp"
+  },
+  {
+   "title": "Aluguel caro empurra 155 mil famílias para o déficit habitacional em Goiás",
+   "url": "https://estadomaior.com.br/noticia/222721/aluguel-caro-empurra-155-mil-familias-para-o-deficit-habitacional-em-goias",
+   "source": "Estadomaior",
+   "date": "2026-12-21T15:14:00Z",
+   "cat": "mercado",
+   "local": true,
+   "img": ""
+  },
+  {
+   "title": "Goiânia mira 240 quilômetros de corredores com prioridade para ônibus",
+   "url": "https://www.jornalopcao.com.br/publieditorial/goiania-mira-240-quilometros-de-corredores-com-prioridade-para-onibus-903904/",
+   "source": "Jornal Opção",
+   "date": "2026-12-21T09:00:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/09233056/1796859055-1_whatsapp_image_2026_10_15_at_17_00_23__1_-37217459.webp"
+  },
   {
    "title": "Comurg entrega campo reformado e amplia obras em outros cinco espaços esportivos",
    "url": "https://www.goiania.go.gov.br/agora/comurg-entrega-campo-reformado-e-amplia-obras-em-outros-cinco-espacos-esportivos-2",
@@ -16,7 +43,7 @@
    "source": "A Redação",
    "date": "2026-12-20T20:40:00Z",
    "cat": "regras",
-   "local": true,
+   "local": false,
    "img": "https://aredacao.com.br/wp-content/uploads/2026/12/Al-Nassr-300x200.jpg"
   },
   {
@@ -47,22 +74,13 @@
    "img": "https://www.maisgoias.com.br/wp-content/uploads/2026/12/unknown-1797773150.webp"
   },
   {
-   "title": "Dez anos de ‘A Bruxa’, uma obra-prima do terror folclórico",
-   "url": "https://www.jornalopcao.com.br/ultimas-noticias/dez-anos-de-a-bruxa-uma-obra-prima-do-terror-folclorico-906760/",
-   "source": "Jornal Opção",
-   "date": "2026-12-20T13:36:20Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/20133025/1797773424-the-witch-featured-e1635192712583.webp"
-  },
-  {
    "title": "Orquestra Sinfônica de Goiânia segue com programação de concertos no Natal do Parque Mutirama",
-   "url": "https://www.jornalopcao.com.br/cultura/orquestra-sinfonica-de-goiania-segue-com-programacao-de-concertos-no-natal-do-parque-mutirama-906755/",
-   "source": "Jornal Opção",
-   "date": "2026-12-20T12:54:36Z",
+   "url": "https://www.goiania.go.gov.br/agora/orquestra-sinfonica-de-goiania-segue-com-programacao-de-concertos-no-natal-do-parque-mutirama",
+   "source": "Goiânia (Prefeitura)",
+   "date": "2026-12-20T14:06:50Z",
    "cat": "cidade",
    "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/20125413/1797771251-whatsapp-image-2026-12-20-at-07-58-24.webp"
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-07.58.24.jpeg"
   },
   {
    "title": "Orquestra Sinfônica de Goiânia realiza concertos gratuitos no Natal do Parque Mutirama",
@@ -72,6 +90,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://aredacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-07.58.24-300x200.jpeg"
+  },
+  {
+   "title": "Prefeitura revitaliza áreas públicas na Ricardo Paranhos e em cinco setores de Goiânia nesta semana",
+   "url": "https://www.goiania.go.gov.br/agora/prefeitura-revitaliza-areas-publicas-na-ricardo-paranhos-e-em-cinco-setores-de-goiania-nesta-semana",
+   "source": "Goiania",
+   "date": "2026-12-20T02:01:39Z",
+   "cat": "cidade",
+   "local": true,
+   "img": ""
   },
   {
    "title": "Déficit habitacional cresce 7% e chega a 183 mil famílias em Goiás",
@@ -144,6 +171,15 @@
    "cat": "mercado",
    "local": false,
    "img": ""
+  },
+  {
+   "title": "Minha Casa, Minha Vida reformula faixas, reduz juros e amplia valor de imóveis; veja regras",
+   "url": "https://veja.abril.com.br/economia/minha-casa-minha-vida-reformula-faixas-reduz-juros-e-amplia-valor-de-imoveis-veja-regras/",
+   "source": "VEJA",
+   "date": "2026-12-18T20:41:24Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://veja.abril.com.br/wp-content/uploads/2026/04/55051807141_71998cd76d_o_0.jpg?quality=70&strip=info&resize=1200,630&crop=1"
   },
   {
    "title": "Expansão de Goiânia pela GO-020 impulsiona crescimento de Bela Vista de Goiás; veja números",
@@ -582,11 +618,20 @@
   {
    "title": "Maskan explica como usar o FGTS no primeiro imóvel",
    "url": "https://www.nbnoticias.com.br/noticia/132610/maskan-explica-como-usar-o-fgts-no-primeiro-imovel",
-   "source": "Portal do Val",
-   "date": "2026-12-16T19:11:58Z",
+   "source": "Terra",
+   "date": "2026-12-16T20:34:00Z",
    "cat": "financiamento",
    "local": false,
    "img": "https://str1.lnmimg.net/img/2026/12/16/aa699cfa28f18399509bafafb140c258.webp?w=700&h=467"
+  },
+  {
+   "title": "CBIC acompanha implementação da nova jornada de trabalho e reforça orientação ao setor",
+   "url": "https://cbic.org.br/cbic-acompanha-implementacao-da-nova-jornada-de-trabalho-e-reforca-orientacao-ao-setor/",
+   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
+   "date": "2026-12-16T18:41:27Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://cbic.org.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-16-at-153455.jpeg"
   },
   {
    "title": "Mabel autoriza agentes de trânsito a usarem armas de choque e spray de pimenta em Goiânia",
@@ -750,6 +795,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://aredacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-18.43.06-300x171.jpeg"
+  },
+  {
+   "title": "Obras na Av. T-63 devem durar quatro meses, em Goiânia",
+   "url": "https://g1.globo.com/go/goias/videos-ja-2-edicao/video/obras-na-av-t-63-devem-durar-quatro-meses-em-goiania-15337926.ghtml",
+   "source": "G1",
+   "date": "2026-12-15T23:10:09Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://s03.video.glbimg.com/x720/15337926.jpg"
   },
   {
    "title": "Mulher paga aluguel em dia, mas descobre que pode ser despejada em Goiânia; entenda",
@@ -1229,15 +1283,6 @@
    "img": "https://aredacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.36.12.jpeg"
   },
   {
-   "title": "LCI perde isenção em 2027 e pode deixar a parcela do imóvel mais cara; veja a conta",
-   "url": "https://exame.com/mercado-imobiliario/com-ir-de-5-na-lci-financiar-imovel-de-r-375-mil-pode-exigir-renda-de-r-128-mil/",
-   "source": "Exame",
-   "date": "2026-12-13T13:04:13Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": ""
-  },
-  {
    "title": "Carta de Brasília propõe destinar imóveis públicos ociosos à habitação popular e à geração de receitas",
    "url": "https://www.jornalopcao.com.br/ultimas-noticias/carta-de-brasilia-propoe-destinar-imoveis-publicos-ociosos-a-habitacao-popular-e-a-geracao-de-receitas-904678/",
    "source": "Jornal Opção",
@@ -1254,6 +1299,15 @@
    "cat": "mercado",
    "local": true,
    "img": "https://daqui.opopular.com.br/image/policy:1.3491247:1797162873/image.jpg?f=3x2"
+  },
+  {
+   "title": "LCI perde isenção em 2027 e pode deixar a parcela do imóvel mais cara; veja a conta",
+   "url": "https://exame.com/mercado-imobiliario/com-ir-de-5-na-lci-financiar-imovel-de-r-375-mil-pode-exigir-renda-de-r-128-mil/",
+   "source": "Exame",
+   "date": "2026-12-13T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": ""
   },
   {
    "title": "Wagner Neto pode assumir secretaria estadual? Vontade de Cristiano Galindo não falta",
@@ -1299,61 +1353,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/1781128289/2026/03/motogp-pista.webp"
-  },
-  {
-   "title": "Avenida T-63 passará por obras de recuperação do asfalto em trecho de quase 2 km, em Goiânia",
-   "url": "https://www.cbngoiania.com.br/tarde-cbn/avenida-t-63-passara-por-obras-de-recuperac-o-do-asfalto-em-trecho-de-quase-2-km-em-goiania-1.3491110",
-   "source": "CBN Goiânia",
-   "date": "2026-12-12T17:29:45Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.cbngoiania.com.br/image/policy:1.3491111:1797095869/image.jpg?f=3x2"
-  },
-  {
-   "title": "Prefeitura dá início às obras de recapeamento da T-63, em Goiânia",
-   "url": "https://g1.globo.com/google/amp/go/goias/videos-ja-1-edicao/video/prefeitura-da-inicio-as-obras-de-recapeamento-da-t-63-em-goiania-15330035.ghtml",
-   "source": "G1",
-   "date": "2026-12-12T16:50:58Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://s04.video.glbimg.com/x720/15330035.jpg"
-  },
-  {
-   "title": "Avenida T-63, em Goiânia, terá asfalto recuperado em obra de R$ 5,2 milhões; veja como fica o trânsito na região",
-   "url": "https://revistafactual.com.br/goiania/2026/12/12/obras-avenida-t-63-goiania-asfalto-recuperado-como-fica-o-transito-na-regiao/",
-   "source": "Revista Factual",
-   "date": "2026-12-12T16:05:49Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://revistafactual.com.br/wp-content/uploads/2026/12/avenida-t-63-goiania-foto-alex-malheiros.jpeg"
-  },
-  {
-   "title": "Desisti do imóvel na planta. Quanto posso perder da entrada e das parcelas?",
-   "url": "https://exame.com/mercado-imobiliario/desisti-do-imovel-na-planta-quanto-posso-perder-da-entrada-e-das-parcelas/",
-   "source": "Exame",
-   "date": "2026-12-12T16:02:54Z",
-   "cat": "regras",
-   "local": false,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Prefeito Sandro Mabel lança obra de R$ 5,2 milhões para recuperar asfalto da Avenida T-63 em Goiânia",
-   "url": "https://jornalmetropolitan.com.br/avenida-t63-recuperacao-asfalto-goiania/",
-   "source": "Jornal Metropolitan",
-   "date": "2026-12-12T14:23:58Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/prefeito-sandro-mabel-lanca-obra-de-r-5-2-milhoes-para-r-1797085212957-780x470.jpg"
-  },
-  {
-   "title": "Avenida T-63 terá pavimento recuperado em obra de R$ 5,2 milhões – Agência Goiânia Agora de Notícias",
-   "url": "https://www.goiania.go.gov.br/agora/avenida-t-63-tera-pavimento-recuperado-em-obra-de-r-52-milhoes",
-   "source": "Goiania",
-   "date": "2026-12-12T13:50:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": ""
   }
  ]
 }
