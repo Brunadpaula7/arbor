@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-22T02:32:17Z",
+ "updated": "2026-12-22T16:28:54Z",
  "items": [
+  {
+   "title": "Agehab aumenta em 55% meta de construção de moradias em Goiás e prevê 6 mil unidades em 2026",
+   "url": "https://www.jornalopcao.com.br/goias/agehab-aumenta-em-55-meta-de-construcao-de-moradias-em-goias-e-preve-6-mil-unidades-em-2026-907115/",
+   "source": "Jornal Opção",
+   "date": "2026-12-22T13:54:00Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/22134509/1797947104-9706_img-20240429-wa0241-jpg-scaled.webp"
+  },
+  {
+   "title": "BRT de Goiânia faz trajeto 17 minutos mais rápido que rota alternativa em teste cronometrado",
+   "url": "https://ojornalismo.com.br/noticia/221991/brt-de-goiania-faz-trajeto-17-minutos-mais-rapido-que-rota-alternativa-em-teste-cronometrado/",
+   "source": "ojornalismo",
+   "date": "2026-12-22T13:32:20Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://ojornalismo.com.br/wp-content/uploads/2026/12/marcopolo-scania-onibus-articulados-goiania-foto-marcopolo-1024x682-1.webp"
+  },
+  {
+   "title": "Reforma Tributária: Incorporação imobiliária e parcelamento do solo",
+   "url": "https://www.legisweb.com.br/noticia/?id=35339",
+   "source": "LegisWeb",
+   "date": "2026-12-22T13:13:24Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://www.legisweb.com.br/img/noticias/ir-contribuicoes.jpg"
+  },
+  {
+   "title": "Goiânia já recebeu 550 km de asfalto novo em 120 setores da capital na gestão Mabel",
+   "url": "https://www.goiania.go.gov.br/agora/goiania-ja-recebeu-550-km-de-asfalto-novo-em-120-setores-da-capital-na-gestao-mabel",
+   "source": "Goiânia (Prefeitura)",
+   "date": "2026-12-22T11:29:13Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-07.52.39.jpeg"
+  },
+  {
+   "title": "Goiânia mira 240 quilômetros de corredores com prioridade para ônibus",
+   "url": "https://www.jornalopcao.com.br/publieditorial/goiania-mira-240-quilometros-de-corredores-com-prioridade-para-onibus-903904/",
+   "source": "Jornal Opção",
+   "date": "2026-12-22T09:00:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/09233056/1796859055-1_whatsapp_image_2026_10_15_at_17_00_23__1_-37217459.webp"
+  },
+  {
+   "title": "Juros do financiamento imobiliário: por que subiram se a Selic caiu",
+   "url": "https://investidorsardinha.r7.com/aprender/juros-do-financiamento-imobiliario-por-que-subiram/",
+   "source": "Investidor Sardinha",
+   "date": "2026-12-22T03:04:30Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": ""
+  },
   {
    "title": "BRT de Goiânia é 17 minutos mais rápido que rota alternativa em teste; episódio mostra acessibilidade e câmeras",
    "url": "https://www.jornalopcao.com.br/opcao-play/brt-de-goiania-e-17-minutos-mais-rapido-que-rota-alternativa-em-teste-episodio-mostra-acessibilidade-e-cameras-907072/",
@@ -11,22 +65,22 @@
    "img": "https://cdn.jornalopcao.com.br/assets/2026/12/21230901/1797894539-5667be52-6838-4d9a-90b7-b018d8f1f68f.webp"
   },
   {
-   "title": "Juros do financiamento imobiliário: por que subiram se a Selic caiu",
-   "url": "https://investidorsardinha.r7.com/aprender/juros-do-financiamento-imobiliario-por-que-subiram/",
-   "source": "Investidor Sardinha",
-   "date": "2026-12-21T20:44:42Z",
+   "title": "Minha Casa, Minha Vida: as mudanças no programa que afetam quem pretende comprar um imóvel",
+   "url": "https://veja.abril.com.br/economia/minha-casa-minha-vida-as-mudancas-no-programa-que-afetam-quem-pretende-comprar-um-imovel/",
+   "source": "VEJA",
+   "date": "2026-12-21T17:12:48Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://veja.abril.com.br/wp-content/uploads/2026/04/55051807141_71998cd76d_o_0.jpg?quality=70&strip=info&resize=1200,630&crop=1"
+  },
+  {
+   "title": "Minha Casa, Minha Vida: mais de 10 mil moradias em 18 estados — Ministério das Cidades",
+   "url": "https://www.gov.br/cidades/pt-br/assuntos/noticias-1/noticia-mcid-n-2477",
+   "source": "Gov",
+   "date": "2026-12-21T15:52:00Z",
    "cat": "financiamento",
    "local": false,
    "img": ""
-  },
-  {
-   "title": "Queima total: o declínio do comércio de rua expõe a falência de um modelo urbano que já não cabe no século XXI",
-   "url": "https://www.jornalopcao.com.br/reportagem-especial/queima-total-o-declinio-do-comercio-de-rua-expoe-a-falencia-de-um-modelo-urbano-que-ja-nao-cabe-no-seculo-xxi-906971/",
-   "source": "Jornal Opção",
-   "date": "2026-12-21T15:58:52Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/21154717/1797868036-whatsapp-image-2026-12-21-at-12-28-06.webp"
   },
   {
    "title": "Minha Casa, Minha Vida contrata mais de 10 mil moradias em 18 estados",
@@ -47,13 +101,13 @@
    "img": ""
   },
   {
-   "title": "Goiânia mira 240 quilômetros de corredores com prioridade para ônibus",
-   "url": "https://www.jornalopcao.com.br/publieditorial/goiania-mira-240-quilometros-de-corredores-com-prioridade-para-onibus-903904/",
-   "source": "Jornal Opção",
-   "date": "2026-12-21T09:00:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/09233056/1796859055-1_whatsapp_image_2026_10_15_at_17_00_23__1_-37217459.webp"
+   "title": "Minha Casa, Minha Vida eleva teto de imóveis e reduz juros",
+   "url": "https://ohoje.com/2026/12/21/minha-casa-minha-vida-eleva-teto-de-imoveis-e-reduz-juros/",
+   "source": "O Hoje",
+   "date": "2026-12-21T09:00:02Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://ohoje.com/wp-content/uploads/2026/12/4-abre-minha-casa-minha-vida-Foto_-Joedson-Alves_ABr.webp"
   },
   {
    "title": "Comurg entrega campo reformado e amplia obras em outros cinco espaços esportivos",
@@ -182,13 +236,13 @@
    "img": "https://aparecida.go.gov.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-18-at-18-06-36.jpeg"
   },
   {
-   "title": "Setor imobiliário cresce em 2026, mas prevê recuo em 2027",
-   "url": "https://portaldoval.com.br/noticia/27722/setor-imobiliario-cresce-em-2026-mas-preve-recuo-em-2027",
-   "source": "Portal do Val",
-   "date": "2026-12-18T21:15:22Z",
+   "title": "Setor imobiliário cresce em 2026, mas prevê recuo em 2027",
+   "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/18/setor-imobiliario-cresce-em-2026-mas-preve-recuo-em-2027-1.ghtml",
+   "source": "O GLOBO",
+   "date": "2026-12-18T21:11:07Z",
    "cat": "mercado",
    "local": false,
-   "img": ""
+   "img": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg"
   },
   {
    "title": "Minha Casa, Minha Vida reformula faixas, reduz juros e amplia valor de imóveis; veja regras",
@@ -842,15 +896,6 @@
    "img": "https://cdn.jornalopcao.com.br/assets/2023/08/alteracoes-no-transito-de-goiania.jpeg"
   },
   {
-   "title": "Prefeitura de Goiânia inicia obras do novo asfalto na Avenida T-63",
-   "url": "https://www.goiania.go.gov.br/agora/prefeitura-de-goiania-inicia-obras-do-novo-asfalto-na-avenida-t-63",
-   "source": "Transmissão Política",
-   "date": "2026-12-15T20:01:38Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-15.26.20.jpeg"
-  },
-  {
    "title": "Câmara aprova empréstimo de R$ 590 milhões para Mabel e mudanças nas regras do IPTU em Goiânia",
    "url": "https://diariodegoias.com.br/camara-aprova-emprestimo-de-r-590-milhoes-para-mabel-e-mudancas-nas-regras-do-iptu-em-goiania/557663/",
    "source": "Diário de Goiás",
@@ -887,9 +932,18 @@
    "img": "https://media.gazetadopovo.com.br/2026/12/15155019/predio-goias.jpg"
   },
   {
+   "title": "Prefeitura de Goiânia inicia obras do novo asfalto na Avenida T-63",
+   "url": "https://www.goiania.go.gov.br/agora/prefeitura-de-goiania-inicia-obras-do-novo-asfalto-na-avenida-t-63",
+   "source": "Goiania",
+   "date": "2026-12-15T18:46:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-15.26.20.jpeg"
+  },
+  {
    "title": "Tecnologia construtiva reduz em seis meses prazo de obra em empreendimento de Goiânia",
-   "url": "https://revistakdea360.com.br/noticia/110624/tecnologia-construtiva-reduz-em-seis-meses-prazo-de-obra-em-empreendimento-de-goiania",
-   "source": "Portal Revista Kdea 360",
+   "url": "https://gazetadasemana.com.br/noticia/313751/tecnologia-construtiva-reduz-em-seis-meses-prazo-de-obra-em-empreendimento-de-goiania",
+   "source": "Gazeta da Semana",
    "date": "2026-12-15T18:39:36Z",
    "cat": "cidade",
    "local": true,
@@ -1067,15 +1121,6 @@
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/sistema-de-metronizacao-prioriza-onibus-em-goiania-e-gar-1797284946618-780x470.webp"
   },
   {
-   "title": "Exclusivo: CMN pode votar nesta semana adiamento de novas regras de financiamento imobiliário, dizem fontes",
-   "url": "https://valor.globo.com/financas/noticia/2026/12/14/exclusivo-cmn-pode-votar-nesta-semana-adiamento-de-novas-regras-de-financiamento-imobiliario-dizem-fontes.ghtml",
-   "source": "Valor Econômico",
-   "date": "2026-12-14T21:47:00Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png"
-  },
-  {
    "title": "CashMe descomplica o crédito com garantia de imóvel",
    "url": "https://portaldoval.com.br/noticia/27494/cashme-descomplica-o-credito-com-garantia-de-imovel",
    "source": "Portal do Val",
@@ -1092,15 +1137,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://i0.wp.com/www.diariodeaparecida.com.br/wp-content/uploads/2026/12/ee85a6cd-8e52-4b09-a03b-cf18e0c7c064.jpeg?fit=1280%2C851&ssl=1"
-  },
-  {
-   "title": "Reforma tributária: como estimar o valor de imóveis",
-   "url": "https://sindusconsp.com.br/reforma-tributaria-como-estimar-o-valor-de-imoveis/",
-   "source": "Sinduscon-SP",
-   "date": "2026-12-14T19:20:31Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://sindusconsp.com.br/wp-content/uploads/2025/01/imagem-site-1280x740_imov_resid.png"
   },
   {
    "title": "Mais da metade dos brasileiros quer comprar um imóvel; promoções de fim de ano aparecem como oportunidade",
@@ -1181,7 +1217,8 @@
    "date": "2026-12-14T12:52:04Z",
    "cat": "regras",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Imóvel econômico, médio e alto padrão: o que define cada segmento",
@@ -1220,6 +1257,15 @@
    "img": "https://s2-oglobo.glbimg.com/wKu3yJLO43HbkVhSFGIOOPJCs0U=/7794x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2024/k/y/blNS7oQ4WbvuyCnPFHkA/108347701-ec-rio-de-janeiro-rj-03-09-2024-pib-do-brasil-cresce-14-no-ultimo-trimestre-puxado-por-se.jpg"
   },
   {
+   "title": "Exclusivo: CMN pode votar nesta semana adiamento de novas regras de financiamento imobiliário, dizem fontes",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/14/exclusivo-cmn-pode-votar-nesta-semana-adiamento-de-novas-regras-de-financiamento-imobiliario-dizem-fontes.ghtml",
+   "source": "Valor Econômico",
+   "date": "2026-12-14T08:00:00Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png"
+  },
+  {
    "title": "Revelados os 100+ Mais influentes do mercado imobiliário em 2026",
    "url": "https://imobireport.com.br/imobiliario/revelados-os-100-mais-influentes-do-mercado-imobiliario-em-2026/",
    "source": "Imobi Report",
@@ -1227,6 +1273,15 @@
    "cat": "mercado",
    "local": false,
    "img": "https://imobireport.com.br/app/uploads/2026/12/Revelados-os-100-Mais-influentes-do-mercado-imobiliario-em-2026-B.jpeg"
+  },
+  {
+   "title": "Reforma tributária: como estimar o valor de imóveis",
+   "url": "https://sindusconsp.com.br/reforma-tributaria-como-estimar-o-valor-de-imoveis/",
+   "source": "Sinduscon-SP",
+   "date": "2026-12-14T08:00:00Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://sindusconsp.com.br/wp-content/uploads/2025/01/imagem-site-1280x740_imov_resid.png"
   },
   {
    "title": "Famílias vulneráveis poderão receber apoio para reformar calçadas em Goiânia",
@@ -1299,60 +1354,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://aredacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-10.36.12.jpeg"
-  },
-  {
-   "title": "Carta de Brasília propõe destinar imóveis públicos ociosos à habitação popular e à geração de receitas",
-   "url": "https://www.jornalopcao.com.br/ultimas-noticias/carta-de-brasilia-propoe-destinar-imoveis-publicos-ociosos-a-habitacao-popular-e-a-geracao-de-receitas-904678/",
-   "source": "Jornal Opção",
-   "date": "2026-12-13T12:47:46Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/08/19212944/1787174983-whatsapp-image-2026-08-19-at-17-45-36-1.webp"
-  },
-  {
-   "title": "Vídeo mostra quando gameleira cai sobre imóveis na Praça da Cirrose, em Goiânia",
-   "url": "https://daqui.opopular.com.br/geral/video-mostra-quando-gameleira-cai-sobre-imoveis-na-praca-da-cirrose-em-goiania-1.3491252",
-   "source": "Daqui",
-   "date": "2026-12-13T12:32:53Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://daqui.opopular.com.br/image/policy:1.3491247:1797162873/image.jpg?f=3x2"
-  },
-  {
-   "title": "LCI perde isenção em 2027 e pode deixar a parcela do imóvel mais cara; veja a conta",
-   "url": "https://exame.com/mercado-imobiliario/com-ir-de-5-na-lci-financiar-imovel-de-r-375-mil-pode-exigir-renda-de-r-128-mil/",
-   "source": "Exame",
-   "date": "2026-12-13T08:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": ""
-  },
-  {
-   "title": "Wagner Neto pode assumir secretaria estadual? Vontade de Cristiano Galindo não falta",
-   "url": "https://www.jornalopcao.com.br/bastidores/wagner-neto-pode-assumir-secretaria-estadual-vontade-de-cristiano-galindo-nao-falta-904653/",
-   "source": "Jornal Opção",
-   "date": "2026-12-13T00:00:03Z",
-   "cat": "regras",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2025/06/IMG_9493-scaled.jpg"
-  },
-  {
-   "title": "Parque Mutirama assume papel central nas festividades de Goiânia e concentra principais eventos",
-   "url": "https://jornalmetropolitan.com.br/parque-mutirama-centro-celebracoes-goiania/",
-   "source": "Jornal Metropolitan",
-   "date": "2026-12-12T21:18:59Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/parque-mutirama-assume-papel-central-nas-festividades-de-1797110286611-780x470.webp"
-  },
-  {
-   "title": "Avenida T-63 passará por obras de R$ 52 milhões e terá mudanças no trânsito em Goiânia",
-   "url": "https://www.dm.com.br/cotidiano/obras-avenida-t63-interdicoes-transito-goiania/",
-   "source": "Diário da Manhã",
-   "date": "2026-12-12T20:40:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.dm.com.br/wp-content/uploads/2026/12/avenida-t-63.jpg"
   }
  ]
 }
