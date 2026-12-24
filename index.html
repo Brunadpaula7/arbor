@@ -1735,7 +1735,7 @@
     <link rel="stylesheet" href="watercolor.css">
     <link rel="stylesheet" href="arbor-ui.css?v=50">
     <link rel="stylesheet" href="selecao.css?v=20261202b">
-    <link rel="stylesheet" href="mural.css?v=20261224">
+    <link rel="stylesheet" href="mural.css?v=compacto-20261224">
     <style>
         #nav .nav-logo .nav-wordmark,#nav.scrolled .nav-logo .nav-wordmark{
             width:112px;height:30px;background:var(--verde);
@@ -1765,6 +1765,15 @@
             #detail-view .detail-facts-panel>.detail-quick-list{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
             #detail-view .detail-facts-panel .detail-quick-item{padding:14px 0}
         }
+        /* Verde contínuo e abertura mais baixa. */
+        #list-view #home.hero{background:#204030!important;background-image:none!important;box-shadow:0 0 0 100vmax #204030!important;padding:98px 5vw 32px!important}
+        #list-view #home.hero::before,#list-view #home.hero::after{display:none!important;content:none!important}
+        #list-view #home .hero-copy h1{font-size:clamp(2.2rem,3.2vw,3rem)!important;margin-bottom:16px}
+        #list-view #home .hero-eyebrow{margin-bottom:12px}
+        #list-view #home .hero-actions{margin-top:16px}
+        #list-view #home .hero-visual{max-width:320px!important}
+        @media(max-width:900px){#list-view #home.hero{padding:94px 5vw 28px!important}#list-view #home .hero-copy h1{font-size:clamp(1.9rem,3.8vw,2.5rem)!important}}
+        @media(max-width:600px){#list-view #home.hero{padding:92px 22px 24px!important;gap:18px}#list-view #home .hero-copy h1{font-size:clamp(1.9rem,7.8vw,2.3rem)!important}#list-view #home .hero-visual{width:min(100%,200px)!important}}
         /* Abertura compacta com a assinatura oficial sem árvore. */
         #home.hero{min-height:0;padding:112px 5vw 58px!important;align-items:center;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:5vw}
         #home .hero-copy{max-width:700px}

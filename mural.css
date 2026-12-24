@@ -32,3 +32,33 @@
 @media(max-width:700px){.mural-arbor{padding:24px 0 8px}.mural-comunicado{grid-template-columns:minmax(0,1fr) 135px;min-height:260px}.mural-comunicado-copy{padding:24px 20px}.mural-comunicado-arte{margin:12px 12px 12px 0}.mural-comunicado-arte img{height:240px}.mural-comunicado p{font-size:.9rem}.mural-comunicado h3{font-size:1.6rem}.mural-comunicado-data{font-size:.6rem;margin-bottom:10px}.mural-aniversario{padding:22px}}
 @media(max-width:430px){.mural-comunicado{grid-template-columns:1fr}.mural-comunicado-copy{padding:26px 22px 16px}.mural-comunicado-arte{margin:0 22px 22px;width:100%;max-width:200px;justify-self:center}.mural-comunicado-arte img{height:290px}.mural-aniversario{gap:14px}.mural-aniversario h3{font-size:1.4rem}}
 @media(prefers-reduced-motion:reduce){.mural-snow{display:none}.mural-neve-toggle{display:none!important}}
+
+/* Enquadramento compacto: cena natalina em destaque, sem sobreposição da seção seguinte. */
+#mural-arbor:not([hidden]) + #selecao::before{display:none!important}
+.mural-arbor{padding:26px 0 4px}
+.mural-arbor-head{margin-bottom:16px}
+.mural-arbor-head h2{font-size:clamp(1.5rem,2.2vw,1.9rem)}
+.mural-comunicado{grid-template-columns:minmax(0,1fr) minmax(290px,35%);min-height:0;border-radius:10px;background:#204030;background-image:none}
+.mural-comunicado-copy{padding:24px 30px}
+.mural-comunicado-data{margin-bottom:10px}
+.mural-comunicado h3{font-size:clamp(1.45rem,2.2vw,1.85rem);margin-bottom:12px}
+.mural-comunicado p{font-size:.95rem;line-height:1.5;margin-bottom:16px}
+.mural-comunicado-acoes button{padding:8px 13px}
+.mural-comunicado-arte{margin:0;align-self:stretch;min-height:240px;position:relative;overflow:hidden}
+.mural-comunicado-arte img{position:absolute;inset:0;display:block;width:100%;height:100%;max-height:none;object-fit:cover;object-position:50% 66%}
+@media(max-width:700px){
+ .mural-arbor{padding:20px 0 0}
+ .mural-comunicado{grid-template-columns:minmax(0,1fr) minmax(180px,38%)}
+ .mural-comunicado-copy{padding:22px}
+ .mural-comunicado h3{font-size:1.45rem}
+ .mural-comunicado-arte{min-height:230px;width:auto;max-width:none;justify-self:stretch;margin:0}
+ .mural-comunicado-arte img{height:100%}
+}
+@media(max-width:520px){
+ .mural-comunicado{grid-template-columns:1fr}
+ .mural-comunicado-copy{padding:20px 20px 18px}
+ .mural-comunicado-arte{min-height:170px;order:-1}
+ .mural-comunicado-arte img{object-position:50% 65%}
+ .mural-comunicado h3{font-size:1.4rem}
+ .mural-comunicado p{font-size:.88rem;margin-bottom:12px}
+}
