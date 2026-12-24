@@ -1774,6 +1774,17 @@
         #list-view #home .hero-visual{max-width:320px!important}
         @media(max-width:900px){#list-view #home.hero{padding:94px 5vw 28px!important}#list-view #home .hero-copy h1{font-size:clamp(1.9rem,3.8vw,2.5rem)!important}}
         @media(max-width:600px){#list-view #home.hero{padding:92px 22px 24px!important;gap:18px}#list-view #home .hero-copy h1{font-size:clamp(1.9rem,7.8vw,2.3rem)!important}#list-view #home .hero-visual{width:min(100%,200px)!important}}
+        @media(max-width:600px){
+            #list-view #home .hero-visual{display:none!important}
+            #list-view #home .hero-actions{flex-direction:row;align-items:stretch;gap:8px}
+            #list-view #home .hero-actions .btn{flex:1;min-height:44px;padding:10px 8px;font-size:.72rem;letter-spacing:0;justify-content:center}
+        }
+        @media(max-width:520px){
+            #mural-arbor .mural-comunicado-arte{min-height:140px}
+            #mural-arbor .mural-comunicado-copy{padding:16px 18px}
+            #mural-arbor .mural-comunicado h3{font-size:1.25rem;line-height:1.2}
+            #mural-arbor .mural-comunicado p{font-size:.86rem;line-height:1.45;margin-bottom:10px}
+        }
         /* Abertura compacta com a assinatura oficial sem árvore. */
         #home.hero{min-height:0;padding:112px 5vw 58px!important;align-items:center;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:5vw}
         #home .hero-copy{max-width:700px}
