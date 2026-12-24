@@ -1735,6 +1735,7 @@
     <link rel="stylesheet" href="watercolor.css">
     <link rel="stylesheet" href="arbor-ui.css?v=50">
     <link rel="stylesheet" href="selecao.css?v=20261202b">
+    <link rel="stylesheet" href="home-cards.css?v=20261224">
     <link rel="stylesheet" href="mural.css?v=compacto-20261224">
     <style>
         #nav .nav-logo .nav-wordmark,#nav.scrolled .nav-logo .nav-wordmark{
@@ -3563,7 +3564,7 @@ const renderSelecao = () => {
     if (!el) return;
     const byRecency = (a, b) => (Date.parse(b.dataAdicao) || 0) - (Date.parse(a.dataAdicao) || 0);
     const comFoto = state.all.filter(p => p.photos && p.photos[0]);
-    const lista = [...comFoto.filter(p => p.destaque).sort(byRecency), ...comFoto.filter(p => !p.destaque).sort(byRecency)].slice(0, 6);
+    const lista = [...comFoto.filter(p => p.destaque).sort(byRecency), ...comFoto.filter(p => !p.destaque).sort(byRecency)].slice(0, 5);
     if (!lista.length) {
         el.innerHTML = `<div class="system-msg" role="status">${state.feedError ? 'O portfólio está temporariamente indisponível. Tente novamente em instantes ou fale com a equipe.' : 'Os imóveis aparecem aqui assim que o portfólio carregar.'}</div>`;
         return;
@@ -4864,7 +4865,7 @@ window.addEventListener('DOMContentLoaded', init);
 <script src="journal-services.js"></script>
 <script src="contato.js?v=4"></script>
 <script src="imovel-contato.js?v=1"></script>
-<script defer src="selecao.js?v=codigos-20261202"></script>
+<script defer src="selecao.js?v=capas-20261224"></script>
 </body>
 </html>
 

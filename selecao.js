@@ -29,13 +29,13 @@
     const buttonLabel = (kind,on) => kind==='favorites' ? (on?'Favoritado':'Favoritar') : kind==='compare' ? (on?'No comparativo':'Comparar') : (on?'Na cesta':'Adicionar à cesta');
     const buttons = id => '<div class="as-actions" aria-label="Salvar ou selecionar imóvel">'+Object.keys(limits).map(kind=>{
         const on=selected(kind,id);
-        return '<button type="button" class="as-action" data-as-kind="'+kind+'" data-as-id="'+esc(id)+'" aria-pressed="'+on+'" aria-label="'+buttonLabel(kind,on)+' '+esc(text(id))+'">'+svg(kind)+'<span>'+buttonLabel(kind,on)+'</span></button>';
+        return '<button type="button" class="as-action" data-as-kind="'+kind+'" data-as-id="'+esc(id)+'" aria-pressed="'+on+'" title="'+buttonLabel(kind,on)+'" aria-label="'+buttonLabel(kind,on)+' '+esc(text(id))+'">'+svg(kind)+'<span>'+buttonLabel(kind,on)+'</span></button>';
     }).join('')+'</div>';
     const refresh = () => {
         document.querySelectorAll('[data-as-count]').forEach(el=>{el.textContent=String(items(el.dataset.asCount).length);});
         document.querySelectorAll('[data-as-kind][data-as-id]').forEach(el=>{
             const kind=el.dataset.asKind,on=selected(kind,el.dataset.asId);
-            el.setAttribute('aria-pressed',String(on));el.setAttribute('aria-label',buttonLabel(kind,on)+' '+text(el.dataset.asId));
+            el.setAttribute('aria-pressed',String(on));el.setAttribute('aria-label',buttonLabel(kind,on)+' '+text(el.dataset.asId));el.setAttribute('title',buttonLabel(kind,on));
             el.querySelector('span').textContent=buttonLabel(kind,on);
         });
         const grid=document.getElementById('properties-grid');
