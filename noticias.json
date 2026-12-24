@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-24T01:08:59Z",
+ "updated": "2026-12-24T16:07:57Z",
  "items": [
+  {
+   "title": "Prêmio da Mega da Virada compraria 206 imóveis de luxo no Aldeia do Vale, em Goiânia",
+   "url": "https://curtamais.com.br/goiania/mega-da-virada-luxo-goiania/",
+   "source": "Curta Mais - Goiânia",
+   "date": "2026-12-24T15:25:18Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://curtamais.com.br/goiania/wp-content/uploads/sites/2/2026/12/Casa-contemporanea-com-jardim-ensolarado.webp"
+  },
+  {
+   "title": "Prefeitura de Goiânia contabiliza R$ 1,204 bilhão em carteira de licitações de obras e serviços",
+   "url": "https://www.folhadegoias.info/goiania-1204-bilhao-carteira-licitacoes-obras-servicos.html",
+   "source": "Folha de Goiás",
+   "date": "2026-12-24T13:52:42Z",
+   "cat": "cidade",
+   "local": true,
+   "img": ""
+  },
+  {
+   "title": "Com permanência na Goinfra, Simonini destaca obras em execução em Goiás e novos projetos para 2027",
+   "url": "https://diariodegoias.com.br/com-permanencia-na-goinfra-simonini-destaca-obras-em-execucao-em-goias-e-novos-projetos-para-2027/560360/",
+   "source": "Diário de Goiás",
+   "date": "2026-12-24T12:38:07Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/1781127333/2026/04/entrevista-eliane-simonini-reproducao.webp"
+  },
+  {
+   "title": "MINHA CASA, MINHA VIDA: Prefeitura divulga listas dos contemplados com as moradias do Carvalho I e II",
+   "url": "https://www.barradogarcas.mt.gov.br/Imprensa/Noticias/Minha-casa-minha-vida-prefeitura-divulga-listas-dos-contemplados-com-as-moradias-do-carvalho-i-e-ii-6155/",
+   "source": "Prefeitura Municipal de Barra do Garças",
+   "date": "2026-12-24T11:30:07Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://www.barradogarcas.mt.gov.br/fotos_bancoimagens/17086.jpeg"
+  },
+  {
+   "title": "Liminar determina que Equatorial conclua em 30 dias obra de rede elétrica que impede entrega de imóveis",
+   "url": "https://www.rotajuridica.com.br/liminar-determina-que-equatorial-conclua-em-30-dias-obra-de-rede-eletrica-que-impede-entrega-de-imoveis/",
+   "source": "Rota Jurídica",
+   "date": "2026-12-24T10:14:37Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://www.rotajuridica.com.br/wp-content/themes/rota/assets/img/compartilhar.jpg"
+  },
+  {
+   "title": "As crianças não compram, mas mandam na hora de escolher um imóvel",
+   "url": "https://expresso360.com.br/as-criancas-nao-compram-mas-mandam-na-hora-de-escolher-um-imovel/",
+   "source": "Expresso 360",
+   "date": "2026-12-23T20:53:00Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://expresso360.com.br/wp-content/uploads/2026/12/site-o-hoje-3-1024x683.png"
+  },
   {
    "title": "Financiamento imobiliário com recursos da poupança cresce 27% em novembro, diz Abecip",
    "url": "https://valor.globo.com/financas/noticia/2026/12/23/financiamento-imobilirio-com-recursos-da-poupana-cresce-27-pontos-percentuais-em-novembro-diz-abecip.ghtml",
@@ -90,6 +144,15 @@
    "cat": "regras",
    "local": true,
    "img": "https://cdn.jornalopcao.com.br/assets/2026/12/22221059/1797977458-27960c286cc374b04b6b03541671933c.webp"
+  },
+  {
+   "title": "Aluguel de imóveis comerciais sobe 11,07% em 2026 e supera o dobro da inflação",
+   "url": "https://www.portalin.com.br/business/aluguel-de-imoveis-comerciais-sobe-1107-em-2026-e-supera-o-dobro-da-inflacao/",
+   "source": "Portal IN - Pompeu Vasconcelos",
+   "date": "2026-12-22T21:54:00Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://www.portalin.com.br/wp-content/uploads/2026/04/vista-aerea-de-sao-paulo.jpg"
   },
   {
    "title": "Mercado imobiliário de luxo em 2027: menor ritmo de lançamentos e compradores mais seletivos devem orientar o setor",
@@ -476,7 +539,8 @@
    "date": "2026-12-18T16:45:00Z",
    "cat": "regras",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Mudanças no Minha Casa, Minha Vida impulsionam ações de incorporadoras. Veja quais são as mais beneficiadas",
@@ -751,6 +815,15 @@
    "img": "https://aredacao.com.br/wp-content/uploads/2026/09/camara-dos-deputados-do-brasil-300x197.jpeg"
   },
   {
+   "title": "Cooperativas habitacionais reduzem custo de imóveis em até 42% em Goiás",
+   "url": "https://mundocoop.com.br/acontece-no-setor/cooperativas-habitacionais-reduzem-custo-de-imoveis-em-ate-42-em-goias/",
+   "source": "MundoCoop",
+   "date": "2026-12-17T13:00:00Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://mundocoop.com.br/wp-content/uploads/2026/12/GOIAS-1.jpg"
+  },
+  {
    "title": "ATÉ 30 DE DEZEMBRO Programa Meu Imóvel Legal garante desconto de 25% no ITBI em Cabedelo",
    "url": "https://cabedelo.pb.gov.br/programa-meu-imovel-legal-garante-desconto-de-25-no-itbi-em-cabedelo/",
    "source": "Prefeitura de Cabedelo - PB",
@@ -852,6 +925,15 @@
    "img_tried": true
   },
   {
+   "title": "Projeto residencial em Goiânia recebe menção honrosa em prêmio internacional de arquitetura",
+   "url": "https://revistazelo.com.br/projeto-residencial-goiania-mencao-honrosa-architecture-masterprize-2026/",
+   "source": "Zelo - Portal de Noticias",
+   "date": "2026-12-16T21:28:00Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://revistazelo.com.br/wp-content/uploads/2026/12/Zayn_Home_Marista_Architecture_MasterPrize_2026_1.jpg"
+  },
+  {
    "title": "CBIC orienta empresas de obras públicas sobre adequação às novas regras da jornada de trabalho",
    "url": "https://cbic.org.br/cbic-orienta-empresas-de-obras-publicas-sobre-adequacao-as-novas-regras-da-jornada-de-trabalho/",
    "source": "CBIC - Câmara Brasileira da Indústria da Construção",
@@ -921,8 +1003,7 @@
    "date": "2026-12-16T16:41:37Z",
    "cat": "mercado",
    "local": false,
-   "img": "",
-   "img_tried": true
+   "img": ""
   },
   {
    "title": "Câmara de Taubaté muda Plano Diretor",
@@ -1006,6 +1087,15 @@
    "img": "https://www.enquantoissoemgoias.com/arquivos/noticias/4970/obras-na-avenida-t-63-mudam-o-transito-em-goiania-veja-como-fica-a-circulacao.jpg"
   },
   {
+   "title": "Obras de recuperação asfáltica alteram o trânsito na Avenida T-63, em Goiânia",
+   "url": "https://g1.globo.com/go/goias/videos-bom-dia-go/video/obras-de-recuperacao-asfaltica-alteram-o-transito-na-avenida-t-63-em-goiania-15339180.ghtml",
+   "source": "G1",
+   "date": "2026-12-16T14:01:38Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://s01.video.glbimg.com/x720/15339180.jpg"
+  },
+  {
    "title": "Imóveis podem ficar até 15% mais caros em 2027, prevê setor da construção em Goiás",
    "url": "https://www.jornalopcao.com.br/goias/imoveis-podem-ficar-ate-15-mais-caros-em-2027-preve-setor-da-construcao-em-goias-905562/",
    "source": "Jornal Opção",
@@ -1050,6 +1140,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/prefeitura-de-goiania-comeca-revitalizacao-asfaltica-na-1797421626704-780x470.jpg"
+  },
+  {
+   "title": "Projetos flexíveis são tendência para os imóveis de alto padrão em Goiânia",
+   "url": "https://portal.saladanoticia.com.br/noticia/86629/projetos-flexiveis-sao-tendencia-para-os-imoveis-de-alto-padrao-em-goiania",
+   "source": "Sala da Notícia",
+   "date": "2026-12-16T03:50:04Z",
+   "cat": "mercado",
+   "local": true,
+   "img": ""
   },
   {
    "title": "Goiânia regulamenta uso de tasers e spray de pimenta por agentes de trânsito",
@@ -1115,15 +1214,6 @@
    "img": "https://media.gazetadopovo.com.br/2026/12/15155019/predio-goias.jpg"
   },
   {
-   "title": "Prefeitura de Goiânia inicia obras do novo asfalto na Avenida T-63",
-   "url": "https://www.goiania.go.gov.br/agora/prefeitura-de-goiania-inicia-obras-do-novo-asfalto-na-avenida-t-63",
-   "source": "Goiania",
-   "date": "2026-12-15T18:46:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-15.26.20.jpeg"
-  },
-  {
    "title": "Tecnologia construtiva reduz em seis meses prazo de obra em empreendimento de Goiânia",
    "url": "https://revistakdea360.com.br/noticia/110624/tecnologia-construtiva-reduz-em-seis-meses-prazo-de-obra-em-empreendimento-de-goiania",
    "source": "Portal Revista Kdea 360",
@@ -1178,15 +1268,6 @@
    "img": "https://www.cbngoiania.com.br/image/policy:1.3492007:1797350204/image.jpg?f=3x2"
   },
   {
-   "title": "Isenção do IPTU e taxa do lixo: confira o que muda em 2027 – CGNotícias",
-   "url": "https://www.campogrande.ms.gov.br/cgnoticias/noticia/isencao-do-iptu-e-taxa-do-lixo-confira-o-que-muda-em-2027/",
-   "source": "Prefeitura de Campo Grande",
-   "date": "2026-12-15T14:17:00Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/3/2024/12/IPTU-ON_LINE_2025ab-300x169.jpeg"
-  },
-  {
    "title": "CMN pode adiar novas regras do crédito imobiliário por um ano, dizem fontes",
    "url": "https://portas.com.br/noticias/cmn-pode-adiar-novas-regras-do-credito-imobiliario-por-um-ano-dizem-fontes/",
    "source": "Portas",
@@ -1203,15 +1284,6 @@
    "cat": "financiamento",
    "local": false,
    "img": "https://image.portaldacidade.com/unsafe/1200x800/https://bucket.portaldacidade.com/pousoalegre.portaldacidade.com/img/news/2026-12/casa-propria-em-2027-como-o-fgts-entra-ou-nao-no-plano-6b21576c23611.jpg"
-  },
-  {
-   "title": "Projetos flexíveis são tendência para os imóveis de alto padrão em Goiânia",
-   "url": "https://revistakdea360.com.br/noticia/110554/projetos-flexiveis-sao-tendencia-para-os-imoveis-de-alto-padrao-em-goiania",
-   "source": "Portal Revista Kdea 360",
-   "date": "2026-12-15T13:00:16Z",
-   "cat": "mercado",
-   "local": true,
-   "img": ""
   },
   {
    "title": "Contribuintes têm até sexta-feira (18) para aproveitar desconto de 50% no ITBI pelo Programa Desengaveta",
@@ -1250,6 +1322,24 @@
    "img": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg"
   },
   {
+   "title": "Isenção do IPTU e taxa do lixo: confira o que muda em 2027 – CGNotícias",
+   "url": "https://www.campogrande.ms.gov.br/cgnoticias/noticia/isencao-do-iptu-e-taxa-do-lixo-confira-o-que-muda-em-2027/",
+   "source": "Prefeitura de Campo Grande",
+   "date": "2026-12-15T08:00:00Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/3/2024/12/IPTU-ON_LINE_2025ab-300x169.jpeg"
+  },
+  {
+   "title": "Prefeitura de Goiânia inicia obras do novo asfalto na Avenida T-63",
+   "url": "https://www.goiania.go.gov.br/agora/prefeitura-de-goiania-inicia-obras-do-novo-asfalto-na-avenida-t-63",
+   "source": "Goiania",
+   "date": "2026-12-15T08:00:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-15.26.20.jpeg"
+  },
+  {
    "title": "Governo avalia adiar mudanças em crédito imobiliário após pedido do setor, diz ministro",
    "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-avalia-adiar-mudancas-em-credito-imobiliario-apos-pedido-do-setor-diz-ministro.shtml",
    "source": "Folha de S.Paulo",
@@ -1266,96 +1356,6 @@
    "cat": "financiamento",
    "local": false,
    "img": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2F00755421-9e91-4bca-92c8-a2d99a435694.webp&w=1200&q=75"
-  },
-  {
-   "title": "Governo estuda mudar financiamento da casa própria com recursos da poupança: vai ficar mais caro?",
-   "url": "https://oglobo.globo.com/economia/noticia/2026/12/15/governo-estuda-mudar-financiamento-da-casa-propria-com-recursos-da-poupanca-vai-ficar-mais-caro.ghtml",
-   "source": "O GLOBO",
-   "date": "2026-12-15T03:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://s2-oglobo.glbimg.com/yZl8mUWqkebXruGw_f1XuMyOwxE=/800x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/T/P/SOtIXaTD2AzObC6Px0pQ/getimagecontent.jpg"
-  },
-  {
-   "title": "Itaú passa a financiar imóveis usados pelo Minha Casa, Minha Vida; veja quem pode participar",
-   "url": "https://redeondadigital.com.br/brasil/itau-passa-a-financiar-imoveis-usados-pelo-minha-casa-minha-vida-veja-quem-pode-participar",
-   "source": "Rede Onda Digital",
-   "date": "2026-12-15T01:48:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://painel.redeondadigital.com.br/wp-content/uploads/2026/12/ITAUMCMV6.webp"
-  },
-  {
-   "title": "Aparecida de Goiânia abre licitação de R$ 41,8 milhões para erguer viadutos na BR-153",
-   "url": "https://jornalmetropolitan.com.br/aparecida-licita-viadutos-na-br-153/",
-   "source": "Jornal Metropolitan",
-   "date": "2026-12-15T00:25:35Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/aparecida-de-goiania-abre-licitacao-de-r-41-8-milhoes-pa-1797294127944-780x470.webp"
-  },
-  {
-   "title": "Carreta com carga de vidro tomba no Anel Viário, em Aparecida de Goiânia",
-   "url": "https://g1.globo.com/go/goias/videos-ja-2-edicao/video/carreta-com-carga-de-vidro-tomba-no-anel-viario-em-aparecida-de-goiania-15334711.ghtml",
-   "source": "G1",
-   "date": "2026-12-14T23:06:13Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://s04.video.glbimg.com/x720/15334711.jpg"
-  },
-  {
-   "title": "Sistema de metronização prioriza ônibus em Goiânia e garante maioria de sinais abertos nos corredores BRT",
-   "url": "https://jornalmetropolitan.com.br/metronizacao-acelera-onibus-goiania/",
-   "source": "Jornal Metropolitan",
-   "date": "2026-12-14T21:50:34Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/sistema-de-metronizacao-prioriza-onibus-em-goiania-e-gar-1797284946618-780x470.webp"
-  },
-  {
-   "title": "CashMe descomplica o crédito com garantia de imóvel",
-   "url": "https://portaldoval.com.br/noticia/27494/cashme-descomplica-o-credito-com-garantia-de-imovel",
-   "source": "Portal do Val",
-   "date": "2026-12-14T20:08:33Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://str1.lnmimg.net/img/2026/12/14/d64849181da6d6006d9a1023f87fa9f6.webp?w=700&h=423"
-  },
-  {
-   "title": "Prefeitura de Goiânia começa obra de UPA para até 10 mil pacientes por mês",
-   "url": "https://www.diariodeaparecida.com.br/2026/12/14/prefeitura-de-goiania-comeca-obra-de-upa-para-ate-10-mil-pacientes-por-mes/",
-   "source": "Diario de Aparecida",
-   "date": "2026-12-14T19:32:08Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://i0.wp.com/www.diariodeaparecida.com.br/wp-content/uploads/2026/12/ee85a6cd-8e52-4b09-a03b-cf18e0c7c064.jpeg?fit=1280%2C851&ssl=1"
-  },
-  {
-   "title": "Mais da metade dos brasileiros quer comprar um imóvel; promoções de fim de ano aparecem como oportunidade",
-   "url": "https://www.enquantoissoemgoias.com/noticia/4937/giro-por-goias/mais-da-metade-dos-brasileiros-quer-comprar-um-imovel-promocoes-de-fim-de-ano-aparecem-como-oportunidade.html",
-   "source": "Enquanto isso em Goias",
-   "date": "2026-12-14T18:17:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://www.enquantoissoemgoias.com/arquivos/noticias/4937/mais-da-metade-dos-brasileiros-quer-comprar-um-imovel-promocoes-de-fim-de-ano-aparecem-como-oportunidade.jpeg"
-  },
-  {
-   "title": "Com Tasso Jayme de volta à presidência, SGPA anuncia reforma do Parque Agropecuário de Goiânia",
-   "url": "https://revistazelo.com.br/com-tasso-jayme-sgpa-anuncia-reforma-do-parque-agropecuario-de-goiania/",
-   "source": "Zelo - Portal de Noticias",
-   "date": "2026-12-14T18:02:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://revistazelo.com.br/wp-content/uploads/2026/12/tasso_jayme_sgpa.jpg"
-  },
-  {
-   "title": "A crise da incorporadora que atinge fundos imobiliários da Faria Lima",
-   "url": "https://veja.abril.com.br/economia/a-crise-da-incorporadora-que-atinge-fundos-imobiliarios-da-faria-lima/",
-   "source": "VEJA",
-   "date": "2026-12-14T18:00:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://veja.abril.com.br/wp-content/uploads/2025/02/mercado-imobiliario-imoveis-compra-casa-propria-financiamento-credito-2025.jpg?quality=70&strip=info&resize=1200,630&crop=1"
   }
  ]
 }
