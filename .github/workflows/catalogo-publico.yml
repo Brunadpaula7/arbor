@@ -1,12 +1,7 @@
 name: Atualizar catálogo público do site
 on:
-  push:
-    branches: [main]
-    paths:
-      - "scripts/sync_catalogo_publico.py"
-      - ".github/workflows/catalogo-publico.yml"
   schedule:
-    - cron: "17,47 * * * *"
+    - cron: "0 9,21 * * *" # 06h e 18h em Brasília: intervalo de 12 horas
   workflow_dispatch:
 permissions:
   contents: write
