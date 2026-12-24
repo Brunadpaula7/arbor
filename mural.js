@@ -57,5 +57,21 @@
             section.hidden=!grid.children.length;
         } catch { section.hidden=true; }
     }
-    document.addEventListener('DOMContentLoaded',carregar);
+    let ultimoDia = dateKey(hojeEmBrasilia());
+    let timerVirada;
+    const conferirDia = () => {
+        const dia = dateKey(hojeEmBrasilia());
+        if (dia !== ultimoDia) { ultimoDia = dia; carregar(); }
+    };
+    const agendarVirada = () => {
+        clearTimeout(timerVirada);
+        const agora = new Date();
+        const partes = new Intl.DateTimeFormat('en-GB', { timeZone:'America/Sao_Paulo', hour:'2-digit', minute:'2-digit', second:'2-digit', hourCycle:'h23' }).formatToParts(agora);
+        const numero = tipo => Number(partes.find(p => p.type === tipo).value);
+        const segundos = numero('hour') * 3600 + numero('minute') * 60 + numero('second');
+        timerVirada = setTimeout(() => { conferirDia(); agendarVirada(); }, (86400 - segundos) * 1000 - agora.getMilliseconds() + 50);
+    };
+    document.addEventListener('DOMContentLoaded', () => { carregar(); agendarVirada(); });
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) { conferirDia(); agendarVirada(); } });
+    window.addEventListener('focus', conferirDia);
 })();
