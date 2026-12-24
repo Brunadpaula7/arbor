@@ -25,6 +25,7 @@ const context = {
         {id:'administrativo',nome:'Responsável administrativo',grupo:'administrativo',imoveis:['AR-38']}
     ]})})
 };
+context.carregarCatalogoPublico = async () => (await context.fetch()).json();
 vm.runInNewContext(fs.readFileSync(path.join(root,'equipe.js'),'utf8'),context);
 (async()=>{
     ready(); await new Promise(resolve=>setImmediate(resolve));

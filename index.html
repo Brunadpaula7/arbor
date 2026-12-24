@@ -2914,6 +2914,25 @@ const getSimilarProperties = (p, limit = 3) => {
    e converte os imóveis pelo parseFeedXML() antes de normalizá-los para a interface.
    Se a busca falhar, o portfólio informa indisponibilidade e oferece nova tentativa. */
 const ARBOR_DATA_URL = "https://arbor-backend.arborimoveis-bruna.workers.dev/feed/vrsync.xml";
+/* Cópia pública hospedada no GitHub Pages; compartilhada entre catálogo e equipe. */
+const carregarCatalogoPublico = (() => {
+    let pendente = null;
+    return () => {
+        if (!pendente) {
+            const url = new URL('dados/catalogo.json', document.baseURI);
+            url.searchParams.set('v', String(Math.floor(Date.now() / 1800000)));
+            pendente = fetch(url.href, { signal: AbortSignal.timeout(15000) }).then(async response => {
+                if (!response.ok) throw new Error('Catálogo temporariamente indisponível');
+                const data = await response.json();
+                if (data.version !== 1 || !Array.isArray(data.imoveis) || !data.imoveis.length || !Array.isArray(data.membros) || !Array.isArray(data.empreendimentos)) throw new Error('Catálogo público inválido');
+                if (data.imoveis.some(p => !p || !/^AR-\d{1,6}$/.test(p.id))) throw new Error('Código comercial inválido');
+                return data;
+            }).catch(error => { pendente = null; throw error; });
+        }
+        return pendente;
+    };
+})();
+
 
 
 /* Remove menções a unidade, bloco/torre e andar de qualquer texto livre (título, descrição)
@@ -3224,22 +3243,10 @@ const init = async () => {
     if (window.lucide) lucide.createIcons();
 
     try {
-        let data;
-        if (ARBOR_DATA_URL) {
-            const res = await fetch(ARBOR_DATA_URL, {signal:AbortSignal.timeout(15000)});
-            if (!res.ok) throw new Error("Feed indisponível: " + res.status);
-            const raw = await res.text();
-            const trimmed = raw.trim();
-            if (trimmed.startsWith('<')) {
-                data = parseFeedXML(raw);
-            } else {
-                data = JSON.parse(raw);
-                if (!Array.isArray(data)) throw new Error("Formato de API inválido");
-            }
-        } else {
-            throw new Error("Feed não configurado");
-        }
-        state.feedReal = !!ARBOR_DATA_URL;
+        const catalogo = await carregarCatalogoPublico();
+        const data = catalogo.imoveis;
+        state.feedPublishDate = /^\d{4}-\d{2}-\d{2}T[\d:.]+Z$/.test(catalogo.publishDate || '') ? catalogo.publishDate : '';
+        state.feedReal = true;
         finishInit(data);
     } catch (err) {
         console.warn('[Arbor feed] Indisponível:', err.message);
@@ -4831,9 +4838,9 @@ window.ArborAtualizarEmpreendimentos = () => {
 
 window.addEventListener('DOMContentLoaded', init);
 </script>
-<script src="equipe.js?v=diretores-20261224"></script>
+<script src="equipe.js?v=catalogo-github-20261224"></script>
 <script defer src="mural.js?v=20261224"></script>
-<script src="empreendimentos.js?v=20261011"></script>
+<script src="empreendimentos.js?v=catalogo-github-20261224"></script>
 <script src="journal-services.js"></script>
 <script src="contato.js?v=4"></script>
 <script src="imovel-contato.js?v=1"></script>

@@ -163,10 +163,7 @@
         const timeout = setTimeout(() => controller.abort(), 12000);
         el('equipe-status').textContent = 'Carregando equipe…';
         try {
-            const url = new URL('/api/site/equipe', ARBOR_DATA_URL);
-            const response = await fetch(url, { signal: controller.signal });
-            if (!response.ok) throw new Error('Equipe indisponível');
-            const data = await response.json();
+            const data = await carregarCatalogoPublico();
             if (!Array.isArray(data.membros)) throw new Error('Resposta inválida');
             // Classificação pública confirmada pela Arbor.
             const membrosPublicos = data.membros.map(m => {
