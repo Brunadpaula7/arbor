@@ -11,5 +11,51 @@
       "neve": true
     }
   ],
-  "aniversarios": []
+  "aniversarios": [
+    {
+      "nome": "Paulo Henrique Moreira",
+      "dia": 15,
+      "mes": 4
+    },
+    {
+      "nome": "Bruna Chaene",
+      "dia": 23,
+      "mes": 11
+    },
+    {
+      "nome": "Bruna de Paula",
+      "dia": 7,
+      "mes": 7
+    },
+    {
+      "nome": "Celio Netto",
+      "dia": 8,
+      "mes": 1
+    },
+    {
+      "nome": "Fabricio Dias",
+      "dia": 6,
+      "mes": 1
+    },
+    {
+      "nome": "Vinicius Kasbaum",
+      "dia": 30,
+      "mes": 6
+    },
+    {
+      "nome": "Paulo Henrique Ponte",
+      "dia": 6,
+      "mes": 12
+    },
+    {
+      "nome": "Moisés Roriz",
+      "dia": 23,
+      "mes": 3
+    },
+    {
+      "nome": "Alessandro Ricardo",
+      "dia": 21,
+      "mes": 11
+    }
+  ]
 }
