@@ -92,10 +92,25 @@ def parse_team(raw, ids):
         members.append(member)
     return members
 
+def parse_enterprises(raw, ids):
+    data = json.loads(raw)
+    if not isinstance(data.get("empreendimentos"), list):
+        raise ValueError("Empreendimentos públicos inválidos")
+    names = {}
+    for item in data["empreendimentos"]:
+        if not isinstance(item, dict) or not isinstance(item.get("nome"), str):
+            raise ValueError("Nome público inválido")
+        code = codigo(item.get("codigo"))
+        if code in ids:
+            names[code] = item["nome"].strip()
+    return [{"codigo": code, "nome": name} for code, name in sorted(names.items()) if name]
+
 def main():
     rows, publish_date = parse_feed(baixar("/feed/vrsync.xml"))
-    members = parse_team(baixar("/api/site/equipe"), {item["id"] for item in rows})
-    result = {"version": 1, "updatedAt": dt.datetime.now(dt.timezone.utc).isoformat().replace("+00:00", "Z"), "publishDate": publish_date, "imoveis": rows, "membros": members}
+    ids = {item["id"] for item in rows}
+    members = parse_team(baixar("/api/site/equipe"), ids)
+    enterprises = parse_enterprises(baixar("/api/site/empreendimentos"), ids)
+    result = {"version": 1, "updatedAt": dt.datetime.now(dt.timezone.utc).isoformat().replace("+00:00", "Z"), "publishDate": publish_date, "imoveis": rows, "membros": members, "empreendimentos": enterprises}
     payload = json.dumps(result, ensure_ascii=False, separators=(",", ":")) + "\n"
     if len(payload.encode()) > MAX_BYTES:
         raise ValueError("Cópia pública acima do limite")
