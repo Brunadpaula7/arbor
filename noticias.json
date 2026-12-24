@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-23T16:16:22Z",
+ "updated": "2026-12-24T01:08:59Z",
  "items": [
+  {
+   "title": "Financiamento imobiliário com recursos da poupança cresce 27% em novembro, diz Abecip",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/23/financiamento-imobilirio-com-recursos-da-poupana-cresce-27-pontos-percentuais-em-novembro-diz-abecip.ghtml",
+   "source": "Valor Econômico",
+   "date": "2026-12-23T19:02:33Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://s2-valor.glbimg.com/zrtJ-XZlpYS2meaYAs4loDmpC8A=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/D/U/uXFyJWR5m2Caz5gb68cQ/maria-ziegler-jjnzg7vbfms-unsplash.jpg"
+  },
+  {
+   "title": "Goiano cria primeiro plano de saúde holística do Brasil, que reúne 500 terapeutas e oferece sessões a partir de R$ 58",
+   "url": "https://www.jornalopcao.com.br/ultimas-noticias/goiano-cria-primeiro-plano-de-saude-holistica-do-brasil-que-reune-500-terapeutas-e-oferece-sessoes-a-partir-de-r-58-907409/",
+   "source": "Jornal Opção",
+   "date": "2026-12-23T18:07:06Z",
+   "cat": "regras",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/23151243/1798038762-whatsapp-image-2026-12-23-at-12-12-09.webp"
+  },
+  {
+   "title": "Câmara aprova mudanças no Código Tributário de Goiânia, amplia IPTU Social e altera regras de fiscalização",
+   "url": "https://www.jornalopcao.com.br/ultimas-noticias/camara-aprova-novas-taxas-para-empreendimentos-e-muda-regras-de-fiscalizacao-de-imoveis-em-goiania-907471/",
+   "source": "Jornal Opção",
+   "date": "2026-12-23T16:30:00Z",
+   "cat": "regras",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/03/05161803/1772727482-imoveis_goiania.webp"
+  },
   {
    "title": "Copacabana e Ipanema vão ganhar 173 apartamentos de incorporadora criada por ex-executivos do Opportunity",
    "url": "https://diariodorio.com/economia/mercado-imobiliario/2026/12/23/copacabana-e-ipanema-vao-ganhar-173-apartamentos-de-incorporadora-criada-por-ex-executivos-do-opportunity.html",
@@ -139,8 +166,8 @@
   {
    "title": "Goiânia já recebeu 550 km de asfalto novo em 120 setores da capital na gestão Mabel",
    "url": "https://www.goiania.go.gov.br/agora/goiania-ja-recebeu-550-km-de-asfalto-novo-em-120-setores-da-capital-na-gestao-mabel",
-   "source": "Goiânia (Prefeitura)",
-   "date": "2026-12-22T11:29:13Z",
+   "source": "Goiania",
+   "date": "2026-12-22T11:29:00Z",
    "cat": "cidade",
    "local": true,
    "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-07.52.39.jpeg"
@@ -180,6 +207,15 @@
    "cat": "financiamento",
    "local": false,
    "img": "https://cbic.org.br/wp-content/uploads/2026/12/captura-de-tela-2026-12-21-as-174233-e1797891940806.png"
+  },
+  {
+   "title": "Financiamento imobiliário vale a pena em 2026? O que mudou",
+   "url": "https://investidorsardinha.r7.com/aprender/financiamento-imobiliario-vale-a-pena/",
+   "source": "Investidor Sardinha",
+   "date": "2026-12-21T21:35:40Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": ""
   },
   {
    "title": "Minha Casa, Minha Vida: as mudanças no programa que afetam quem pretende comprar um imóvel",
@@ -434,6 +470,15 @@
    "img": "https://s2-valor.glbimg.com/U5QkyMVLt5DHnj21-8k63DwL4n8=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2021/y/Z/hhmSjhSqA04kVhBbLBNQ/money-2724245-1920.jpg"
   },
   {
+   "title": "Adiamento das Novas Regras de Financiamento Imobiliário em Debate",
+   "url": "https://bsbcapital.com.br/adiamento-das-novas-regras-de-financiamento-imobiliario-em-debate/",
+   "source": "Jornal Brasília Capital",
+   "date": "2026-12-18T16:45:00Z",
+   "cat": "regras",
+   "local": false,
+   "img": ""
+  },
+  {
    "title": "Mudanças no Minha Casa, Minha Vida impulsionam ações de incorporadoras. Veja quais são as mais beneficiadas",
    "url": "https://investnews.com.br/investimentos/mudancas-no-minha-casa-minha-vida-impulsionam-acoes-de-incorporadoras-veja-quais-sao-as-mais-beneficiadas/",
    "source": "InvestNews",
@@ -602,7 +647,8 @@
    "date": "2026-12-17T19:16:00Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Duas cidades do litoral despontam como novos polos imobiliários de SC, onde o setor cresce 4 vezes mais que no país",
@@ -806,15 +852,6 @@
    "img_tried": true
   },
   {
-   "title": "Grupo do CUB da CBIC debate impactos da redução da jornada de trabalho nos custos da construção",
-   "url": "https://cbic.org.br/grupo-do-cub-da-cbic-debate-impactos-da-reducao-da-jornada-de-trabalho-nos-custos-da-construcao/",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "date": "2026-12-16T21:16:31Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://cbic.org.br/wp-content/uploads/2026/12/captura-de-tela-2026-12-16-154011.png"
-  },
-  {
    "title": "CBIC orienta empresas de obras públicas sobre adequação às novas regras da jornada de trabalho",
    "url": "https://cbic.org.br/cbic-orienta-empresas-de-obras-publicas-sobre-adequacao-as-novas-regras-da-jornada-de-trabalho/",
    "source": "CBIC - Câmara Brasileira da Indústria da Construção",
@@ -822,6 +859,15 @@
    "cat": "regras",
    "local": false,
    "img": "https://cbic.org.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-16-at-153455.jpeg"
+  },
+  {
+   "title": "Grupo do CUB da CBIC debate impactos da redução da jornada de trabalho nos custos da construção",
+   "url": "https://cbic.org.br/grupo-do-cub-da-cbic-debate-impactos-da-reducao-da-jornada-de-trabalho-nos-custos-da-construcao/",
+   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
+   "date": "2026-12-16T21:16:31Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://cbic.org.br/wp-content/uploads/2026/12/captura-de-tela-2026-12-16-154011.png"
   },
   {
    "title": "Maskan explica como usar o FGTS no primeiro imóvel",
@@ -875,7 +921,8 @@
    "date": "2026-12-16T16:41:37Z",
    "cat": "mercado",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Câmara de Taubaté muda Plano Diretor",
@@ -1050,15 +1097,6 @@
    "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/15195246/captura-de-tela-2026-12-15-165220.webp"
   },
   {
-   "title": "Minha Casa, Minha Vida soma 2,9 milhões de moradias contratadas",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas",
-   "source": "Agência Brasil",
-   "date": "2026-12-15T19:20:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": ""
-  },
-  {
    "title": "Cooperativas habitacionais reduzem custo de imóveis em até 42% em GO",
    "url": "https://www.tribunapr.com.br/noticias/economia/cooperativas-habitacionais-reduzem-custo-de-imoveis-em-ate-42-em-goias/",
    "source": "Tribuna do Paraná",
@@ -1131,15 +1169,6 @@
    "img": "https://www.dm.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-17-at-11.41.25.jpeg"
   },
   {
-   "title": "Lista revela os 100 mais influentes do mercado imobiliário",
-   "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/15/lista-revela-os-100-mais-influentes-do-mercado-imobiliario-1.ghtml",
-   "source": "Valor Econômico",
-   "date": "2026-12-15T16:40:53Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg"
-  },
-  {
    "title": "T-63, em Goiânia, passa por obras de reconstrução do asfalto",
    "url": "https://www.cbngoiania.com.br/tarde-cbn/t-63-em-goiania-passa-por-obras-de-reconstruc-o-do-asfalto-1.3492005",
    "source": "CBN Goiânia",
@@ -1201,6 +1230,24 @@
    "cat": "mercado",
    "local": false,
    "img": "https://s2-g1.glbimg.com/Tk9MJVBHMF6WRWGjk_GDaLedbeI=/2720x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/1/mXO63qSMmMDhak3EBl0w/imagem-final-casa-praiana.jpeg"
+  },
+  {
+   "title": "Minha Casa, Minha Vida soma 2,9 milhões de moradias contratadas",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas",
+   "source": "Agência Brasil",
+   "date": "2026-12-15T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": ""
+  },
+  {
+   "title": "Lista revela os 100 mais influentes do mercado imobiliário",
+   "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/15/lista-revela-os-100-mais-influentes-do-mercado-imobiliario-1.ghtml",
+   "source": "Valor Econômico",
+   "date": "2026-12-15T08:00:00Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg"
   },
   {
    "title": "Governo avalia adiar mudanças em crédito imobiliário após pedido do setor, diz ministro",
@@ -1309,52 +1356,6 @@
    "cat": "lancamentos",
    "local": false,
    "img": "https://veja.abril.com.br/wp-content/uploads/2025/02/mercado-imobiliario-imoveis-compra-casa-propria-financiamento-credito-2025.jpg?quality=70&strip=info&resize=1200,630&crop=1"
-  },
-  {
-   "title": "Mabel apresenta balanço de 2026 com R$ 1 bilhão em investimentos e anuncia pacote de 250 obras para Goiânia",
-   "url": "https://www.jornalopcao.com.br/ultimas-noticias/mabel-apresenta-balanco-de-2026-com-r-1-bilhao-em-investimentos-e-anuncia-pacote-de-250-obras-para-goiania-904927/",
-   "source": "Jornal Opção",
-   "date": "2026-12-14T17:46:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/14164051/1797266457-1797266450-imagem_ampliada_2x-1-scaled-1.webp"
-  },
-  {
-   "title": "Prefeitura de Goiânia investiu R$ 922 milhões entre janeiro e novembro deste ano e projeta 250 obras para 2027",
-   "url": "https://diariodegoias.com.br/prefeitura-de-goiania-investiu-r-922-milhoes-entre-janeiro-e-novembro-deste-ano-e-projeta-250-obras-para-2027/557524/",
-   "source": "Diário de Goiás",
-   "date": "2026-12-14T15:29:26Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/11/24200736/sandro-mabel-vistoriou-o-cais-vila-nova-apos-retornar-de-viagem-oficial-a-belgica-e-a-portugal-foto-prefeitura-de-goiania.webp"
-  },
-  {
-   "title": "Branded residences redesenham mercado de alto padrão em 2027",
-   "url": "https://portaldoval.com.br/noticia/27474/branded-residences-redesenham-mercado-de-alto-padrao-em-2027",
-   "source": "Portal do Val",
-   "date": "2026-12-14T14:59:34Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://str1.lnmimg.net/img/2026/12/14/213c1123b870b8ffb7acba45cd6f12eb.webp?w=700&h=330"
-  },
-  {
-   "title": "Flamboyant Urbanismo é destaque na premiação Top Imobiliário 2026",
-   "url": "https://www.enquantoissoemgoias.com/noticia/4912//giro-por-goias/flamboyant-urbanismo-e-destaque-na-premiacao-top-imobiliario-2026.html",
-   "source": "Enquantoissoemgoias",
-   "date": "2026-12-14T13:22:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://www.enquantoissoemgoias.com/arquivos/noticias/4912/flamboyant-urbanismo-e-destaque-na-premiacao-top-imobiliario-2026.jpeg"
-  },
-  {
-   "title": "Saiba quais imóveis podem ser regularizados com alíquota reduzida do ITBI em Tubarão",
-   "url": "https://tubarao.sc.gov.br/saiba-quais-imoveis-podem-ser-regularizados-com-aliquota-reduzida-do-itbi-em-tubarao/",
-   "source": "Prefeitura de Tubarão",
-   "date": "2026-12-14T12:52:04Z",
-   "cat": "regras",
-   "local": false,
-   "img": "",
-   "img_tried": true
   }
  ]
 }
