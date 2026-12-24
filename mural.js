@@ -31,7 +31,7 @@
     async function carregar(){
         const section=document.getElementById('mural-arbor'), grid=document.getElementById('mural-arbor-items'); if(!section||!grid)return;
         try {
-            const res=await fetch('dados/comunicados.json',{signal:AbortSignal.timeout(8000)});if(!res.ok)return;
+            const res=await fetch('dados/comunicados.json',{cache:'no-cache',signal:AbortSignal.timeout(8000)});if(!res.ok)return;
             const data=await res.json(), hoje=hojeEmBrasilia(), chave=dateKey(hoje);
             grid.replaceChildren();
             for(const item of (Array.isArray(data.comunicados)?data.comunicados:[]).slice(0,6)){
