@@ -161,7 +161,12 @@
             if (!response.ok) throw new Error('Equipe indisponível');
             const data = await response.json();
             if (!Array.isArray(data.membros)) throw new Error('Resposta inválida');
-            membros = data.membros.filter(m => m && typeof m.id === 'string' && typeof m.nome === 'string' && Array.isArray(m.imoveis) && m.imoveis.every(c => typeof c === 'string') && ['comercial','administrativo'].includes(m.grupo));
+            // Classificação pública confirmada pela Arbor.
+            const membrosPublicos = data.membros.map(m => {
+                const nome = String(m?.nome || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().replace(/\s+/g, ' ').toLowerCase();
+                return nome === 'bruna chaene' ? { ...m, grupo: 'comercial' } : m;
+            });
+            membros = membrosPublicos.filter(m => m && typeof m.id === 'string' && typeof m.nome === 'string' && Array.isArray(m.imoveis) && m.imoveis.every(c => typeof c === 'string') && ['comercial','administrativo'].includes(m.grupo));
             carregou = true; falhou = false;
             renderizar();
             document.dispatchEvent(new Event('arbor:equipe'));
