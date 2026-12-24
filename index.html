@@ -1744,6 +1744,26 @@
         @media(max-width:720px){
             #nav .nav-logo .nav-wordmark,#nav.scrolled .nav-logo .nav-wordmark{width:96px;height:26px}
         }
+
+        /* Ficha rápida em colunas: leitura compacta abaixo da galeria. */
+        #detail-view .detail-facts-panel{display:block;padding:26px;background:#fffdf8;border:1px solid var(--line);border-radius:12px}
+        #detail-view .detail-facts-panel>.eyebrow{display:block;color:#65766c;font-size:.65rem;letter-spacing:.14em;margin:0 0 6px}
+        #detail-view .detail-facts-panel>h3{font-size:1.5rem;font-weight:400;line-height:1.2;margin:0 0 22px}
+        #detail-view .detail-facts-panel>.detail-quick-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;margin:0}
+        #detail-view .detail-facts-panel .detail-quick-item{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:7px;min-width:0;padding:16px 0;margin:0;border:0;border-top:1px solid var(--line)}
+        #detail-view .detail-facts-panel .detail-quick-label{font-size:.65rem;line-height:1.3;letter-spacing:.08em;text-transform:uppercase;color:#65766c;white-space:normal}
+        #detail-view .detail-facts-panel .detail-quick-value{margin:0;color:var(--verde);font-size:1.02rem;font-weight:500;line-height:1.45;overflow-wrap:anywhere}
+        #detail-view .detail-share-status{margin:0;font-size:.8rem;line-height:1.4;color:var(--verde)}
+        #detail-view .detail-share-fallback{min-width:0}
+        #detail-view .detail-share-fallback span{display:block;font-size:.8rem;margin-bottom:6px}
+        #detail-view .detail-share-fallback input{width:100%;padding:10px;border:1px solid var(--line);border-radius:6px;background:#fffdf8;color:var(--verde);font:inherit;font-size:.8rem}
+        @media(max-width:1100px){#detail-view .detail-facts-panel>.detail-quick-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+        @media(max-width:700px){
+            #detail-view .detail-facts-panel{padding:20px}
+            #detail-view .detail-facts-panel>h3{font-size:1.3rem;margin-bottom:16px}
+            #detail-view .detail-facts-panel>.detail-quick-list{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+            #detail-view .detail-facts-panel .detail-quick-item{padding:14px 0}
+        }
         /* Abertura compacta com a assinatura oficial sem árvore. */
         #home.hero{min-height:0;padding:112px 5vw 58px!important;align-items:center;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:5vw}
         #home .hero-copy{max-width:700px}
@@ -2996,11 +3016,11 @@ function limparRodapeDescricao(valor) {
         .trim();
 }
 
-/* O feed dos portais alterna AR37 / AR-37; o site mantém o código comercial
+/* O feed dos portais alterna AR37 / AR-37 e sufixos como AR-37I; o site mantém o código comercial
    estável para responsáveis, links, favoritos e fotos da ficha PDF. */
 const normalizarCodigoSite = valor => {
     const raw = String(valor ?? '').trim().toUpperCase();
-    const match = /^AR-?(\d{1,6})$/.exec(raw);
+    const match = /^AR-?(\d{1,6})[A-Z]?$/.exec(raw);
     return match ? 'AR-' + String(Number(match[1])) : raw;
 };
 
@@ -4524,6 +4544,9 @@ const renderDetailContent = (p) => {
                         <button type="button" class="btn btn-fill" data-ic-abrir="visita">Desejo visitar <i data-lucide="door-open" style="width:16px"></i></button>
                         <a href="${whatsappHref}" target="_blank" rel="noopener noreferrer" class="btn btn-line">Falar com a Arbor <i data-lucide="message-circle" style="width:16px"></i></a>
                         <button id="btn-print-doc" class="btn btn-line">Gerar ficha em PDF <i data-lucide="file-down" style="width:16px"></i></button>
+                        <button type="button" id="btn-share-property" class="btn btn-line">Compartilhar imóvel <i data-lucide="share-2" style="width:16px"></i></button>
+                        <p id="detail-share-status" class="detail-share-status" role="status" aria-live="polite"></p>
+                        <label id="detail-share-fallback" class="detail-share-fallback" hidden><span>Copie o link do imóvel</span><input id="detail-share-url" type="url" readonly aria-label="Link para compartilhar o imóvel"></label>
                         <p class="detail-primary-note">Atendimento consultivo para visita, proposta, negociação e documentação.</p>
                     </div>
                 </section>
@@ -4549,9 +4572,9 @@ const renderDetailContent = (p) => {
                 <section class="detail-side-panel detail-facts-panel" aria-labelledby="detail-facts-title">
                     <span class="eyebrow">Ficha rápida</span>
                     <h3 id="detail-facts-title">Informações essenciais</h3>
-                    <div class="detail-quick-list">
-                        ${quickInfo.map(([label, value]) => `<div class="detail-quick-item"><span class="detail-quick-label">${label}</span><div class="detail-quick-value">${value}</div></div>`).join('')}
-                    </div>
+                    <dl class="detail-quick-list">
+                        ${quickInfo.map(([label, value]) => `<div class="detail-quick-item"><dt class="detail-quick-label">${label}</dt><dd class="detail-quick-value">${value}</dd></div>`).join('')}
+                    </dl>
                 </section>
 
             <section class="detail-section-card imovel-contato" id="imovel-contato" aria-labelledby="imovel-contato-titulo">
@@ -4628,6 +4651,28 @@ const renderDetailContent = (p) => {
         btn.textContent = aberto ? `Ver todas (${grupo.querySelectorAll('.cx-chip').length})` : 'Ver menos';
     }));
     window.ArborImovelContato?.montar({ codigo: p.id, titulo: detailTitle });
+    $('btn-share-property')?.addEventListener('click', async () => {
+        const feedback = $('detail-share-status');
+        const fallback = $('detail-share-fallback');
+        const link = new URL('/#id=' + encodeURIComponent(normalizarCodigoSite(p.id)), location.origin).href;
+        const dados = { title: decodeEnterpriseText(getPropertyDisplayName(p)) + ' · Cód. ' + normalizarCodigoSite(p.id), text: 'Conheça este imóvel da Arbor.', url: link };
+        feedback.textContent = '';
+        fallback.hidden = true;
+        if (typeof navigator.share === 'function') {
+            try { await navigator.share(dados); return; }
+            catch (error) { if (error?.name === 'AbortError') return; }
+        }
+        try {
+            await navigator.clipboard.writeText(link);
+            feedback.textContent = 'Link copiado.';
+        } catch {
+            const campo = $('detail-share-url');
+            campo.value = link;
+            fallback.hidden = false;
+            campo.focus();
+            campo.select();
+        }
+    });
     if ($('btn-print-doc')) $('btn-print-doc').addEventListener('click', () => buildPresentationPDF(state.activeProp));
     if ($('btn-print-doc-mobile')) $('btn-print-doc-mobile').addEventListener('click', () => buildPresentationPDF(state.activeProp));
     document.querySelectorAll('#detail-view .gallery-img-container').forEach(el => {
@@ -4777,7 +4822,7 @@ window.ArborAtualizarEmpreendimentos = () => {
 
 window.addEventListener('DOMContentLoaded', init);
 </script>
-<script src="equipe.js?v=equipe-20261224"></script>
+<script src="equipe.js?v=responsaveis-20261224b"></script>
 <script src="empreendimentos.js?v=20261011"></script>
 <script src="journal-services.js"></script>
 <script src="contato.js?v=4"></script>
