@@ -1,0 +1,34 @@
+/* Mural público: artes sazonais e aniversários somente na data. */
+.mural-arbor{padding:36px 0 14px}
+.mural-arbor[hidden]{display:none}
+.mural-arbor-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:22px}
+.mural-arbor-head .eyebrow{margin-bottom:8px;color:#65766c}
+.mural-arbor-head h2{margin:0;color:#204030;font-size:clamp(1.6rem,2.5vw,2.2rem);font-weight:400;line-height:1.2}
+.mural-arbor-grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.mural-comunicado{position:relative;isolation:isolate;overflow:hidden;border-radius:12px;background:#204030;color:#f6f0e3;display:grid;grid-template-columns:minmax(0,1fr) 210px;min-height:320px;border:1px solid rgba(32,64,48,.12)}
+.mural-comunicado-copy{padding:34px;align-self:center;position:relative;z-index:1}
+.mural-comunicado-data{display:block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px;color:#dbe4db}
+.mural-comunicado h3{font-size:clamp(1.6rem,2.5vw,2.3rem);font-weight:400;line-height:1.15;letter-spacing:0;margin:0 0 15px;color:inherit}
+.mural-comunicado p{max-width:560px;font-size:1rem;line-height:1.6;margin:0 0 20px;color:#e2e7df}
+.mural-comunicado-acoes{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.mural-comunicado-acoes button{appearance:none;padding:10px 15px;border:1px solid #f6f0e3;border-radius:6px;background:#f6f0e3;color:#204030;font:inherit;font-size:.85rem;cursor:pointer}
+.mural-comunicado-acoes .mural-neve-toggle{padding:8px 0;background:transparent;color:#f6f0e3;border:0;text-decoration:underline;text-underline-offset:4px;font-size:.78rem}
+.mural-comunicado-arte{margin:18px 18px 18px 0;display:block;align-self:center;position:relative;z-index:1}
+.mural-comunicado-arte img{display:block;width:100%;height:300px;object-fit:contain}
+.mural-snow{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;contain:strict}
+.mural-snow i{position:absolute;left:var(--x);top:-10px;width:var(--size);height:var(--size);border-radius:50%;background:#fff;opacity:.55;animation:mural-snowfall var(--duration) linear var(--delay) infinite;animation-play-state:paused}
+.mural-comunicado.is-visible:not(.is-paused) .mural-snow i{animation-play-state:running}
+@keyframes mural-snowfall{from{transform:translate3d(0,-10px,0)}to{transform:translate3d(28px,440px,0)}}
+.mural-aniversario{padding:28px;background:#fffdf8;border:1px solid var(--line);border-radius:12px;display:flex;align-items:center;gap:22px;color:#204030}
+.mural-aniversario-data{font-size:1.2rem;line-height:1.1;padding:16px;border-radius:8px;background:#edf0e8;flex:none;text-align:center}
+.mural-aniversario small{display:block;text-transform:uppercase;letter-spacing:.1em;font-size:.65rem;margin-bottom:9px}
+.mural-aniversario h3{font-size:1.65rem;line-height:1.15;font-weight:400;margin:0 0 12px}
+.mural-aniversario p{font-size:.95rem;line-height:1.5;margin:0}
+.mural-arte-dialog{margin:auto;border:0;border-radius:10px;padding:14px;background:#f6f0e3;width:min(94vw,680px);max-height:94dvh;overflow:auto}
+.mural-arte-dialog::backdrop{background:rgba(12,30,21,.85)}
+.mural-arte-dialog>button{display:block;margin:0 0 10px auto;padding:8px 14px;background:#204030;color:#f6f0e3;border:0;border-radius:6px;font:inherit;cursor:pointer}
+.mural-arte-dialog img{display:block;width:auto;max-width:100%;max-height:82dvh;object-fit:contain;margin:auto}
+.equipe-card .equipe-cargo{display:block;margin:4px 0 12px;font-size:.8rem;color:#65766c}
+@media(max-width:700px){.mural-arbor{padding:24px 0 8px}.mural-comunicado{grid-template-columns:minmax(0,1fr) 135px;min-height:260px}.mural-comunicado-copy{padding:24px 20px}.mural-comunicado-arte{margin:12px 12px 12px 0}.mural-comunicado-arte img{height:240px}.mural-comunicado p{font-size:.9rem}.mural-comunicado h3{font-size:1.6rem}.mural-comunicado-data{font-size:.6rem;margin-bottom:10px}.mural-aniversario{padding:22px}}
+@media(max-width:430px){.mural-comunicado{grid-template-columns:1fr}.mural-comunicado-copy{padding:26px 22px 16px}.mural-comunicado-arte{margin:0 22px 22px;width:100%;max-width:200px;justify-self:center}.mural-comunicado-arte img{height:290px}.mural-aniversario{gap:14px}.mural-aniversario h3{font-size:1.4rem}}
+@media(prefers-reduced-motion:reduce){.mural-snow{display:none}.mural-neve-toggle{display:none!important}}

@@ -1,0 +1,38 @@
+name: Atualizar catálogo público do site
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/sync_catalogo_publico.py"
+      - ".github/workflows/catalogo-publico.yml"
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: catalogo-publico
+  cancel-in-progress: false
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sincronizar somente dados públicos
+        run: python3 scripts/sync_catalogo_publico.py
+      - name: Publicar cópia válida
+        run: |
+          git config user.name "arbor-catalogo-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add dados/catalogo.json
+          if git diff --cached --quiet; then
+            echo "Sem alterações."
+          else
+            git commit -m "chore: atualizar catálogo público do site"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

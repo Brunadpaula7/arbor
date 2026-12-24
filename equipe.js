@@ -25,6 +25,13 @@
         const match = /^AR-?(\d{1,6})[A-Z]?$/.exec(raw);
         return match ? 'AR-' + String(Number(match[1])) : raw;
     };
+    const nomeNormalizado = valor => String(valor || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().replace(/\s+/g, ' ').toLowerCase();
+    const cargosPublicos = new Map([
+        ['alessandro ricardo', 'Diretor'], ['bruna chaene', 'Diretora'],
+        ['bruna de paula', 'Diretora'], ['celio netto', 'Diretor'],
+        ['moises roriz', 'Diretor'], ['paulo henrique ponte', 'Diretor'],
+        ['paulo henrique moreira', 'Diretor']
+    ]);
     const carteira = membro => new Set(membro.imoveis.map(codigo));
     const quantidade = membro => state.feedReal ? state.all.filter(p => carteira(membro).has(codigo(p.id))).length : 0;
 
@@ -38,7 +45,7 @@
                 card.className = 'equipe-card';
                 const foto = fotoSegura(m.foto);
                 const iniciais = m.nome.split(/\s+/).filter(Boolean).slice(0, 2).map(n => n[0]).join('');
-                card.innerHTML = `<div class="equipe-retrato"><span aria-hidden="true">${seguro(iniciais)}</span>${foto ? `<img src="${seguro(foto)}" alt="${seguro(m.nome)}" loading="lazy">` : ''}</div><div class="equipe-info"><h3>${seguro(m.nome)}</h3>${m.resumo ? `<p class="equipe-resumo">${seguro(resumoBreve(m.resumo))}</p>` : ''}${m.grupo === 'comercial' && m.creci ? `<small>CRECI ${seguro(m.creci)}</small>` : ''}${quantidade(m) > 0 ? `<a class="equipe-link" href="#equipe=${encodeURIComponent(m.id)}">Ver imóveis <span aria-hidden="true">↗</span></a><small>${quantidade(m)} ${quantidade(m) === 1 ? 'imóvel disponível' : 'imóveis disponíveis'}</small>` : ''}</div>`;
+                card.innerHTML = `<div class="equipe-retrato"><span aria-hidden="true">${seguro(iniciais)}</span>${foto ? `<img src="${seguro(foto)}" alt="${seguro(m.nome)}" loading="lazy">` : ''}</div><div class="equipe-info"><h3>${seguro(m.nome)}</h3>${m.cargoPublico ? `<small class="equipe-cargo">${seguro(m.cargoPublico)}</small>` : ''}${m.resumo ? `<p class="equipe-resumo">${seguro(resumoBreve(m.resumo))}</p>` : ''}${m.grupo === 'comercial' && m.creci ? `<small>CRECI ${seguro(m.creci)}</small>` : ''}${quantidade(m) > 0 ? `<a class="equipe-link" href="#equipe=${encodeURIComponent(m.id)}">Ver imóveis <span aria-hidden="true">↗</span></a><small>${quantidade(m)} ${quantidade(m) === 1 ? 'imóvel disponível' : 'imóveis disponíveis'}</small>` : ''}</div>`;
                 const contatos = document.createElement('div');
                 contatos.className = 'equipe-contatos';
                 const links = [];
@@ -56,7 +63,7 @@
         el('equipe-retry').hidden = true;
     }
     const TITULO_BASE = document.title;
-    const funcao = m => m.grupo === 'administrativo' ? 'Equipe administrativa' : 'Equipe comercial';
+    const funcao = m => m.cargoPublico || (m.grupo === 'administrativo' ? 'Equipe administrativa' : 'Equipe comercial');
     function limparPerfil() {
         const box = el('resp-perfil');
         if (box) { box.hidden = true; box.replaceChildren(); }
@@ -164,7 +171,8 @@
             // Classificação pública confirmada pela Arbor.
             const membrosPublicos = data.membros.map(m => {
                 const nome = String(m?.nome || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().replace(/\s+/g, ' ').toLowerCase();
-                return nome === 'bruna chaene' ? { ...m, grupo: 'comercial' } : m;
+                const cargoPublico = cargosPublicos.get(nome);
+                return m ? { ...m, ...(nome === 'bruna chaene' ? { grupo: 'comercial' } : {}), cargoPublico: cargoPublico || '' } : m;
             });
             membros = membrosPublicos.filter(m => m && typeof m.id === 'string' && typeof m.nome === 'string' && Array.isArray(m.imoveis) && m.imoveis.every(c => typeof c === 'string') && ['comercial','administrativo'].includes(m.grupo));
             carregou = true; falhou = false;

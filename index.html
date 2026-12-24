@@ -1735,6 +1735,7 @@
     <link rel="stylesheet" href="watercolor.css">
     <link rel="stylesheet" href="arbor-ui.css?v=50">
     <link rel="stylesheet" href="selecao.css?v=20261202b">
+    <link rel="stylesheet" href="mural.css?v=20261224">
     <style>
         #nav .nav-logo .nav-wordmark,#nav.scrolled .nav-logo .nav-wordmark{
             width:112px;height:30px;background:var(--verde);
@@ -1837,6 +1838,14 @@
         
         </div>
     </section>
+
+    <section id="mural-arbor" class="mural-arbor" aria-labelledby="mural-arbor-title" hidden>
+        <div class="wrap">
+            <header class="mural-arbor-head"><div><span class="eyebrow">Nosso mural</span><h2 id="mural-arbor-title">Comunicados e celebrações</h2></div></header>
+            <div id="mural-arbor-items" class="mural-arbor-grid"></div>
+        </div>
+    </section>
+
 
     <section id="selecao" class="ui-section ui-selecao" aria-labelledby="selecao-titulo">
         <div class="ui-wrap">
@@ -4822,7 +4831,8 @@ window.ArborAtualizarEmpreendimentos = () => {
 
 window.addEventListener('DOMContentLoaded', init);
 </script>
-<script src="equipe.js?v=responsaveis-20261224b"></script>
+<script src="equipe.js?v=diretores-20261224"></script>
+<script defer src="mural.js?v=20261224"></script>
 <script src="empreendimentos.js?v=20261011"></script>
 <script src="journal-services.js"></script>
 <script src="contato.js?v=4"></script>

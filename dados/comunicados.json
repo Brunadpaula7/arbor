@@ -1,0 +1,15 @@
+{
+  "comunicados": [
+    {
+      "id": "natal-arbor",
+      "inicio": "12-24",
+      "fim": "12-25",
+      "dataLabel": "24 e 25 de dezembro",
+      "titulo": "Um Natal perto do que importa.",
+      "texto": "Das conversas que atravessam a noite, das risadas à mesa e da presença de quem amamos. Feliz Natal.",
+      "imagem": "assets/mural/natal-arbor-2026.webp",
+      "neve": true
+    }
+  ],
+  "aniversarios": []
+}
