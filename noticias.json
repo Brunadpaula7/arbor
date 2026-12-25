@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-24T16:07:57Z",
+ "updated": "2026-12-25T01:03:22Z",
  "items": [
+  {
+   "title": "SIM Incorporadora e Trinus entregam Cult Oxford no Setor Universitário",
+   "url": "https://stgnews.com.br/sim-incorporadora-e-trinus-entregam-cult-oxford-no-setor-universitario/",
+   "source": "STG News",
+   "date": "2026-12-24T17:18:40Z",
+   "cat": "lancamentos",
+   "local": false,
+   "img": "https://stgnews.com.br/wp-content/uploads/2026/12/img_5238.jpeg"
+  },
   {
    "title": "Prêmio da Mega da Virada compraria 206 imóveis de luxo no Aldeia do Vale, em Goiânia",
    "url": "https://curtamais.com.br/goiania/mega-da-virada-luxo-goiania/",
@@ -11,13 +20,22 @@
    "img": "https://curtamais.com.br/goiania/wp-content/uploads/sites/2/2026/12/Casa-contemporanea-com-jardim-ensolarado.webp"
   },
   {
+   "title": "Governo autoriza mais 2,5 mil moradias do Minha Casa, Minha Vida em 23 municípios",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/mais-2-507-moradias-em-23-municipios",
+   "source": "Agência Gov",
+   "date": "2026-12-24T14:44:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/mais-2-507-moradias-em-23-municipios/@@download/image/70c4f039-d977-4552-a845-05d8efe0862a.jpeg"
+  },
+  {
    "title": "Prefeitura de Goiânia contabiliza R$ 1,204 bilhão em carteira de licitações de obras e serviços",
    "url": "https://www.folhadegoias.info/goiania-1204-bilhao-carteira-licitacoes-obras-servicos.html",
    "source": "Folha de Goiás",
    "date": "2026-12-24T13:52:42Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "https://www.folhadegoias.info/wp-content/uploads/2026/12/licitacoes-obras-publicas-goiania-prefeitura.jpg"
   },
   {
    "title": "Com permanência na Goinfra, Simonini destaca obras em execução em Goiás e novos projetos para 2027",
@@ -278,7 +296,8 @@
    "date": "2026-12-21T21:35:40Z",
    "cat": "financiamento",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Minha Casa, Minha Vida: as mudanças no programa que afetam quem pretende comprar um imóvel",
@@ -952,15 +971,6 @@
    "img": "https://cbic.org.br/wp-content/uploads/2026/12/captura-de-tela-2026-12-16-154011.png"
   },
   {
-   "title": "Maskan explica como usar o FGTS no primeiro imóvel",
-   "url": "https://www.nbnoticias.com.br/noticia/132610/maskan-explica-como-usar-o-fgts-no-primeiro-imovel",
-   "source": "Terra",
-   "date": "2026-12-16T20:34:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://str1.lnmimg.net/img/2026/12/16/aa699cfa28f18399509bafafb140c258.webp?w=700&h=467"
-  },
-  {
    "title": "CBIC acompanha implementação da nova jornada de trabalho e reforça orientação ao setor",
    "url": "https://cbic.org.br/cbic-acompanha-implementacao-da-nova-jornada-de-trabalho-e-reforca-orientacao-ao-setor/",
    "source": "CBIC - Câmara Brasileira da Indústria da Construção",
@@ -1142,6 +1152,15 @@
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/prefeitura-de-goiania-comeca-revitalizacao-asfaltica-na-1797421626704-780x470.jpg"
   },
   {
+   "title": "Maskan explica como usar o FGTS no primeiro imóvel",
+   "url": "https://www.nbnoticias.com.br/noticia/132610/maskan-explica-como-usar-o-fgts-no-primeiro-imovel",
+   "source": "Terra",
+   "date": "2026-12-16T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://str1.lnmimg.net/img/2026/12/16/aa699cfa28f18399509bafafb140c258.webp?w=700&h=467"
+  },
+  {
    "title": "Projetos flexíveis são tendência para os imóveis de alto padrão em Goiânia",
    "url": "https://portal.saladanoticia.com.br/noticia/86629/projetos-flexiveis-sao-tendencia-para-os-imoveis-de-alto-padrao-em-goiania",
    "source": "Sala da Notícia",
@@ -1229,7 +1248,8 @@
    "date": "2026-12-15T18:26:10Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Itaú anuncia entrada no Minha Casa, Minha Vida e amplia opções de financiamento imobiliário",
@@ -1257,6 +1277,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://www.dm.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-17-at-11.41.25.jpeg"
+  },
+  {
+   "title": "Lista revela os 100 mais influentes do mercado imobiliário",
+   "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/15/lista-revela-os-100-mais-influentes-do-mercado-imobiliario-1.ghtml",
+   "source": "Edestaquebrasilia",
+   "date": "2026-12-15T16:45:10Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg"
   },
   {
    "title": "T-63, em Goiânia, passa por obras de reconstrução do asfalto",
@@ -1304,42 +1333,6 @@
    "img": "https://s2-g1.glbimg.com/Tk9MJVBHMF6WRWGjk_GDaLedbeI=/2720x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/1/mXO63qSMmMDhak3EBl0w/imagem-final-casa-praiana.jpeg"
   },
   {
-   "title": "Minha Casa, Minha Vida soma 2,9 milhões de moradias contratadas",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas",
-   "source": "Agência Brasil",
-   "date": "2026-12-15T08:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": ""
-  },
-  {
-   "title": "Lista revela os 100 mais influentes do mercado imobiliário",
-   "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/15/lista-revela-os-100-mais-influentes-do-mercado-imobiliario-1.ghtml",
-   "source": "Valor Econômico",
-   "date": "2026-12-15T08:00:00Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg"
-  },
-  {
-   "title": "Isenção do IPTU e taxa do lixo: confira o que muda em 2027 – CGNotícias",
-   "url": "https://www.campogrande.ms.gov.br/cgnoticias/noticia/isencao-do-iptu-e-taxa-do-lixo-confira-o-que-muda-em-2027/",
-   "source": "Prefeitura de Campo Grande",
-   "date": "2026-12-15T08:00:00Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/3/2024/12/IPTU-ON_LINE_2025ab-300x169.jpeg"
-  },
-  {
-   "title": "Prefeitura de Goiânia inicia obras do novo asfalto na Avenida T-63",
-   "url": "https://www.goiania.go.gov.br/agora/prefeitura-de-goiania-inicia-obras-do-novo-asfalto-na-avenida-t-63",
-   "source": "Goiania",
-   "date": "2026-12-15T08:00:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-15.26.20.jpeg"
-  },
-  {
    "title": "Governo avalia adiar mudanças em crédito imobiliário após pedido do setor, diz ministro",
    "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-avalia-adiar-mudancas-em-credito-imobiliario-apos-pedido-do-setor-diz-ministro.shtml",
    "source": "Folha de S.Paulo",
@@ -1349,13 +1342,22 @@
    "img": "https://f.i.uol.com.br/fotografia/2024/04/18/1713476079662191efc10f7_1713476079_3x2_rt.jpg"
   },
   {
-   "title": "Governo avalia tirar teto de juros do financiamento imobiliário",
-   "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/15/governo-avalia-tirar-teto-juros-financiamento-imobiliario",
-   "source": "TV Sim Brasil",
-   "date": "2026-12-15T05:17:17Z",
+   "title": "Minha Casa, Minha Vida soma 2,9 milhões de moradias contratadas",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas",
+   "source": "Agência Brasil",
+   "date": "2026-12-15T08:00:00Z",
    "cat": "financiamento",
    "local": false,
-   "img": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2F00755421-9e91-4bca-92c8-a2d99a435694.webp&w=1200&q=75"
+   "img": ""
+  },
+  {
+   "title": "Isenção do IPTU e taxa do lixo: confira o que muda em 2027 – CGNotícias",
+   "url": "https://www.campogrande.ms.gov.br/cgnoticias/noticia/isencao-do-iptu-e-taxa-do-lixo-confira-o-que-muda-em-2027/",
+   "source": "Prefeitura de Campo Grande",
+   "date": "2026-12-15T08:00:00Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://cdn.campogrande.ms.gov.br/portal/prod/uploads/sites/3/2024/12/IPTU-ON_LINE_2025ab-300x169.jpeg"
   }
  ]
 }
