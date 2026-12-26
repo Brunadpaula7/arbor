@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-26T00:52:55Z",
+ "updated": "2026-12-26T15:30:31Z",
  "items": [
+  {
+   "title": "Governo de Goiás já entregou mais de 4 mil escrituras gratuitas de moradias a custo zero",
+   "url": "https://aredacao.com.br/governo-de-goias-ja-entregou-mais-de-4-mil-escrituras-gratuitas-de-moradias-a-custo-zero/",
+   "source": "A Redação",
+   "date": "2026-12-26T15:12:31Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://aredacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-10.31.24-300x225.jpeg"
+  },
+  {
+   "title": "Trânsito em Goiânia: peça a interdição de ruas 10 dias antes",
+   "url": "https://onzedemaio.com.br/transito-em-goiania-peca-a-interdicao-de-ruas-10-dias-antes/",
+   "source": "Jornal Onze de Maio",
+   "date": "2026-12-26T11:09:39Z",
+   "cat": "cidade",
+   "local": true,
+   "img": ""
+  },
+  {
+   "title": "Vai comprar um imóvel em 2027? Saiba o que avaliar antes de fechar negócio",
+   "url": "https://www.faxaju.com.br/vai-comprar-um-imovel-em-2027-saiba-o-que-avaliar-antes-de-fechar-negocio/",
+   "source": "FaxAju",
+   "date": "2026-12-26T10:56:00Z",
+   "cat": "mercado",
+   "local": false,
+   "img": ""
+  },
+  {
+   "title": "Comprar imóvel em 2027: mais chance de negociar preço, mas juros seguem altos",
+   "url": "https://www.infomoney.com.br/minhas-financas/2027-sera-o-ano-para-comprar-seu-imovel-veja-o-que-esperar-dos-precos-e-juros/",
+   "source": "InfoMoney",
+   "date": "2026-12-26T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://www.infomoney.com.br/wp-content/uploads/2025/12/cropped-19907.jpg"
+  },
   {
    "title": "Goiás tem 12 destinos turísticos para conhecer em 2027; veja opções de cachoeiras, cavernas e águas termais",
    "url": "https://diariodegoias.com.br/goias-tem-12-destinos-turisticos-para-conhecer-em-2027-veja-opcoes-de-cachoeiras-cavernas-e-aguas-termais/560437/",
@@ -29,6 +65,15 @@
    "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/25152713/goiania-podera-usar-imagens-de-satelite-e-inteligencia-artificial-para-atualizar-cadastro-de-imoveis-veja-o-que-muda-no-iptu.webp"
   },
   {
+   "title": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/25/juros-ainda-altos-em-2027-financiar-imovel-agora-ou-esperar-a-selic-cair.ghtm",
+   "source": "UOL Economia",
+   "date": "2026-12-25T13:30:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": ""
+  },
+  {
    "title": "Goiânia planeja metronização em 240 km de corredores de ônibus",
    "url": "https://ohoje.com/2026/12/25/goiania-planeja-metronizacao-em-240-km-de-corredores-de-onibus/",
    "source": "O Hoje",
@@ -36,15 +81,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://ohoje.com/wp-content/uploads/2026/12/9-abre-2-rua-Foto_-Reproducao.webp"
-  },
-  {
-   "title": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
-   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/25/juros-ainda-altos-em-2027-financiar-imovel-agora-ou-esperar-a-selic-cair.ghtm",
-   "source": "UOL Economia",
-   "date": "2026-12-25T08:30:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": ""
   },
   {
    "title": "SIM Incorporadora e Trinus entregam Cult Oxford no Setor Universitário",
@@ -297,6 +333,15 @@
    "cat": "regras",
    "local": false,
    "img": "https://www.legisweb.com.br/img/noticias/ir-contribuicoes.jpg"
+  },
+  {
+   "title": "Minha Casa, Minha Vida em 2027: o que muda nos limites dos imóveis e nas taxas de juros",
+   "url": "https://www.cnnbrasil.com.br/economia/money/negocios/minha-casa-minha-vida-em-2027-o-que-muda-nos-limites-dos-imoveis-e-nas-taxas-de-juros/",
+   "source": "CNN Brasil",
+   "date": "2026-12-22T12:00:36Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2120/12/Minha-Casa-Minha-Vida-em-2027.jpg?w=1200&h=630&crop=1"
   },
   {
    "title": "Goiânia já recebeu 550 km de asfalto novo em 120 setores da capital na gestão Mabel",
@@ -588,24 +633,6 @@
    "img": "https://cdn.jornalopcao.com.br/assets/2026/12/18191858/1797621536-5x-s2taaqsagwuvlfedjlkltg31ksaycb4j-vo37z0v5muqxsqciictxphgj-ogstu0gw0_eldfith58ebsa67osjey2mmcasf8-gvra85k6mo8rueeheaphvkz6i9rv-ne7chdnuwk1x0wria-dl_uhnnusdkstpnvxlm2k4hcae9mhrw3wg.webp"
   },
   {
-   "title": "Minha Casa, Minha Vida terá juros menores e imóveis de até R$ 290 mil nas Faixas 1 e 2",
-   "url": "https://portas.com.br/noticias/minha-casa-minha-vida-novos-juros-tetos/",
-   "source": "Portas",
-   "date": "2026-12-18T17:35:05Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://uploads.portas.com.br/2026/12/Modelo-corte-foto-Portas-2-1.png"
-  },
-  {
-   "title": "Adiamento do início de novas regras de financiamento imobiliário ainda pode ser discutido em 2026, dizem fontes",
-   "url": "https://valor.globo.com/financas/noticia/2026/12/18/adiamento-do-inicio-de-novas-regras-de-financiamento-imobiliario-ainda-pode-ser-discutido-em-2026-dizem-fontes.ghtml",
-   "source": "Valor Econômico",
-   "date": "2026-12-18T16:45:55Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://s2-valor.glbimg.com/U5QkyMVLt5DHnj21-8k63DwL4n8=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2021/y/Z/hhmSjhSqA04kVhBbLBNQ/money-2724245-1920.jpg"
-  },
-  {
    "title": "Adiamento das Novas Regras de Financiamento Imobiliário em Debate",
    "url": "https://bsbcapital.com.br/adiamento-das-novas-regras-de-financiamento-imobiliario-em-debate/",
    "source": "Jornal Brasília Capital",
@@ -715,6 +742,24 @@
    "img": "https://ciberjornal.com.br/wp-content/uploads/2026/12/image-1.png"
   },
   {
+   "title": "Adiamento do início de novas regras de financiamento imobiliário ainda pode ser discutido em 2026, dizem fontes",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/18/adiamento-do-inicio-de-novas-regras-de-financiamento-imobiliario-ainda-pode-ser-discutido-em-2026-dizem-fontes.ghtml",
+   "source": "Valor Econômico",
+   "date": "2026-12-18T08:00:00Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://s2-valor.glbimg.com/U5QkyMVLt5DHnj21-8k63DwL4n8=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2021/y/Z/hhmSjhSqA04kVhBbLBNQ/money-2724245-1920.jpg"
+  },
+  {
+   "title": "Minha Casa, Minha Vida terá juros menores e imóveis de até R$ 290 mil nas Faixas 1 e 2",
+   "url": "https://portas.com.br/noticias/minha-casa-minha-vida-novos-juros-tetos/",
+   "source": "Portas",
+   "date": "2026-12-18T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://uploads.portas.com.br/2026/12/Modelo-corte-foto-Portas-2-1.png"
+  },
+  {
    "title": "Construtora Tenda lança 1,1 mil moradias em Goiânia e atinge R$ 500 milhões em VGV no estado",
    "url": "https://brasilinovador.com.br/construtora-tenda-lanca-11-mil-moradias-em-goiania-e-atinge-r-500-milhoes-em-vgv-no-estado/",
    "source": "Brasil Inovador",
@@ -758,15 +803,6 @@
    "cat": "financiamento",
    "local": false,
    "img": "https://uploads.bpmoney.com.br/2026/04/Sem-titulo.png"
-  },
-  {
-   "title": "Governo reduz juros do Minha Casa, Minha Vida e eleva teto dos imóveis",
-   "url": "https://veja.abril.com.br/economia/governo-reduz-juros-do-minha-casa-minha-vida-e-eleva-teto-dos-imoveis/",
-   "source": "VEJA",
-   "date": "2026-12-17T21:13:56Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://veja.abril.com.br/wp-content/uploads/2024/05/21995838-high.jpeg.jpg?quality=70&strip=info&resize=1200,630&crop=1"
   },
   {
    "title": "FGTS amplia teto dos imóveis e reduz juros do Minha Casa, Minha Vida",
@@ -832,24 +868,6 @@
    "cat": "regras",
    "local": true,
    "img": "https://cdn.gynnoticias.com.br/storage/webdisco/2026/12/17/800x600/34f249ca3af6762149a4d50ecdb11025.png"
-  },
-  {
-   "title": "Aparecida abre licitação para dois viadutos na BR-153 que devem desafogar o trânsito na Grande Goiânia",
-   "url": "https://www.jornalopcao.com.br/ultimas-noticias/aparecida-abre-licitacao-para-dois-viadutos-na-br-153-que-devem-desafogar-o-transito-na-grande-goiania-905936/",
-   "source": "Jornal Opção",
-   "date": "2026-12-17T15:38:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/17153651/1797521810-trecho-br-153.webp"
-  },
-  {
-   "title": "Prefeitura de Goiânia reduz tempo de deslocamento e elimina gargalos históricos do trânsito",
-   "url": "https://www.goiania.go.gov.br/agora/prefeitura-de-goiania-reduz-tempo-de-deslocamento-e-elimina-gargalos-historicos-do-transito",
-   "source": "Goiania",
-   "date": "2026-12-17T14:55:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-11.27.00.jpeg"
   },
   {
    "title": "Mercado imobiliário movimenta R$ 264 bilhões e cresce fora dos polos tradicionais do Brasil",
@@ -924,6 +942,24 @@
    "img": "https://cdn.oantagonista.com/uploads/2026/12/oa17-06-13-0.jpg"
   },
   {
+   "title": "Maskan explica parceria com a Caixa no crédito habitacional",
+   "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/16/maskan-explica-parceria-com-a-caixa-no-credito-habitacional-1.ghtml",
+   "source": "O GLOBO",
+   "date": "2026-12-17T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://s2-oglobo.glbimg.com/Xsqp-oGW2QnMxmQNtgBMKMdM4QM=/1500x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/I/A/qjq62GQdCPruD9AZJBoA/publicador-api-oglobo-dino-100-250bebea-85a8-4883-9ac4-f0a2a6b23548.jpg-20261216122829"
+  },
+  {
+   "title": "Governo reduz juros do Minha Casa, Minha Vida e eleva teto dos imóveis",
+   "url": "https://veja.abril.com.br/economia/governo-reduz-juros-do-minha-casa-minha-vida-e-eleva-teto-dos-imoveis/",
+   "source": "VEJA",
+   "date": "2026-12-17T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://veja.abril.com.br/wp-content/uploads/2024/05/21995838-high.jpeg.jpg?quality=70&strip=info&resize=1200,630&crop=1"
+  },
+  {
    "title": "Americanos e europeus descobrem cidade paradisíaca de SC e fazem venda de imóveis dispararem em 40%",
    "url": "https://www.nsctotal.com.br/economia/americanos-e-europeus-descobrem-cidade-paradisiaca-de-sc-e-fazem-venda-de-imoveis-dispararem-em-40",
    "source": "NSC Total",
@@ -931,6 +967,24 @@
    "cat": "mercado",
    "local": false,
    "img": "https://img.nsctotal.com.br/wp-content/uploads/2026/12/Porto-Belo-Aerea.jpg"
+  },
+  {
+   "title": "Aparecida abre licitação para dois viadutos na BR-153 que devem desafogar o trânsito na Grande Goiânia",
+   "url": "https://www.jornalopcao.com.br/ultimas-noticias/aparecida-abre-licitacao-para-dois-viadutos-na-br-153-que-devem-desafogar-o-transito-na-grande-goiania-905936/",
+   "source": "Jornal Opção",
+   "date": "2026-12-17T08:00:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/17153651/1797521810-trecho-br-153.webp"
+  },
+  {
+   "title": "Prefeitura de Goiânia reduz tempo de deslocamento e elimina gargalos históricos do trânsito",
+   "url": "https://www.goiania.go.gov.br/agora/prefeitura-de-goiania-reduz-tempo-de-deslocamento-e-elimina-gargalos-historicos-do-transito",
+   "source": "Goiania",
+   "date": "2026-12-17T08:00:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-11.27.00.jpeg"
   },
   {
    "title": "Prefeitura de Goiânia promove mudanças no trânsito e alerta sobre direção segura",
@@ -1104,15 +1158,6 @@
    "cat": "mercado",
    "local": false,
    "img": "https://img.tribunahoje.com/_WcZrUWI_gwQsWdY_F8H3mlTuE0=/300x300/smart/s3.tribunahoje.com/uploads/imagens/predio-goias-960x540jpg.webp"
-  },
-  {
-   "title": "Maskan explica parceria com a Caixa no crédito habitacional",
-   "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/16/maskan-explica-parceria-com-a-caixa-no-credito-habitacional-1.ghtml",
-   "source": "O GLOBO",
-   "date": "2026-12-16T15:28:44Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://s2-oglobo.glbimg.com/Xsqp-oGW2QnMxmQNtgBMKMdM4QM=/1500x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/I/A/qjq62GQdCPruD9AZJBoA/publicador-api-oglobo-dino-100-250bebea-85a8-4883-9ac4-f0a2a6b23548.jpg-20261216122829"
   },
   {
    "title": "Mabel entrega 150 escrituras no Bairro da Vitória e Goiânia chega a 10 mil imóveis regularizados na atual gestão",
@@ -1293,7 +1338,8 @@
    "date": "2026-12-15T18:39:36Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Parques e ruas arborizadas impulsionam qualidade de vida em Goiânia, cidade entre os destinos globais para 2027",
@@ -1312,51 +1358,6 @@
    "cat": "financiamento",
    "local": false,
    "img": "https://goinfoco.com.br/wp-content/uploads/2026/12/Banco-Itay-1.webp"
-  },
-  {
-   "title": "Parque de Exposições de Goiânia terá projeto de modernização com espaço para ensino superior",
-   "url": "https://www.dm.com.br/cotidiano/parque-exposicoes-goiania-reforma-ampliacao-faculdade-2027/",
-   "source": "Diário da Manhã",
-   "date": "2026-12-15T17:12:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.dm.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-17-at-11.41.25.jpeg"
-  },
-  {
-   "title": "T-63, em Goiânia, passa por obras de reconstrução do asfalto",
-   "url": "https://www.cbngoiania.com.br/tarde-cbn/t-63-em-goiania-passa-por-obras-de-reconstruc-o-do-asfalto-1.3492005",
-   "source": "CBN Goiânia",
-   "date": "2026-12-15T16:13:56Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.cbngoiania.com.br/image/policy:1.3492007:1797350204/image.jpg?f=3x2"
-  },
-  {
-   "title": "CMN pode adiar novas regras do crédito imobiliário por um ano, dizem fontes",
-   "url": "https://portas.com.br/noticias/cmn-pode-adiar-novas-regras-do-credito-imobiliario-por-um-ano-dizem-fontes/",
-   "source": "Portas",
-   "date": "2026-12-15T14:13:02Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://uploads.portas.com.br/2026/12/social-cmn-pode-adiar-novas-regras-do-credito-imobiliario-por-um-ano-dizem-fontes-331649.jpg"
-  },
-  {
-   "title": "Casa própria em 2027: como o FGTS entra (ou não) no plano",
-   "url": "https://pousoalegre.portaldacidade.com/noticias/economia/casa-propria-em-2027-como-o-fgts-entra-ou-nao-no-plano-3015",
-   "source": "Portal da Cidade - Pouso Alegre / MG",
-   "date": "2026-12-15T13:24:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://image.portaldacidade.com/unsafe/1200x800/https://bucket.portaldacidade.com/pousoalegre.portaldacidade.com/img/news/2026-12/casa-propria-em-2027-como-o-fgts-entra-ou-nao-no-plano-6b21576c23611.jpg"
-  },
-  {
-   "title": "Contribuintes têm até sexta-feira (18) para aproveitar desconto de 50% no ITBI pelo Programa Desengaveta",
-   "url": "https://www.anapolis.go.gov.br/contribuintes-tem-ate-quinta-feira-18-para-aproveitar-desconto-de-50-no-itbi-pelo-programa-desengaveta/",
-   "source": "Prefeitura de Anápolis",
-   "date": "2026-12-15T12:56:00Z",
-   "cat": "regras",
-   "local": true,
-   "img": "https://www.anapolis.go.gov.br/wp-content/uploads/2026/12/Paulo-de-Tarso-Pref.-de-Anapolis-0463-1-scaled.jpg"
   }
  ]
 }
