@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:51:05Z",
+ "updated": "2026-12-28T00:34:17Z",
  "items": [
   {
    "title": "Regularização: Daniel garante habitação às famílias de Goiás",
@@ -9,6 +9,15 @@
    "cat": "mercado",
    "local": true,
    "img": "https://onzedemaio.com.br/wp-content/uploads/2026/12/Daniel-Vilela-entrega-casas-em-Jatai_Hegon-Correa.jpeg"
+  },
+  {
+   "title": "Casa Paulista supera meio milhão de atendimentos habitacionais viabilizados em 4 anos, com 387 mil já concluídos",
+   "url": "https://arenadenoticias.com.br/noticia/191185/casa-paulista-supera-meio-milhao-de-atendimentos-habitacionais-viabilizados-em-4-anos-com-387-mil-ja-concluidos",
+   "source": "Arena de Notícias",
+   "date": "2026-12-27T11:52:04Z",
+   "cat": "mercado",
+   "local": false,
+   "img": ""
   },
   {
    "title": "Minha Casa Minha Vida terá juros menores e novas opções de financiamento em 2027",
@@ -670,15 +679,6 @@
    "img": "https://www.maisgoias.com.br/wp-content/uploads/2026/12/imagem-principal-1797621735-scaled.webp"
   },
   {
-   "title": "Inteligência artificial no Registro de Imóveis: Quem impõe os limites à máquina?",
-   "url": "https://www.migalhas.com.br/depeso/470863/inteligencia-artificial-no-registro-de-imoveis-quem-impoe-os-limites",
-   "source": "Migalhas",
-   "date": "2026-12-18T19:25:42Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470863AT1AP11.jpg?v=20261218160717"
-  },
-  {
    "title": "Adaptar sem expulsar: moradia e justiça climática em Goiânia",
    "url": "https://www.jornalopcao.com.br/metropole/adaptar-sem-expulsar-moradia-e-justica-climatica-em-goiania-906352/",
    "source": "Jornal Opção",
@@ -824,6 +824,15 @@
    "img": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg"
   },
   {
+   "title": "Inteligência artificial no Registro de Imóveis: Quem impõe os limites à máquina?",
+   "url": "https://www.migalhas.com.br/depeso/470863/inteligencia-artificial-no-registro-de-imoveis-quem-impoe-os-limites",
+   "source": "Migalhas",
+   "date": "2026-12-18T08:00:00Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470863AT1AP11.jpg?v=20261218160717"
+  },
+  {
    "title": "Construtora Tenda lança 1,1 mil moradias em Goiânia e atinge R$ 500 milhões em VGV no estado",
    "url": "https://brasilinovador.com.br/construtora-tenda-lanca-11-mil-moradias-em-goiania-e-atinge-r-500-milhoes-em-vgv-no-estado/",
    "source": "Brasil Inovador",
@@ -942,15 +951,6 @@
    "img": "https://noticiatodahora.com.br/wp-content/uploads/2026/12/imagem-236.jpg"
   },
   {
-   "title": "Steel Frame favorece a industrialização da construção civil",
-   "url": "https://portaldoval.com.br/noticia/27624/steel-frame-favorece-a-industrializacao-da-construcao-civil",
-   "source": "Portal do Val",
-   "date": "2026-12-17T13:48:38Z",
-   "cat": "mercado",
-   "local": false,
-   "img": ""
-  },
-  {
    "title": "Câmara aprova MP do Desenrola 3.0 e texto vai a sanção presidencial",
    "url": "https://aredacao.com.br/camara-aprova-mp-do-desenrola-3-0-texto-vai-a-sancao-presidencial/",
    "source": "A Redação",
@@ -994,6 +994,15 @@
    "cat": "mercado",
    "local": true,
    "img": "https://cdn.oantagonista.com/uploads/2026/12/oa17-06-13-0.jpg"
+  },
+  {
+   "title": "Steel Frame favorece a industrialização da construção civil",
+   "url": "https://portaldoval.com.br/noticia/27624/steel-frame-favorece-a-industrializacao-da-construcao-civil",
+   "source": "Portal do Val",
+   "date": "2026-12-17T08:00:00Z",
+   "cat": "mercado",
+   "local": false,
+   "img": ""
   },
   {
    "title": "Maskan explica parceria com a Caixa no crédito habitacional",
@@ -1348,15 +1357,6 @@
    "cat": "mercado",
    "local": true,
    "img": ""
-  },
-  {
-   "title": "Goiânia regulamenta uso de tasers e spray de pimenta por agentes de trânsito",
-   "url": "https://aredacao.com.br/goiania-regulamenta-uso-de-tasers-e-spray-de-pimenta-por-agentes-de-transito/",
-   "source": "A Redação",
-   "date": "2026-12-15T23:55:31Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://aredacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-18.43.06-300x171.jpeg"
   }
  ]
 }
