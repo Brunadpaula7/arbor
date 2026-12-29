@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-29T03:28:06Z",
+ "updated": "2026-12-29T16:56:45Z",
  "items": [
+  {
+   "title": "Mabel equipa agentes de trânsito com armas de choque e renova frota em Goiânia",
+   "url": "https://diariodegoias.com.br/mabel-equipa-agentes-de-transito-com-armas-de-choque-e-renova-frota-em-goiania/560844/",
+   "source": "Diário de Goiás",
+   "date": "2026-12-29T15:29:58Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/29152427/agentes-de-transito-equipados-com-arma-de-choque_set.webp"
+  },
+  {
+   "title": "A compra da casa própria em 2027 começa ainda em 2026",
+   "url": "https://portaldoval.com.br/noticia/27873/a-compra-da-casa-propria-em-2027-comeca-ainda-em-2026",
+   "source": "Portal do Val",
+   "date": "2026-12-29T14:48:26Z",
+   "cat": "mercado",
+   "local": false,
+   "img": ""
+  },
+  {
+   "title": "Prefeitura de Goiânia avança com obras de recuperação do asfalto na Avenida T-63",
+   "url": "https://radiobandeirantesgoiania.com.br/prefeitura-de-goiania-avanca-com-obras-de-recuperacao-do-asfalto-na-avenida-t-63/",
+   "source": "Rádio Bandeirantes Goiânia",
+   "date": "2026-12-29T14:37:58Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://radiobandeirantesgoiania.com.br/wp-content/uploads/2026/12/mabel-obras-t-63-goiania-1.jpeg"
+  },
+  {
+   "title": "Mabel entrega 58 veículos novos à Secretaria de Trânsito e anuncia uso de tasers por agentes em Goiânia",
+   "url": "https://aredacao.com.br/mabel-entrega-58-veiculos-novos-a-secretaria-de-transito-e-anuncia-uso-de-tasers-por-agentes-em-goiania/",
+   "source": "A Redação",
+   "date": "2026-12-29T14:05:39Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://aredacao.com.br/wp-content/uploads/2026/12/set-3-300x225.jpg"
+  },
+  {
+   "title": "Trânsito de caminhões na Rua da Divisa, Marabá e Alameda Aeroporto está proibido; confira rotas alternativas",
+   "url": "https://diariodegoias.com.br/transito-de-caminhoes-na-rua-da-divisa-maraba-e-alameda-aeroporto-esta-proibido-confira-rotas-alternativas/560791/",
+   "source": "Diário de Goiás",
+   "date": "2026-12-29T13:54:52Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/29134954/set-sinaliza-proibicao-de-trafego-de-veiculos-pesados_set.webp"
+  },
+  {
+   "title": "Crédito imobiliário pela poupança cresce 27% e financia quase 500 mil imóveis em 2026",
+   "url": "https://portas.com.br/noticias/credito-imobiliario-poupanca-2026/",
+   "source": "Portas",
+   "date": "2026-12-29T12:33:59Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://uploads.portas.com.br/2026/12/social-credito-imobiliario-em-2026-332037.jpg"
+  },
+  {
+   "title": "Vai comprar um imóvel em 2027? Veja quanto poderá economizar com os novos juros do MCMV",
+   "url": "https://portas.com.br/noticias/vai-comprar-um-imovel-em-2027-veja-quanto-podera-economizar-com-os-novos-juros-do-mcmv/",
+   "source": "Portas",
+   "date": "2026-12-29T12:17:57Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://uploads.portas.com.br/2026/12/social-ridofranz-istock-331996.jpg"
+  },
+  {
+   "title": "Caminhos da Capital: A Nova Mobilidade de Goiânia | EP05",
+   "url": "https://www.jornalopcao.com.br/publieditorial/caminhos-da-capital-a-nova-mobilidade-de-goiania-ep05-908552/",
+   "source": "Jornal Opção",
+   "date": "2026-12-29T11:36:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/29113027/1798543825-capa-youtube-4.webp"
+  },
+  {
+   "title": "Museu de Arte de Goiânia deve ganhar restaurante, cinema ao ar livre e praça cultural em 2027",
+   "url": "https://curtamais.com.br/goiania/museu-de-arte-de-goiania-novidade/",
+   "source": "Curta Mais - Goiânia",
+   "date": "2026-12-29T05:06:25Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://curtamais.com.br/goiania/wp-content/uploads/sites/2/2026/12/unnamed-2026-12-29T020436.668.webp"
+  },
   {
    "title": "Programa Morar no Centro começa com cadastro de imóveis em janeiro",
    "url": "https://opopular.com.br/cidades/programa-morar-no-centro-comeca-com-cadastro-de-imoveis-em-janeiro-1.3496099",
@@ -65,6 +146,15 @@
    "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-10.18.41.jpeg"
   },
   {
+   "title": "Vizinha relata brigas e grito de pavor antes de mulher cair de apartamento em Goiânia",
+   "url": "https://daqui.opopular.com.br/geral/vizinha-relata-brigas-e-grito-de-pavor-antes-de-mulher-cair-de-apartamento-em-goiania-1.3495895",
+   "source": "Daqui",
+   "date": "2026-12-28T16:11:59Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://daqui.opopular.com.br/image/policy:1.3495878:1798470298/image.jpg?f=3x2"
+  },
+  {
    "title": "Avenida T-63 recebe obras de recuperação asfáltica e vistoria em Goiânia",
    "url": "https://jornalmetropolitan.com.br/avancam-obras-recuperacao-asfalto-avenida-t63-goiania/",
    "source": "Jornal Metropolitan",
@@ -117,6 +207,15 @@
    "cat": "mercado",
    "local": true,
    "img": "https://onzedemaio.com.br/wp-content/uploads/2026/12/Daniel-Vilela-entrega-casas-em-Jatai_Hegon-Correa.jpeg"
+  },
+  {
+   "title": "Comurg planta 610 mil mudas ornamentais e prepara expansão do Projeto Florescer em Goiânia",
+   "url": "https://www.goiania.go.gov.br/agora/comurg-planta-610-mil-mudas-ornamentais-e-prepara-expansao-do-projeto-florescer-em-goiania",
+   "source": "Portal Serra Dourada News",
+   "date": "2026-12-27T12:17:07Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.14.53.jpeg"
   },
   {
    "title": "Casa Paulista supera meio milhão de atendimentos habitacionais viabilizados em 4 anos, com 387 mil já concluídos",
@@ -173,15 +272,6 @@
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/goiania-recebe-610-mil-mudas-ornamentais-e-planeja-expan-1798305666796-780x470.jpg"
   },
   {
-   "title": "Comurg planta 610 mil mudas ornamentais e prepara expansão do Projeto Florescer em Goiânia",
-   "url": "https://www.goiania.go.gov.br/agora/comurg-planta-610-mil-mudas-ornamentais-e-prepara-expansao-do-projeto-florescer-em-goiania",
-   "source": "Goiânia (Prefeitura)",
-   "date": "2026-12-26T17:00:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.14.53.jpeg"
-  },
-  {
    "title": "Governo de Goiás já entregou mais de 4 mil escrituras gratuitas de moradias a custo zero",
    "url": "https://aredacao.com.br/governo-de-goias-ja-entregou-mais-de-4-mil-escrituras-gratuitas-de-moradias-a-custo-zero/",
    "source": "A Redação",
@@ -236,15 +326,6 @@
    "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/25152713/goiania-podera-usar-imagens-de-satelite-e-inteligencia-artificial-para-atualizar-cadastro-de-imoveis-veja-o-que-muda-no-iptu.webp"
   },
   {
-   "title": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
-   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/25/juros-ainda-altos-em-2027-financiar-imovel-agora-ou-esperar-a-selic-cair.ghtm",
-   "source": "UOL Economia",
-   "date": "2026-12-25T13:30:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": ""
-  },
-  {
    "title": "Goiânia planeja metronização em 240 km de corredores de ônibus",
    "url": "https://ohoje.com/2026/12/25/goiania-planeja-metronizacao-em-240-km-de-corredores-de-onibus/",
    "source": "O Hoje",
@@ -252,6 +333,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://ohoje.com/wp-content/uploads/2026/12/9-abre-2-rua-Foto_-Reproducao.webp"
+  },
+  {
+   "title": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
+   "url": "https://economia.uol.com.br/noticias/redacao/2026/12/25/juros-ainda-altos-em-2027-financiar-imovel-agora-ou-esperar-a-selic-cair.ghtm",
+   "source": "UOL Economia",
+   "date": "2026-12-25T08:30:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": ""
   },
   {
    "title": "SIM Incorporadora e Trinus entregam Cult Oxford no Setor Universitário",
@@ -588,15 +678,6 @@
    "img": "https://veja.abril.com.br/wp-content/uploads/2026/04/55051807141_71998cd76d_o_0.jpg?quality=70&strip=info&resize=1200,630&crop=1"
   },
   {
-   "title": "Minha Casa, Minha Vida: mais de 10 mil moradias em 18 estados — Ministério das Cidades",
-   "url": "https://www.gov.br/cidades/pt-br/assuntos/noticias-1/noticia-mcid-n-2477",
-   "source": "Gov",
-   "date": "2026-12-21T15:52:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://www.gov.br/cidades/pt-br/assuntos/noticias-1/noticia-mcid-n-2477/15-05-2025_mcmv_linhares_es_-zackstencil_72-compactado.jpg/@@images/51f38171-badf-462c-9659-74e5b01644a0.jpeg"
-  },
-  {
    "title": "Minha Casa, Minha Vida contrata mais de 10 mil moradias em 18 estados",
    "url": "https://agenciagov.ebc.com.br/noticias/202612/minha-casa-minha-vida-mais-de-10-mil-moradias-em-18-estados",
    "source": "Agência Gov",
@@ -631,6 +712,15 @@
    "cat": "financiamento",
    "local": false,
    "img": "https://ohoje.com/wp-content/uploads/2026/12/4-abre-minha-casa-minha-vida-Foto_-Joedson-Alves_ABr.webp"
+  },
+  {
+   "title": "Minha Casa, Minha Vida: mais de 10 mil moradias em 18 estados — Ministério das Cidades",
+   "url": "https://www.gov.br/cidades/pt-br/assuntos/noticias-1/noticia-mcid-n-2477",
+   "source": "Gov",
+   "date": "2026-12-21T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://www.gov.br/cidades/pt-br/assuntos/noticias-1/noticia-mcid-n-2477/15-05-2025_mcmv_linhares_es_-zackstencil_72-compactado.jpg/@@images/51f38171-badf-462c-9659-74e5b01644a0.jpeg"
   },
   {
    "title": "Banco do Brasil (BBAS3) coloca 75 imóveis à venda e pretende comercializar até 800 antes do fim do ano",
@@ -903,6 +993,24 @@
    "cat": "financiamento",
    "local": false,
    "img": "https://cdn.builder.io/api/v1/image/assets%2Fb212bb18f00a40869a6cd42f77cbeefc%2Ffc83cdbf2bf048f9a91fb661544b5d60"
+  },
+  {
+   "title": "Minha Casa, Minha Vida: quem poderá financiar imóveis de maior valor ou pagar menos juros em 2027?",
+   "url": "https://valorinveste.globo.com/produtos/imoveis/noticia/2026/12/18/minha-casa-minha-vida-quem-podera-financiar-imoveis-de-maior-valor-ou-pagar-menos-juros-em-2027.ghtml",
+   "source": "Valor Investe",
+   "date": "2026-12-18T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://s2-valor-investe.glbimg.com/Lz-aSR2Y7Idx0kEOMWRMh69KYAY=/2000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2020/4/C/1YVBjWSiWp1jS38ofUoA/gettyimages-979070020.jpg"
+  },
+  {
+   "title": "Juro menor e teto maior no Minha Casa, Minha Vida dão fôlego a construtoras; bancos apontam as favoritas",
+   "url": "https://www.moneytimes.com.br/juro-menor-e-teto-maior-no-minha-casa-minha-vida-dao-folego-a-construtoras-bancos-apontam-as-favoritas/",
+   "source": "Money Times",
+   "date": "2026-12-18T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://www.moneytimes.com.br/uploads/2026/12/ai-insights-i6qxmoejmai6.jpg"
   },
   {
    "title": "Com metade dos lançamentos imobiliários de SP, Zona Sul ganha novo empreendimento com quase 700 unidades em…",
@@ -1248,115 +1356,6 @@
    "cat": "mercado",
    "local": true,
    "img": "https://cdn.jornalopcao.com.br/assets/2026/12/16215259/1797457978-whatsapp-image-2026-12-16-at-15-58-50.webp"
-  },
-  {
-   "title": "Sophia Martins leva liderança feminina e visão estratégica do mercado imobiliário ao Aurora Day, no Jockey Club de São Paulo",
-   "url": "https://arenadenoticias.com.br/noticia/190018/sophia-martins-leva-lideranca-feminina-e-visao-estrategica-do-mercado-imobiliario-ao-aurora-day-no-jockey-club-de-sao-paulo",
-   "source": "Arena de Notícias",
-   "date": "2026-12-16T21:53:18Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Projeto residencial em Goiânia recebe menção honrosa em prêmio internacional de arquitetura",
-   "url": "https://revistazelo.com.br/projeto-residencial-goiania-mencao-honrosa-architecture-masterprize-2026/",
-   "source": "Zelo - Portal de Noticias",
-   "date": "2026-12-16T21:28:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://revistazelo.com.br/wp-content/uploads/2026/12/Zayn_Home_Marista_Architecture_MasterPrize_2026_1.jpg"
-  },
-  {
-   "title": "CBIC orienta empresas de obras públicas sobre adequação às novas regras da jornada de trabalho",
-   "url": "https://cbic.org.br/cbic-orienta-empresas-de-obras-publicas-sobre-adequacao-as-novas-regras-da-jornada-de-trabalho/",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "date": "2026-12-16T21:16:31Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://cbic.org.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-16-at-153455.jpeg"
-  },
-  {
-   "title": "Grupo do CUB da CBIC debate impactos da redução da jornada de trabalho nos custos da construção",
-   "url": "https://cbic.org.br/grupo-do-cub-da-cbic-debate-impactos-da-reducao-da-jornada-de-trabalho-nos-custos-da-construcao/",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "date": "2026-12-16T21:16:31Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://cbic.org.br/wp-content/uploads/2026/12/captura-de-tela-2026-12-16-154011.png"
-  },
-  {
-   "title": "CBIC acompanha implementação da nova jornada de trabalho e reforça orientação ao setor",
-   "url": "https://cbic.org.br/cbic-acompanha-implementacao-da-nova-jornada-de-trabalho-e-reforca-orientacao-ao-setor/",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "date": "2026-12-16T18:41:27Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://cbic.org.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-16-at-153455.jpeg"
-  },
-  {
-   "title": "Jovem é apreendido suspeito de atirar contra imóvel",
-   "url": "https://g1.globo.com/ce/ceara/videos-cetv-1-edicao/video/jovem-e-apreendido-suspeito-de-atirar-contra-imovel-15340259.ghtml",
-   "source": "G1",
-   "date": "2026-12-16T18:15:48Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://s04.video.glbimg.com/x720/15340259.jpg"
-  },
-  {
-   "title": "Mabel autoriza agentes de trânsito a usarem armas de choque e spray de pimenta em Goiânia",
-   "url": "https://www.maisgoias.com.br/cidades/goiania/mabel-autoriza-agentes-de-transito-a-usarem-armas-de-choque-e-spray-de-pimenta-em-goiania/",
-   "source": "Mais Goiás",
-   "date": "2026-12-16T18:05:42Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.maisgoias.com.br/wp-content/uploads/2026/12/set-goiania-1797441335.webp"
-  },
-  {
-   "title": "Artigos de higiene pessoal doados por trabalhadores de incorporadora vão ajudar famílias carentes atendidas pelo Araújo Jorge",
-   "url": "https://www.tribunadosertao.com.br/geral/2026/12/15/1045250-artigos-de-higiene-pessoal-doados-por-trabalhadores-de-incorporadora-vao-ajudar-familias-carentes-atendidas-pelo-araujo-jorge",
-   "source": "Enquanto isso em Goias",
-   "date": "2026-12-16T17:43:00Z",
-   "cat": "lancamentos",
-   "local": true,
-   "img": "https://img.dhost.cloud/xSesmCZN1diDiBN_3xJPDNrSLeo=/1280x720/smart/https://tdan.nyc3.digitaloceanspaces.com/images/4f70f/bf0a272fc31d8bee554bfc951b70f6e3449.webp?name=campanha-duas-cores-um-so-propositocuidar-gera-mobilizacao-em-solidariedade-ao-araujo-jorge.webp"
-  },
-  {
-   "title": "Câmara de Taubaté muda Plano Diretor",
-   "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/videos-link-vanguarda/video/camara-de-taubate-muda-plano-diretor-15339805.ghtml",
-   "source": "G1",
-   "date": "2026-12-16T16:30:19Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://s02.video.glbimg.com/x720/15339805.jpg"
-  },
-  {
-   "title": "Prefeitura de Goiânia treina agentes de trânsito para usar armas de choque",
-   "url": "https://g1.globo.com/go/goias/videos-ja-1-edicao/video/prefeitura-de-goiania-treina-agentes-de-transito-para-usar-armas-de-choque-15339757.ghtml",
-   "source": "G1",
-   "date": "2026-12-16T16:21:18Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://s02.video.glbimg.com/x720/15339757.jpg"
-  },
-  {
-   "title": "Cooperativismo habitacional avança com imóveis de luxo a preço de custo",
-   "url": "https://tribunahoje.com/noticias/cooperativas/2026/12/16/201171-cooperativismo-habitacional-avanca-com-imoveis-de-luxo-a-preco-de-custo",
-   "source": "Tribuna Hoje",
-   "date": "2026-12-16T16:08:00Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://img.tribunahoje.com/_WcZrUWI_gwQsWdY_F8H3mlTuE0=/300x300/smart/s3.tribunahoje.com/uploads/imagens/predio-goias-960x540jpg.webp"
-  },
-  {
-   "title": "Mabel entrega 150 escrituras no Bairro da Vitória e Goiânia chega a 10 mil imóveis regularizados na atual gestão",
-   "url": "https://www.goiania.go.gov.br/agora/mabel-entrega-150-escrituras-no-bairro-da-vitoria-e-goiania-chega-a-10-mil-imoveis-regularizados-na-atual-gestao",
-   "source": "Goiânia (Prefeitura)",
-   "date": "2026-12-16T15:09:42Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-07.50.41.jpeg"
   }
  ]
 }
