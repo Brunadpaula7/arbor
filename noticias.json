@@ -1,14 +1,41 @@
 {
- "updated": "2026-12-28T19:44:21Z",
+ "updated": "2026-12-29T03:28:06Z",
  "items": [
   {
-   "title": "Obras de recuperação asfáltica na Avenida T-63 avançam e alteram trânsito no Jardim América",
-   "url": "https://www.dm.com.br/cotidiano/obras-de-recuperacao-asfaltica-na-avenida-t-63-avancam-e-alteram-transito-no-jardim-america/",
-   "source": "DM",
-   "date": "2026-12-28T19:18:58Z",
+   "title": "Programa Morar no Centro começa com cadastro de imóveis em janeiro",
+   "url": "https://opopular.com.br/cidades/programa-morar-no-centro-comeca-com-cadastro-de-imoveis-em-janeiro-1.3496099",
+   "source": "O Popular",
+   "date": "2026-12-29T00:16:39Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://opopular.com.br/image/policy:1.3496100:1798503071/image.jpg"
+  },
+  {
+   "title": "Prefeitura de Trindade assina novo contrato de R$ 51,3 milhões para limpeza urbana",
+   "url": "https://diariodegoias.com.br/prefeitura-de-trindade-assina-novo-contrato-de-r-513-milhoes-para-limpeza-urbana/560749/",
+   "source": "Diário de Goiás",
+   "date": "2026-12-28T22:35:23Z",
    "cat": "cidade",
    "local": true,
-   "img": "https://www.dm.com.br/wp-content/uploads/2025/08/728X90PX_RACISMO_CMG-1.gif"
+   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/28223430/coleta-lixo-trindade.webp"
+  },
+  {
+   "title": "Primeiro imóvel em 2027: como usar FGTS, subsídios e as novas regras do Minha Casa, Minha Vida",
+   "url": "https://diariodecuritiba.com/2026/12/28/primeiro-imovel-em-2027-como-usar-fgts-subsidios-e-as-novas-regras-do-minha-casa-minha-vida/",
+   "source": "Diário de Curitiba",
+   "date": "2026-12-28T21:37:16Z",
+   "cat": "regras",
+   "local": false,
+   "img": ""
+  },
+  {
+   "title": "Prefeitura de Goiânia intensifica obras de recapeamento na Avenida T-63",
+   "url": "https://jornalmetropolitan.com.br/obras-asfalto-avenida-t63-goiania/",
+   "source": "Jornal Metropolitan",
+   "date": "2026-12-28T19:48:44Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/prefeitura-de-goiania-intensifica-obras-de-recapeamento-1798487288931-780x470.jpg"
   },
   {
    "title": "Cristiano Ronaldo mostra ansiedade por milésimo gol: ‘Maior que 1ª Champions e 1ª Bola de Ouro’",
@@ -16,7 +43,7 @@
    "source": "A Redação",
    "date": "2026-12-28T18:19:00Z",
    "cat": "regras",
-   "local": true,
+   "local": false,
    "img": "https://aredacao.com.br/wp-content/uploads/2026/11/Ronaldo-300x176.avif"
   },
   {
@@ -27,15 +54,6 @@
    "cat": "regras",
    "local": true,
    "img": "https://aredacao.com.br/wp-content/uploads/2025/12/calor-wesley-costa-1200x600-c-default-300x150.jpg"
-  },
-  {
-   "title": "Mabel inaugura nova sede de Centro de Saúde no Setor Central",
-   "url": "https://aredacao.com.br/mabel-inaugura-nova-sede-de-centro-de-saude-no-setor-central/",
-   "source": "A Redação",
-   "date": "2026-12-28T17:20:18Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://aredacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-13.05.24-300x225.jpeg"
   },
   {
    "title": "Mabel inaugura nova sede do Centro de Saúde Norte Ferroviário, no Setor Central",
@@ -59,7 +77,7 @@
    "title": "Obras na Avenida T-63 avançam e alteram trânsito no Jardim América, em Goiânia",
    "url": "https://folhaz.com.br/noticias/goiania/obras-avenida-t-63-transito-goiania/",
    "source": "Folha Z",
-   "date": "2026-12-28T14:43:16Z",
+   "date": "2026-12-28T14:45:39Z",
    "cat": "cidade",
    "local": true,
    "img": "https://folhaz.com.br/wp-content/uploads/2026/12/asfalto-t-63-goiania.jpeg"
@@ -887,15 +905,6 @@
    "img": "https://cdn.builder.io/api/v1/image/assets%2Fb212bb18f00a40869a6cd42f77cbeefc%2Ffc83cdbf2bf048f9a91fb661544b5d60"
   },
   {
-   "title": "Minha Casa, Minha Vida terá juros menores e imóveis de até R$ 290 mil nas Faixas 1 e 2",
-   "url": "https://portas.com.br/noticias/minha-casa-minha-vida-novos-juros-tetos/",
-   "source": "Portas",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://uploads.portas.com.br/2026/12/Modelo-corte-foto-Portas-2-1.png"
-  },
-  {
    "title": "Com metade dos lançamentos imobiliários de SP, Zona Sul ganha novo empreendimento com quase 700 unidades em…",
    "url": "https://gazetadepinheiros.com.br/noticia/20434/com-metade-dos-lancamentos-imobiliarios-de-sp-zona-sul-ganha-novo-empreendimento-com-quase-700-unidades-em-santo-amaro",
    "source": "Gazeta de Pinheiros",
@@ -914,15 +923,6 @@
    "img": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg"
   },
   {
-   "title": "Imóveis atingidos por alagamentos em Suzano terão isenção de IPTU em 2027",
-   "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/18/imoveis-atingidos-por-alagamentos-em-suzano-terao-isencao-de-iptu-em-2027.ghtml",
-   "source": "G1",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://s2-g1.glbimg.com/YTL1kZ2_t6zVabK11GaMT1oKClw=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/6/A161iQRNOPxeiBp7hBDw/whatsapp-image-2026-12-17-at-17.19.09.jpeg"
-  },
-  {
    "title": "Inteligência artificial no Registro de Imóveis: Quem impõe os limites à máquina?",
    "url": "https://www.migalhas.com.br/depeso/470863/inteligencia-artificial-no-registro-de-imoveis-quem-impoe-os-limites",
    "source": "Migalhas",
@@ -930,6 +930,24 @@
    "cat": "regras",
    "local": false,
    "img": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470863AT1AP11.jpg?v=20261218160717"
+  },
+  {
+   "title": "Minha Casa, Minha Vida terá juros menores e imóveis de até R$ 290 mil nas Faixas 1 e 2",
+   "url": "https://portas.com.br/noticias/minha-casa-minha-vida-novos-juros-tetos/",
+   "source": "Portas",
+   "date": "2026-12-18T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://uploads.portas.com.br/2026/12/Modelo-corte-foto-Portas-2-1.png"
+  },
+  {
+   "title": "Imóveis atingidos por alagamentos em Suzano terão isenção de IPTU em 2027",
+   "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/18/imoveis-atingidos-por-alagamentos-em-suzano-terao-isencao-de-iptu-em-2027.ghtml",
+   "source": "G1",
+   "date": "2026-12-18T08:00:00Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://s2-g1.glbimg.com/YTL1kZ2_t6zVabK11GaMT1oKClw=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/6/A161iQRNOPxeiBp7hBDw/whatsapp-image-2026-12-17-at-17.19.09.jpeg"
   },
   {
    "title": "Construtora Tenda lança 1,1 mil moradias em Goiânia e atinge R$ 500 milhões em VGV no estado",
@@ -1113,15 +1131,6 @@
    "img": "https://s2-oglobo.glbimg.com/Xsqp-oGW2QnMxmQNtgBMKMdM4QM=/1500x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/I/A/qjq62GQdCPruD9AZJBoA/publicador-api-oglobo-dino-100-250bebea-85a8-4883-9ac4-f0a2a6b23548.jpg-20261216122829"
   },
   {
-   "title": "Governo reduz juros do Minha Casa, Minha Vida e eleva teto dos imóveis",
-   "url": "https://veja.abril.com.br/economia/governo-reduz-juros-do-minha-casa-minha-vida-e-eleva-teto-dos-imoveis/",
-   "source": "VEJA",
-   "date": "2026-12-17T08:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://veja.abril.com.br/wp-content/uploads/2024/05/21995838-high.jpeg.jpg?quality=70&strip=info&resize=1200,630&crop=1"
-  },
-  {
    "title": "Aparecida abre licitação para dois viadutos na BR-153 que devem desafogar o trânsito na Grande Goiânia",
    "url": "https://www.jornalopcao.com.br/ultimas-noticias/aparecida-abre-licitacao-para-dois-viadutos-na-br-153-que-devem-desafogar-o-transito-na-grande-goiania-905936/",
    "source": "Jornal Opção",
@@ -1138,6 +1147,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-11.27.00.jpeg"
+  },
+  {
+   "title": "Governo reduz juros do Minha Casa, Minha Vida e eleva teto dos imóveis",
+   "url": "https://veja.abril.com.br/economia/governo-reduz-juros-do-minha-casa-minha-vida-e-eleva-teto-dos-imoveis/",
+   "source": "VEJA",
+   "date": "2026-12-17T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://veja.abril.com.br/wp-content/uploads/2024/05/21995838-high.jpeg.jpg?quality=70&strip=info&resize=1200,630&crop=1"
   },
   {
    "title": "Decoração de Natal da Praça Tamandaré chega à fase final de montagem – Agência Goiânia Agora de Notícias",
@@ -1339,24 +1357,6 @@
    "cat": "mercado",
    "local": true,
    "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-07.50.41.jpeg"
-  },
-  {
-   "title": "Após chuvas, Anápolis projeta R$ 500 milhões em obras de drenagem para enfrentar alagamentos e deve começar serviços em abril de 2027",
-   "url": "https://www.jornalopcao.com.br/ultimas-noticias/apos-chuvas-anapolis-projeta-r-500-milhoes-em-obras-de-drenagem-para-enfrentar-alagamentos-e-deve-comecar-servicos-em-abril-de-2027-905604/",
-   "source": "Jornal Opção",
-   "date": "2026-12-16T15:08:43Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/16144942/1797432582-whatsapp-image-2026-12-16-at-11-48-23.webp"
-  },
-  {
-   "title": "Prefeitura de Goiânia regulamenta uso de equipamentos de proteção por agentes de trânsito",
-   "url": "https://www.goiania.go.gov.br/agora/prefeitura-de-goiania-regulamenta-uso-de-equipamentos-de-protecao-por-agentes-de-transito",
-   "source": "Goiânia (Prefeitura)",
-   "date": "2026-12-16T15:04:07Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-18.43.06.jpeg"
   }
  ]
 }
