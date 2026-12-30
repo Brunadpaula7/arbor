@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-29T16:56:45Z",
+ "updated": "2026-12-30T01:45:52Z",
  "items": [
+  {
+   "title": "Brasília terá dois pontos facultativos por causa da posse presidencial",
+   "url": "https://aredacao.com.br/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial/",
+   "source": "A Redação",
+   "date": "2026-12-30T01:15:17Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://aredacao.com.br/wp-content/uploads/2026/12/dji_fly_20250212_115148_0014_1739372401067_burst.jpg-300x179.webp"
+  },
+  {
+   "title": "Catalão faz recuperação emergencial em terminal após cratera comprometer estrutura",
+   "url": "https://diariodegoias.com.br/catalao-faz-recuperacao-emergencial-em-terminal-apos-cratera-comprometer-estrutura/560778/",
+   "source": "Diário de Goiás",
+   "date": "2026-12-29T19:00:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/29124722/terminal-catalao.webp"
+  },
+  {
+   "title": "Smoov inaugura novo espaço na Ricardo Paranhos, em Goiânia",
+   "url": "https://stgnews.com.br/smoov-inaugura-novo-espaco-na-ricardo-paranhos-em-goiania/",
+   "source": "STG News",
+   "date": "2026-12-29T18:58:46Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://stgnews.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-14.50.12-1-1.jpeg"
+  },
+  {
+   "title": "Sustentabilidade ganha força no mercado imobiliário em 2027",
+   "url": "https://stgnews.com.br/sustentabilidade-ganha-forca-no-mercado-imobiliario-em-2027/",
+   "source": "STG News",
+   "date": "2026-12-29T18:23:04Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://stgnews.com.br/wp-content/uploads/2026/12/Horta-comunitaria-Brasal-Incorporacoes-1.jpg"
+  },
+  {
+   "title": "Prefeitura de São Paulo divulga calendário do IPTU 2027",
+   "url": "https://prefeitura.sp.gov.br/web/fazenda/w/eg2027",
+   "source": "Prefeitura",
+   "date": "2026-12-29T17:32:08Z",
+   "cat": "regras",
+   "local": false,
+   "img": ""
+  },
+  {
+   "title": "Ecovias Araguaia entrega 60 quilômetros de duplicação na BR-153 entre Goiás e Tocantins",
+   "url": "https://jornalmetropolitan.com.br/rodovia-br-153-duplicacao-goias-tocantins/",
+   "source": "Jornal Metropolitan",
+   "date": "2026-12-29T16:10:05Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/ecovias-araguaia-entrega-60-quilometros-de-duplicacao-na-1798560367674-780x470.webp"
+  },
   {
    "title": "Mabel equipa agentes de trânsito com armas de choque e renova frota em Goiânia",
    "url": "https://diariodegoias.com.br/mabel-equipa-agentes-de-transito-com-armas-de-choque-e-renova-frota-em-goiania/560844/",
@@ -17,7 +71,8 @@
    "date": "2026-12-29T14:48:26Z",
    "cat": "mercado",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Prefeitura de Goiânia avança com obras de recuperação do asfalto na Avenida T-63",
@@ -36,15 +91,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://aredacao.com.br/wp-content/uploads/2026/12/set-3-300x225.jpg"
-  },
-  {
-   "title": "Trânsito de caminhões na Rua da Divisa, Marabá e Alameda Aeroporto está proibido; confira rotas alternativas",
-   "url": "https://diariodegoias.com.br/transito-de-caminhoes-na-rua-da-divisa-maraba-e-alameda-aeroporto-esta-proibido-confira-rotas-alternativas/560791/",
-   "source": "Diário de Goiás",
-   "date": "2026-12-29T13:54:52Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/29134954/set-sinaliza-proibicao-de-trafego-de-veiculos-pesados_set.webp"
   },
   {
    "title": "Crédito imobiliário pela poupança cresce 27% e financia quase 500 mil imóveis em 2026",
@@ -188,7 +234,8 @@
    "date": "2026-12-28T14:09:16Z",
    "cat": "mercado",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Prefeitura de Goiânia avança com recuperação do asfalto da Avenida T-63",
@@ -224,7 +271,8 @@
    "date": "2026-12-27T11:52:04Z",
    "cat": "mercado",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Minha Casa Minha Vida terá juros menores e novas opções de financiamento em 2027",
@@ -799,7 +847,7 @@
    "title": "Desconto do 13º e FGTS: como juntar recursos e comprar seu apartamento MRV",
    "url": "https://www.cnnbrasil.com.br/economia/money/negocios/desconto-do-13o-e-fgts-como-juntar-recursos-e-comprar-seu-apartamento-mrv/",
    "source": "CNN Brasil",
-   "date": "2026-12-19T13:00:28Z",
+   "date": "2026-12-19T08:00:00Z",
    "cat": "financiamento",
    "local": false,
    "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/Grand-Reserva-Paulista-.-Foto-Nitro-Imagens-5.jpg?w=1200&h=630&crop=1"
@@ -950,13 +998,13 @@
    "img": "https://s2-g1.glbimg.com/m4LyWHRxi6Ecf9SGmF-7X4d1Hio=/1520x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/t/YzTLE7SBuddl0cyjrbEQ/render-nativ.jpg"
   },
   {
-   "title": "FGTS amplia valor dos imóveis e reduz juros do Minha Casa, Minha Vida",
-   "url": "https://www.jornalhoraextra.com.br/destaques/fgts-amplia-valor-dos-imoveis-e-reduz-juros-do-minha-casa-minha-vida",
-   "source": "Jornal Hora Extra",
+   "title": "Com metade dos lançamentos imobiliários de SP, Zona Sul ganha novo empreendimento com quase 700 unidades em…",
+   "url": "https://revistakdea360.com.br/noticia/111499/com-metade-dos-lancamentos-imobiliarios-de-sp-zona-sul-ganha-novo-empreendimento-com-quase-700-unidades-em-santo-amaro",
+   "source": "Portal Revista Kdea 360",
    "date": "2026-12-18T08:00:00Z",
-   "cat": "financiamento",
+   "cat": "lancamentos",
    "local": false,
-   "img": "https://www.jornalhoraextra.com.br/wp-content/uploads/2026/12/minhacasa2.jpg"
+   "img": ""
   },
   {
    "title": "Adiamento do início de novas regras de financiamento imobiliário ainda pode ser discutido em 2026, dizem fontes",
@@ -1004,24 +1052,6 @@
    "img": "https://s2-valor-investe.glbimg.com/Lz-aSR2Y7Idx0kEOMWRMh69KYAY=/2000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2020/4/C/1YVBjWSiWp1jS38ofUoA/gettyimages-979070020.jpg"
   },
   {
-   "title": "Juro menor e teto maior no Minha Casa, Minha Vida dão fôlego a construtoras; bancos apontam as favoritas",
-   "url": "https://www.moneytimes.com.br/juro-menor-e-teto-maior-no-minha-casa-minha-vida-dao-folego-a-construtoras-bancos-apontam-as-favoritas/",
-   "source": "Money Times",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://www.moneytimes.com.br/uploads/2026/12/ai-insights-i6qxmoejmai6.jpg"
-  },
-  {
-   "title": "Com metade dos lançamentos imobiliários de SP, Zona Sul ganha novo empreendimento com quase 700 unidades em…",
-   "url": "https://gazetadepinheiros.com.br/noticia/20434/com-metade-dos-lancamentos-imobiliarios-de-sp-zona-sul-ganha-novo-empreendimento-com-quase-700-unidades-em-santo-amaro",
-   "source": "Gazeta de Pinheiros",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": ""
-  },
-  {
    "title": "Setor imobiliário cresce em 2026, mas prevê recuo em 2027",
    "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/18/setor-imobiliario-cresce-em-2026-mas-preve-recuo-em-2027-1.ghtml",
    "source": "Valor Econômico",
@@ -1038,6 +1068,24 @@
    "cat": "regras",
    "local": false,
    "img": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470863AT1AP11.jpg?v=20261218160717"
+  },
+  {
+   "title": "FGTS amplia valor dos imóveis e reduz juros do Minha Casa, Minha Vida",
+   "url": "https://www.jornalhoraextra.com.br/destaques/fgts-amplia-valor-dos-imoveis-e-reduz-juros-do-minha-casa-minha-vida",
+   "source": "Jornal Hora Extra",
+   "date": "2026-12-18T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://www.jornalhoraextra.com.br/wp-content/uploads/2026/12/minhacasa2.jpg"
+  },
+  {
+   "title": "Juro menor e teto maior no Minha Casa, Minha Vida dão fôlego a construtoras; bancos apontam as favoritas",
+   "url": "https://www.moneytimes.com.br/juro-menor-e-teto-maior-no-minha-casa-minha-vida-dao-folego-a-construtoras-bancos-apontam-as-favoritas/",
+   "source": "Money Times",
+   "date": "2026-12-18T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://www.moneytimes.com.br/uploads/2026/12/ai-insights-i6qxmoejmai6.jpg"
   },
   {
    "title": "Minha Casa, Minha Vida terá juros menores e imóveis de até R$ 290 mil nas Faixas 1 e 2",
@@ -1310,52 +1358,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://cdn.jornalopcao.com.br/assets/2026/12/17143749/1797518269-1797355940-praca-ciro-lisita-scaled-1.webp"
-  },
-  {
-   "title": "Prefeitura recebe Ministério das Cidades e articula novos investimentos em habitação",
-   "url": "https://arenadenoticias.com.br/noticia/190052/prefeitura-recebe-ministerio-das-cidades-e-articula-novos-investimentos-em-habitacao",
-   "source": "Arena de Notícias",
-   "date": "2026-12-17T01:44:06Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "",
-   "img_tried": true
-  },
-  {
-   "title": "Nove gols do milésimo: Cristiano Ronaldo marca dois em vitória do Al-Nassr e chega 991 gols na carreira",
-   "url": "https://www.maisgoias.com.br/esportes/futebol/futebol-internacional/nove-gols-milesimo-cristiano-ronaldo-marca-dois-vitoria-al-nassr-chega-991-gols-carreira/",
-   "source": "Mais Goiás",
-   "date": "2026-12-17T01:07:23Z",
-   "cat": "regras",
-   "local": true,
-   "img": "https://www.maisgoias.com.br/wp-content/uploads/2026/12/cristiano-ronaldo-al-nassr-1797469451.webp"
-  },
-  {
-   "title": "Mabel sanciona lei que autoriza empréstimo de R$ 590 milhões para obras de drenagem em Goiânia",
-   "url": "https://www.jornalopcao.com.br/ultimas-noticias/mabel-sanciona-lei-que-autoriza-emprestimo-de-r-590-milhoes-para-obras-de-drenagem-em-goiania-905827/",
-   "source": "Jornal Opção",
-   "date": "2026-12-16T22:26:00Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/04/14113852/1776166731-whatsapp-image-2026-04-13-at-19-11-46.webp"
-  },
-  {
-   "title": "Mabel faz balanço dos dois primeiros anos de gestão e prevê 250 obras para Goiânia",
-   "url": "https://www.diariodeaparecida.com.br/2026/12/16/mabel-faz-balanco-dos-dois-primeiros-anos-de-gestao-e-preve-250-obras-para-goiania/",
-   "source": "Diario de Aparecida",
-   "date": "2026-12-16T22:07:55Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://i0.wp.com/www.diariodeaparecida.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-15.03.30.jpeg?fit=2560%2C1831&ssl=1"
-  },
-  {
-   "title": "30 anos de Trabalho Social em Habitação: conquistas, aprendizados e desafios",
-   "url": "https://www.jornalopcao.com.br/artigo-de-opiniao/30-anos-de-trabalho-social-em-habitacao-conquistas-aprendizados-e-desafios-905813/",
-   "source": "Jornal Opção",
-   "date": "2026-12-16T21:53:39Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://cdn.jornalopcao.com.br/assets/2026/12/16215259/1797457978-whatsapp-image-2026-12-16-at-15-58-50.webp"
   }
  ]
 }
