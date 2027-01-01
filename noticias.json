@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:58:03Z",
+ "updated": "2027-01-01T01:47:18Z",
  "items": [
   {
    "title": "Construtoras planejam lançar mais de 3,1 mil imóveis no ES em 2027",
@@ -17,7 +17,8 @@
    "date": "2026-12-31T14:34:00Z",
    "cat": "cidade",
    "local": true,
-   "img": ""
+   "img": "https://www.diariogoianiense.com.br/uploads/images/2026/12/dnit-prazo-contratual-passa-e-valparaiso-termina-2026-sem-entrega-confirmada1798727710.jpg",
+   "img_tried": true
   },
   {
    "title": "Praça da Juventude em Aparecida de Goiânia terá revitalização e novo CRAS",
@@ -108,15 +109,6 @@
    "cat": "lancamentos",
    "local": false,
    "img": "https://diariodorio.com/_midias/jpg/2026/12/30/1200x675/1_piscina_sobre_a_lagoa_e_o_corcovado-635942.jpg?20261230094500?20261230094500"
-  },
-  {
-   "title": "Mabel acompanha retomada das obras de recapeamento na Avenida Itália, no Jardim Europa",
-   "url": "https://www.goiania.go.gov.br/agora/mabel-acompanha-retomada-das-obras-de-recapeamento-na-avenida-italia-no-jardim-europa",
-   "source": "Goiânia (Prefeitura)",
-   "date": "2026-12-30T12:41:04Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-16.57.11.jpeg"
   },
   {
    "title": "Mabel prevê conclusão de recapeamento da Avenida Itália nesta semana, em Goiânia",
@@ -387,6 +379,15 @@
    "cat": "mercado",
    "local": true,
    "img": "https://daqui.opopular.com.br/image/policy:1.3495878:1798470298/image.jpg?f=3x2"
+  },
+  {
+   "title": "Prefeitura de Goiânia avança com recuperação do asfalto da Avenida T-63; saiba quando irá finalizar",
+   "url": "https://tribunadoplanalto.com.br/prefeitura-de-goiania-avanca-com-recuperacao-do-asfalto-da-avenida-t-63-saiba-quando-ira-finalizar/",
+   "source": "Tribuna do Planalto",
+   "date": "2026-12-28T15:00:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.tribunadoplanalto.com.br/2026/12/28143523/WhatsApp-Image-2026-12-28-at-09.37.42.jpeg"
   },
   {
    "title": "Avenida T-63 recebe obras de recuperação asfáltica e vistoria em Goiânia",
@@ -947,7 +948,8 @@
    "date": "2026-12-21T15:14:00Z",
    "cat": "mercado",
    "local": true,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Minha Casa, Minha Vida eleva teto de imóveis e reduz juros",
@@ -1213,15 +1215,6 @@
    "img": "https://s2-g1.glbimg.com/m4LyWHRxi6Ecf9SGmF-7X4d1Hio=/1520x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/t/YzTLE7SBuddl0cyjrbEQ/render-nativ.jpg"
   },
   {
-   "title": "Com metade dos lançamentos imobiliários de SP, Zona Sul ganha novo empreendimento com quase 700 unidades em…",
-   "url": "https://revistakdea360.com.br/noticia/111499/com-metade-dos-lancamentos-imobiliarios-de-sp-zona-sul-ganha-novo-empreendimento-com-quase-700-unidades-em-santo-amaro",
-   "source": "Portal Revista Kdea 360",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": ""
-  },
-  {
    "title": "SFH: entenda como funciona o Sistema Financeiro de Habitação",
    "url": "https://www.serasa.com.br/credito/blog/sfh/",
    "source": "Serasa",
@@ -1265,6 +1258,15 @@
    "cat": "financiamento",
    "local": false,
    "img": "https://uploads.portas.com.br/2026/12/Modelo-corte-foto-Portas-2-1.png"
+  },
+  {
+   "title": "Com metade dos lançamentos imobiliários de SP, Zona Sul ganha novo empreendimento com quase 700 unidades em…",
+   "url": "https://gazetadepinheiros.com.br/noticia/20434/com-metade-dos-lancamentos-imobiliarios-de-sp-zona-sul-ganha-novo-empreendimento-com-quase-700-unidades-em-santo-amaro",
+   "source": "Gazeta de Pinheiros",
+   "date": "2026-12-18T08:00:00Z",
+   "cat": "lancamentos",
+   "local": false,
+   "img": ""
   },
   {
    "title": "Setor imobiliário cresce em 2026, mas prevê recuo em 2027",
