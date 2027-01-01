@@ -1,6 +1,51 @@
 {
- "updated": "2027-01-01T01:47:18Z",
+ "updated": "2027-01-01T17:05:33Z",
  "items": [
+  {
+   "title": "Em dois anos, 10 mil famílias tiveram seus imóveis regularizados em Goiânia",
+   "url": "https://www.goiania.go.gov.br/agora/em-dois-anos-10-mil-familias-tiveram-seus-imoveis-regularizados-em-goiania",
+   "source": "Goiânia (Prefeitura)",
+   "date": "2027-01-01T17:12:00Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2027/01/WhatsApp-Image-2026-12-30-at-15.07.57.jpeg"
+  },
+  {
+   "title": "Goiânia autoriza R$ 117 milhões para obras em escolas municipais; veja quanto cada unidade receberá",
+   "url": "https://diariodegoias.com.br/goiania-autoriza-r-117-milhoes-para-obras-em-escolas-municipais-veja-quanto-cada-unidade-recebera/561229/",
+   "source": "Diário de Goiás",
+   "date": "2027-01-01T17:00:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2027/01/01110859/goiania-recursos-escolas.webp"
+  },
+  {
+   "title": "Turnê de 15 anos de Zé Neto & Cristiano chega a Goiânia em abril",
+   "url": "https://aredacao.com.br/turne-de-15-anos-de-ze-neto-cristiano-chega-a-goiania-em-abril/",
+   "source": "A Redação",
+   "date": "2027-01-01T15:46:23Z",
+   "cat": "regras",
+   "local": true,
+   "img": "https://aredacao.com.br/wp-content/uploads/2027/01/ze-neto-cristiano-300x198.jpg"
+  },
+  {
+   "title": "Praças e jardins floridos de Goiânia oferecem opções de passeio durante as férias",
+   "url": "https://www.goiania.go.gov.br/agora/pracas-e-jardins-floridos-de-goiania-oferecem-opcoes-de-passeio-durante-as-ferias",
+   "source": "Goiânia (Prefeitura)",
+   "date": "2027-01-01T15:05:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-15.40.36.jpeg"
+  },
+  {
+   "title": "Vale a pena financiar imóvel em 2027? Veja simulações de entrada, parcela e renda",
+   "url": "https://exame.com/mercado-imobiliario/vale-a-pena-financiar-imovel-em-2027-veja-simulacoes-de-entrada-parcela-e-renda/",
+   "source": "Exame",
+   "date": "2027-01-01T14:06:11Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": ""
+  },
   {
    "title": "Construtoras planejam lançar mais de 3,1 mil imóveis no ES em 2027",
    "url": "https://www.agazeta.com.br/imoveis/inovacao/construtoras-planejam-lancar-mais-de-3-1-mil-imoveis-no-es-em-1226",
@@ -17,8 +62,7 @@
    "date": "2026-12-31T14:34:00Z",
    "cat": "cidade",
    "local": true,
-   "img": "https://www.diariogoianiense.com.br/uploads/images/2026/12/dnit-prazo-contratual-passa-e-valparaiso-termina-2026-sem-entrega-confirmada1798727710.jpg",
-   "img_tried": true
+   "img": "https://www.diariogoianiense.com.br/uploads/images/2026/12/dnit-prazo-contratual-passa-e-valparaiso-termina-2026-sem-entrega-confirmada1798727710.jpg"
   },
   {
    "title": "Praça da Juventude em Aparecida de Goiânia terá revitalização e novo CRAS",
@@ -63,7 +107,8 @@
    "date": "2026-12-30T19:11:23Z",
    "cat": "mercado",
    "local": false,
-   "img": ""
+   "img": "",
+   "img_tried": true
   },
   {
    "title": "Preços de imóveis sobem 11,12% em 12 meses; Goiânia teve alta de só 0,08% em novembro",
@@ -156,6 +201,15 @@
    "img": "https://ohoje.com/wp-content/uploads/2026/12/capa-43.webp"
   },
   {
+   "title": "ATÉ 30 DE DEZEMBRO Programa Meu Imóvel Legal garante desconto de 25% no ITBI em Cabedelo",
+   "url": "https://cabedelo.pb.gov.br/programa-meu-imovel-legal-garante-desconto-de-25-no-itbi-em-cabedelo/",
+   "source": "Prefeitura de Cabedelo - PB",
+   "date": "2026-12-30T08:00:00Z",
+   "cat": "regras",
+   "local": false,
+   "img": "https://cabedelo.pb.gov.br/wp-content/uploads/2026/11/imovel-legal-02.png"
+  },
+  {
    "title": "Brasília terá dois pontos facultativos por causa da posse presidencial",
    "url": "https://aredacao.com.br/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial/",
    "source": "A Redação",
@@ -174,6 +228,15 @@
    "img": "https://www.enquantoissoemgoias.com/arquivos/noticias/5194/morar-no-centro-goiania-vai-ajudar-a-pagar-aluguel-por-ate-3-anos-inscricoes-em-janeiro.jpg"
   },
   {
+   "title": "Prazo para atualizar dados de imóveis em Goiânia e evitar exigência do Habite-se termina nesta quarta-feira",
+   "url": "https://www.cbngoiania.com.br/tarde-cbn/prazo-para-atualizar-dados-de-imoveis-em-goiania-e-evitar-exigencia-do-habite-se-termina-nesta-quarta-feira-1.3496384",
+   "source": "CBN Goiânia",
+   "date": "2026-12-29T22:10:12Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://www.cbngoiania.com.br/image/policy:1.3461427:1795014909/image.jpg?f=3x2"
+  },
+  {
    "title": "Smoov inaugura novo espaço na Ricardo Paranhos, em Goiânia",
    "url": "https://stgnews.com.br/smoov-inaugura-novo-espaco-na-ricardo-paranhos-em-goiania/",
    "source": "STG News",
@@ -181,15 +244,6 @@
    "cat": "cidade",
    "local": true,
    "img": "https://stgnews.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-14.50.12-1-1.jpeg"
-  },
-  {
-   "title": "Sustentabilidade ganha força no mercado imobiliário em 2027",
-   "url": "https://stgnews.com.br/sustentabilidade-ganha-forca-no-mercado-imobiliario-em-2027/",
-   "source": "STG News",
-   "date": "2026-12-29T18:23:04Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://stgnews.com.br/wp-content/uploads/2026/12/Horta-comunitaria-Brasal-Incorporacoes-1.jpg"
   },
   {
    "title": "Tributação do setor imobiliário e impactos da reforma tributária",
@@ -336,6 +390,15 @@
    "img": ""
   },
   {
+   "title": "Sustentabilidade ganha força no mercado imobiliário em 2027",
+   "url": "https://stgnews.com.br/sustentabilidade-ganha-forca-no-mercado-imobiliario-em-2027/",
+   "source": "Portal Revista Kdea 360",
+   "date": "2026-12-28T19:51:40Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://stgnews.com.br/wp-content/uploads/2026/12/Horta-comunitaria-Brasal-Incorporacoes-1.jpg"
+  },
+  {
    "title": "Prefeitura de Goiânia intensifica obras de recapeamento na Avenida T-63",
    "url": "https://jornalmetropolitan.com.br/obras-asfalto-avenida-t63-goiania/",
    "source": "Jornal Metropolitan",
@@ -428,7 +491,7 @@
   {
    "title": "Prefeitura de Goiânia avança com recuperação do asfalto da Avenida T-63",
    "url": "https://www.goiania.go.gov.br/agora/prefeitura-de-goiania-avanca-com-recuperacao-do-asfalto-da-avenida-t-63",
-   "source": "Goiania",
+   "source": "Prefeitura de Goiânia",
    "date": "2026-12-28T13:59:57Z",
    "cat": "cidade",
    "local": true,
@@ -452,15 +515,6 @@
    "cat": "mercado",
    "local": true,
    "img": "https://onzedemaio.com.br/wp-content/uploads/2026/12/Daniel-Vilela-entrega-casas-em-Jatai_Hegon-Correa.jpeg"
-  },
-  {
-   "title": "Comurg planta 610 mil mudas ornamentais e prepara expansão do Projeto Florescer em Goiânia",
-   "url": "https://www.goiania.go.gov.br/agora/comurg-planta-610-mil-mudas-ornamentais-e-prepara-expansao-do-projeto-florescer-em-goiania",
-   "source": "Portal Serra Dourada News",
-   "date": "2026-12-27T12:17:07Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.14.53.jpeg"
   },
   {
    "title": "Casa Paulista supera meio milhão de atendimentos habitacionais viabilizados em 4 anos, com 387 mil já concluídos",
@@ -518,6 +572,15 @@
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/goiania-recebe-610-mil-mudas-ornamentais-e-planeja-expan-1798305666796-780x470.jpg"
   },
   {
+   "title": "Comurg planta 610 mil mudas ornamentais e prepara expansão do Projeto Florescer em Goiânia",
+   "url": "https://www.goiania.go.gov.br/agora/comurg-planta-610-mil-mudas-ornamentais-e-prepara-expansao-do-projeto-florescer-em-goiania",
+   "source": "Prefeitura de Goiânia",
+   "date": "2026-12-26T16:48:29Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.14.53.jpeg"
+  },
+  {
    "title": "Governo de Goiás já entregou mais de 4 mil escrituras gratuitas de moradias a custo zero",
    "url": "https://aredacao.com.br/governo-de-goias-ja-entregou-mais-de-4-mil-escrituras-gratuitas-de-moradias-a-custo-zero/",
    "source": "A Redação",
@@ -552,6 +615,15 @@
    "cat": "regras",
    "local": true,
    "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/2026/12/25175347/rio-quente-resorts-7.webp"
+  },
+  {
+   "title": "Goiânia inaugura estação para 40 ônibus a gás e biometano por dia, com estrutura para 500",
+   "url": "https://brasildotrecho.com.br/2026/12/goiania-inaugura-estacao-que-pode-abastecer-500-onibus-com-gas-e-biometano-por-dia/",
+   "source": "Brasil do Trecho",
+   "date": "2026-12-25T18:11:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://i0.wp.com/portalunibus.com.br/wp-content/uploads/2026/12/Goiania-inaugura-estacao-de-abastecimento-para-atender-500-onibus-a-biometano-por-dia.jpg?crop=42,55,58,33&resize=1280,720"
   },
   {
    "title": "Saneago será multada por atraso em obra de bombeamento de água em Goiânia",
@@ -608,15 +680,6 @@
    "img": "https://curtamais.com.br/goiania/wp-content/uploads/sites/2/2026/12/Casa-contemporanea-com-jardim-ensolarado.webp"
   },
   {
-   "title": "Governo autoriza mais 2,5 mil moradias do Minha Casa, Minha Vida em 23 municípios",
-   "url": "https://agenciagov.ebc.com.br/noticias/202612/mais-2-507-moradias-em-23-municipios",
-   "source": "Agência Gov",
-   "date": "2026-12-24T14:44:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://agenciagov.ebc.com.br/noticias/202612/mais-2-507-moradias-em-23-municipios/@@download/image/70c4f039-d977-4552-a845-05d8efe0862a.jpeg"
-  },
-  {
    "title": "Prefeitura de Goiânia contabiliza R$ 1,204 bilhão em carteira de licitações de obras e serviços",
    "url": "https://www.folhadegoias.info/goiania-1204-bilhao-carteira-licitacoes-obras-servicos.html",
    "source": "Folha de Goiás",
@@ -653,6 +716,15 @@
    "img": "https://www.rotajuridica.com.br/wp-content/themes/rota/assets/img/compartilhar.jpg"
   },
   {
+   "title": "Governo autoriza mais 2,5 mil moradias do Minha Casa, Minha Vida em 23 municípios",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/mais-2-507-moradias-em-23-municipios",
+   "source": "Agência Gov",
+   "date": "2026-12-24T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://agenciagov.ebc.com.br/noticias/202612/mais-2-507-moradias-em-23-municipios/@@download/image/70c4f039-d977-4552-a845-05d8efe0862a.jpeg"
+  },
+  {
    "title": "As crianças não compram, mas mandam na hora de escolher um imóvel",
    "url": "https://expresso360.com.br/as-criancas-nao-compram-mas-mandam-na-hora-de-escolher-um-imovel/",
    "source": "Expresso 360",
@@ -660,15 +732,6 @@
    "cat": "mercado",
    "local": false,
    "img": "https://expresso360.com.br/wp-content/uploads/2026/12/site-o-hoje-3-1024x683.png"
-  },
-  {
-   "title": "Financiamento imobiliário com recursos da poupança cresce 27% em novembro, diz Abecip",
-   "url": "https://valor.globo.com/financas/noticia/2026/12/23/financiamento-imobilirio-com-recursos-da-poupana-cresce-27-pontos-percentuais-em-novembro-diz-abecip.ghtml",
-   "source": "Valor Econômico",
-   "date": "2026-12-23T19:02:33Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://s2-valor.glbimg.com/zrtJ-XZlpYS2meaYAs4loDmpC8A=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/D/U/uXFyJWR5m2Caz5gb68cQ/maria-ziegler-jjnzg7vbfms-unsplash.jpg"
   },
   {
    "title": "Goiano cria primeiro plano de saúde holística do Brasil, que reúne 500 terapeutas e oferece sessões a partir de R$ 58",
@@ -725,6 +788,15 @@
    "img": "https://cdn.administradores.com.br/app/uploads/2026/12/22210755/hglwfa4kj_o.jpg"
   },
   {
+   "title": "Financiamento imobiliário com recursos da poupança cresce 27% em novembro, diz Abecip",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/23/financiamento-imobilirio-com-recursos-da-poupana-cresce-27-pontos-percentuais-em-novembro-diz-abecip.ghtml",
+   "source": "Valor Econômico",
+   "date": "2026-12-23T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://s2-valor.glbimg.com/zrtJ-XZlpYS2meaYAs4loDmpC8A=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/D/U/uXFyJWR5m2Caz5gb68cQ/maria-ziegler-jjnzg7vbfms-unsplash.jpg"
+  },
+  {
    "title": "Copacabana e Ipanema vão ganhar 173 apartamentos de incorporadora criada por ex-executivos do Opportunity",
    "url": "https://diariodorio.com/economia/mercado-imobiliario/2026/12/23/copacabana-e-ipanema-vao-ganhar-173-apartamentos-de-incorporadora-criada-por-ex-executivos-do-opportunity.html",
    "source": "Diário do Rio",
@@ -777,15 +849,6 @@
    "cat": "mercado",
    "local": false,
    "img": "https://www.portalin.com.br/wp-content/uploads/2026/04/vista-aerea-de-sao-paulo.jpg"
-  },
-  {
-   "title": "Mercado imobiliário de luxo em 2027: menor ritmo de lançamentos e compradores mais seletivos devem orientar o setor",
-   "url": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/mercado-imobiliario-de-luxo-em-2027-menor-ritmo-de-lancamentos-e-compradores-mais-seletivos-devem-orientar-o-setor-1.ghtml",
-   "source": "Valor Econômico",
-   "date": "2026-12-22T21:00:08Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png"
   },
   {
    "title": "Com investimento de R$ 90 milhões, shopping do Daia, em Anápolis, terá mais de 80 lojas e deve ser inaugurado em 2029",
@@ -851,6 +914,15 @@
    "img": "https://www.legisweb.com.br/img/noticias/ir-contribuicoes.jpg"
   },
   {
+   "title": "Minha Casa, Minha Vida: as mudanças no programa que afetam quem pretende comprar um imóvel",
+   "url": "https://veja.abril.com.br/economia/minha-casa-minha-vida-as-mudancas-no-programa-que-afetam-quem-pretende-comprar-um-imovel/",
+   "source": "VEJA",
+   "date": "2026-12-22T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://veja.abril.com.br/wp-content/uploads/2026/04/55051807141_71998cd76d_o_0.jpg?quality=70&strip=info&resize=1200,630&crop=1"
+  },
+  {
    "title": "Minha Casa, Minha Vida em 2027: o que muda nos limites dos imóveis e nas taxas de juros",
    "url": "https://www.cnnbrasil.com.br/economia/money/negocios/minha-casa-minha-vida-em-2027-o-que-muda-nos-limites-dos-imoveis-e-nas-taxas-de-juros/",
    "source": "CNN Brasil",
@@ -860,13 +932,13 @@
    "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2120/12/Minha-Casa-Minha-Vida-em-2027.jpg?w=1200&h=630&crop=1"
   },
   {
-   "title": "Minha Casa, Minha Vida: as mudanças no programa que afetam quem pretende comprar um imóvel",
-   "url": "https://veja.abril.com.br/economia/minha-casa-minha-vida-as-mudancas-no-programa-que-afetam-quem-pretende-comprar-um-imovel/",
-   "source": "VEJA",
+   "title": "Mercado imobiliário de luxo em 2027: menor ritmo de lançamentos e compradores mais seletivos devem orientar o setor",
+   "url": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/mercado-imobiliario-de-luxo-em-2027-menor-ritmo-de-lancamentos-e-compradores-mais-seletivos-devem-orientar-o-setor-1.ghtml",
+   "source": "Valor Econômico",
    "date": "2026-12-22T08:00:00Z",
-   "cat": "financiamento",
+   "cat": "lancamentos",
    "local": false,
-   "img": "https://veja.abril.com.br/wp-content/uploads/2026/04/55051807141_71998cd76d_o_0.jpg?quality=70&strip=info&resize=1200,630&crop=1"
+   "img": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png"
   },
   {
    "title": "Central Praia supera 50% das vendas e impulsiona mercado imobiliário em Grussaí",
@@ -970,13 +1042,13 @@
    "img": "https://www.gov.br/cidades/pt-br/assuntos/noticias-1/noticia-mcid-n-2477/15-05-2025_mcmv_linhares_es_-zackstencil_72-compactado.jpg/@@images/51f38171-badf-462c-9659-74e5b01644a0.jpeg"
   },
   {
-   "title": "Banco do Brasil (BBAS3) coloca 75 imóveis à venda e pretende comercializar até 800 antes do fim do ano",
-   "url": "https://www.moneytimes.com.br/banco-do-brasil-bbsa3-coloca-75-imoveis-a-venda-e-pretende-comercializar-ate-800-antes-do-fim-do-ano/",
-   "source": "Money Times",
+   "title": "FIIs compram recorde de R$ 32,2 bi em imóveis em 2026, com galpões em falta",
+   "url": "https://www.infomoney.com.br/onde-investir/fiis-batem-recorde-de-compras-em-mercado-imobiliario-aquecido-diz-cbre/",
+   "source": "InfoMoney",
    "date": "2026-12-21T08:00:00Z",
    "cat": "mercado",
    "local": false,
-   "img": "https://www.moneytimes.com.br/uploads/2026/08/banco-do-brasil-bb-seguridade.jpg"
+   "img": "https://www.infomoney.com.br/wp-content/uploads/2019/10/33481_2_L.jpg"
   },
   {
    "title": "Em reunião promovida pela CBIC, Ministério das Cidades projeta 3 milhões de contratações no Minha Casa, Minha Vida",
@@ -995,6 +1067,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://cdn.jornalopcao.com.br/assets/2026/12/21230901/1797894539-5667be52-6838-4d9a-90b7-b018d8f1f68f.webp"
+  },
+  {
+   "title": "Banco do Brasil (BBAS3) coloca 75 imóveis à venda e pretende comercializar até 800 antes do fim do ano",
+   "url": "https://www.moneytimes.com.br/banco-do-brasil-bbsa3-coloca-75-imoveis-a-venda-e-pretende-comercializar-ate-800-antes-do-fim-do-ano/",
+   "source": "Money Times",
+   "date": "2026-12-21T08:00:00Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://www.moneytimes.com.br/uploads/2026/08/banco-do-brasil-bb-seguridade.jpg"
   },
   {
    "title": "Cristiano Ronaldo tem gol anulado, mas leva Al-Nassr à final da Supercopa Saudita",
@@ -1215,6 +1296,15 @@
    "img": "https://s2-g1.glbimg.com/m4LyWHRxi6Ecf9SGmF-7X4d1Hio=/1520x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/t/YzTLE7SBuddl0cyjrbEQ/render-nativ.jpg"
   },
   {
+   "title": "Com metade dos lançamentos imobiliários de SP, Zona Sul ganha novo empreendimento com quase 700 unidades em…",
+   "url": "https://revistakdea360.com.br/noticia/111499/com-metade-dos-lancamentos-imobiliarios-de-sp-zona-sul-ganha-novo-empreendimento-com-quase-700-unidades-em-santo-amaro",
+   "source": "Portal Revista Kdea 360",
+   "date": "2026-12-18T08:00:00Z",
+   "cat": "lancamentos",
+   "local": false,
+   "img": ""
+  },
+  {
    "title": "SFH: entenda como funciona o Sistema Financeiro de Habitação",
    "url": "https://www.serasa.com.br/credito/blog/sfh/",
    "source": "Serasa",
@@ -1222,15 +1312,6 @@
    "cat": "financiamento",
    "local": false,
    "img": "https://cdn.builder.io/api/v1/image/assets%2Fb212bb18f00a40869a6cd42f77cbeefc%2F6250421412bb4732a8c321988e359f8c"
-  },
-  {
-   "title": "Mudanças no Minha Casa, Minha Vida impulsionam ações de incorporadoras. Veja quais são as mais beneficiadas",
-   "url": "https://investnews.com.br/investimentos/mudancas-no-minha-casa-minha-vida-impulsionam-acoes-de-incorporadoras-veja-quais-sao-as-mais-beneficiadas/",
-   "source": "InvestNews",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://media.investnews.com.br/uploads/2023/08/foto-aproximada-de-uma-pessoa-pensando-em-comprar-ou-vender-uma-casa-1200x630.jpg"
   },
   {
    "title": "Novo crédito imobiliário 2025: entenda como vai funcionar",
@@ -1251,6 +1332,15 @@
    "img": "https://cdn.builder.io/api/v1/image/assets%2Fb212bb18f00a40869a6cd42f77cbeefc%2Ffc83cdbf2bf048f9a91fb661544b5d60"
   },
   {
+   "title": "Mudanças no Minha Casa, Minha Vida impulsionam ações de incorporadoras. Veja quais são as mais beneficiadas",
+   "url": "https://investnews.com.br/investimentos/mudancas-no-minha-casa-minha-vida-impulsionam-acoes-de-incorporadoras-veja-quais-sao-as-mais-beneficiadas/",
+   "source": "InvestNews",
+   "date": "2026-12-18T08:00:00Z",
+   "cat": "lancamentos",
+   "local": false,
+   "img": "https://media.investnews.com.br/uploads/2023/08/foto-aproximada-de-uma-pessoa-pensando-em-comprar-ou-vender-uma-casa-1200x630.jpg"
+  },
+  {
    "title": "Minha Casa, Minha Vida terá juros menores e imóveis de até R$ 290 mil nas Faixas 1 e 2",
    "url": "https://portas.com.br/noticias/minha-casa-minha-vida-novos-juros-tetos/",
    "source": "Portas",
@@ -1260,15 +1350,6 @@
    "img": "https://uploads.portas.com.br/2026/12/Modelo-corte-foto-Portas-2-1.png"
   },
   {
-   "title": "Com metade dos lançamentos imobiliários de SP, Zona Sul ganha novo empreendimento com quase 700 unidades em…",
-   "url": "https://gazetadepinheiros.com.br/noticia/20434/com-metade-dos-lancamentos-imobiliarios-de-sp-zona-sul-ganha-novo-empreendimento-com-quase-700-unidades-em-santo-amaro",
-   "source": "Gazeta de Pinheiros",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": ""
-  },
-  {
    "title": "Setor imobiliário cresce em 2026, mas prevê recuo em 2027",
    "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/18/setor-imobiliario-cresce-em-2026-mas-preve-recuo-em-2027-1.ghtml",
    "source": "Valor Econômico",
@@ -1276,87 +1357,6 @@
    "cat": "mercado",
    "local": false,
    "img": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg"
-  },
-  {
-   "title": "Inteligência artificial no Registro de Imóveis: Quem impõe os limites à máquina?",
-   "url": "https://www.migalhas.com.br/depeso/470863/inteligencia-artificial-no-registro-de-imoveis-quem-impoe-os-limites",
-   "source": "Migalhas",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://medproc.migalhas.com.br/author.jpg._PROC_AC470863AT1AP11.jpg?v=20261218160717"
-  },
-  {
-   "title": "Minha Casa, Minha Vida: quem poderá financiar imóveis de maior valor ou pagar menos juros em 2027?",
-   "url": "https://valorinveste.globo.com/produtos/imoveis/noticia/2026/12/18/minha-casa-minha-vida-quem-podera-financiar-imoveis-de-maior-valor-ou-pagar-menos-juros-em-2027.ghtml",
-   "source": "Valor Investe",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://s2-valor-investe.glbimg.com/Lz-aSR2Y7Idx0kEOMWRMh69KYAY=/2000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2020/4/C/1YVBjWSiWp1jS38ofUoA/gettyimages-979070020.jpg"
-  },
-  {
-   "title": "FGTS amplia valor dos imóveis e reduz juros do Minha Casa, Minha Vida",
-   "url": "https://www.jornalhoraextra.com.br/destaques/fgts-amplia-valor-dos-imoveis-e-reduz-juros-do-minha-casa-minha-vida",
-   "source": "Jornal Hora Extra",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://www.jornalhoraextra.com.br/wp-content/uploads/2026/12/minhacasa2.jpg"
-  },
-  {
-   "title": "Adiamento do início de novas regras de financiamento imobiliário ainda pode ser discutido em 2026, dizem fontes",
-   "url": "https://valor.globo.com/financas/noticia/2026/12/18/adiamento-do-inicio-de-novas-regras-de-financiamento-imobiliario-ainda-pode-ser-discutido-em-2026-dizem-fontes.ghtml",
-   "source": "Valor Econômico",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://s2-valor.glbimg.com/U5QkyMVLt5DHnj21-8k63DwL4n8=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2021/y/Z/hhmSjhSqA04kVhBbLBNQ/money-2724245-1920.jpg"
-  },
-  {
-   "title": "Juro menor e teto maior no Minha Casa, Minha Vida dão fôlego a construtoras; bancos apontam as favoritas",
-   "url": "https://www.moneytimes.com.br/juro-menor-e-teto-maior-no-minha-casa-minha-vida-dao-folego-a-construtoras-bancos-apontam-as-favoritas/",
-   "source": "Money Times",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://www.moneytimes.com.br/uploads/2026/12/ai-insights-i6qxmoejmai6.jpg"
-  },
-  {
-   "title": "Imóveis atingidos por alagamentos em Suzano terão isenção de IPTU em 2027",
-   "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/18/imoveis-atingidos-por-alagamentos-em-suzano-terao-isencao-de-iptu-em-2027.ghtml",
-   "source": "G1",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "regras",
-   "local": false,
-   "img": "https://s2-g1.glbimg.com/YTL1kZ2_t6zVabK11GaMT1oKClw=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/6/A161iQRNOPxeiBp7hBDw/whatsapp-image-2026-12-17-at-17.19.09.jpeg"
-  },
-  {
-   "title": "Construtora Tenda lança 1,1 mil moradias em Goiânia e atinge R$ 500 milhões em VGV no estado",
-   "url": "https://brasilinovador.com.br/construtora-tenda-lanca-11-mil-moradias-em-goiania-e-atinge-r-500-milhoes-em-vgv-no-estado/",
-   "source": "Brasil Inovador",
-   "date": "2026-12-18T02:00:09Z",
-   "cat": "lancamentos",
-   "local": true,
-   "img": "https://brasilinovador.com.br/wp-content/uploads/2026/09/brasil-inovador-11.jpg"
-  },
-  {
-   "title": "Múltipla estreia no segmento corporativo e mira R$ 1 bilhão em VGV",
-   "url": "https://www.portalin.com.br/in-estate/multipla-estreia-no-segmento-corporativo-e-mira-r-1-bilhao-em-vgv/",
-   "source": "Portal IN - Pompeu Vasconcelos",
-   "date": "2026-12-18T00:21:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://www.portalin.com.br/wp-content/uploads/2026/12/botanic-corporate.jpeg"
-  },
-  {
-   "title": "Câmara aprova projeto para reduzir desperdício na construção civil em Goiânia",
-   "url": "https://ohoje.com/2026/12/17/camara-aprova-projeto-para-reduzir-desperdicio-na-construcao-civil-em-goiania/",
-   "source": "O Hoje",
-   "date": "2026-12-17T23:36:24Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://ohoje.com/wp-content/uploads/2026/12/foto-politica-9d58cd-1200px.webp"
   }
  ]
 }
