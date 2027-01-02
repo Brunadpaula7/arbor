@@ -1,6 +1,33 @@
 {
- "updated": "2027-01-02T01:48:53Z",
+ "updated": "2027-01-02T15:57:59Z",
  "items": [
+  {
+   "title": "Cine Cultura inaugura programação de 2027 com estreia do filme belga ‘Covarde’",
+   "url": "https://aredacao.com.br/cine-cultura-inaugura-programacao-de-2027-com-estreia-do-filme-belga-covarde/",
+   "source": "A Redação",
+   "date": "2027-01-02T15:01:22Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://aredacao.com.br/wp-content/uploads/2027/01/1-Coward_©AlineBoyen_theReunion_8-6-300x225.jpg"
+  },
+  {
+   "title": "Prefeitura de Goiânia entrega revitalização de parques para o lazer de fim de ano",
+   "url": "https://jornalmetropolitan.com.br/prefeitura-goiania-revitaliza-parques-lazer/",
+   "source": "Jornal Metropolitan",
+   "date": "2027-01-02T12:12:14Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2027/01/prefeitura-de-goiania-entrega-revitalizacao-de-parques-p-1798891627661-780x470.jpg"
+  },
+  {
+   "title": "Parques renovados são opções de lazer neste fim de ano em Goiânia",
+   "url": "https://www.goiania.go.gov.br/agora/parques-renovados-sao-opcoes-de-lazer-neste-fim-de-ano-em-goiania",
+   "source": "Goiânia (Prefeitura)",
+   "date": "2027-01-02T11:05:00Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://www.goiania.go.gov.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-15.04.02.jpeg"
+  },
   {
    "title": "Aparecida de Goiânia planeja pavimentar 47 bairros e construir viadutos em 2027",
    "url": "https://jornalmetropolitan.com.br/aparecida-goiania-obras-infraestrutura-2027/",
@@ -9,6 +36,15 @@
    "cat": "cidade",
    "local": true,
    "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2027/01/aparecida-de-goiania-planeja-pavimentar-47-bairros-e-con-1798830968486-780x470.webp"
+  },
+  {
+   "title": "Goiânia regulariza 10 mil imóveis em dois anos de gestão de Sandro Mabel",
+   "url": "https://jornalmetropolitan.com.br/habitacao-goiania-regulariza-10-mil-imoveis-gestao-sandro-mabel/",
+   "source": "Jornal Metropolitan",
+   "date": "2027-01-01T18:07:18Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2027/01/goiania-regulariza-10-mil-imoveis-em-dois-anos-de-gestao-1798826651198-780x470.jpg"
   },
   {
    "title": "TJ/GO valida uso da Tabela Price em contrato de compra de imóvel",
@@ -63,6 +99,15 @@
    "cat": "financiamento",
    "local": false,
    "img": ""
+  },
+  {
+   "title": "Em 2 anos, plano de mobilidade para Goiânia teve altos e baixos",
+   "url": "https://opopular.com.br/cidades/em-2-anos-plano-de-mobilidade-para-goiania-teve-altos-e-baixos-1.3497322",
+   "source": "O Popular",
+   "date": "2026-12-31T21:56:10Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://opopular.com.br/image/policy:1.3497321:1798848973/image.jpg"
   },
   {
    "title": "Construtoras planejam lançar mais de 3,1 mil imóveis no ES em 2027",
@@ -518,7 +563,7 @@
   {
    "title": "Prefeitura de Goiânia avança com recuperação do asfalto da Avenida T-63",
    "url": "https://www.goiania.go.gov.br/agora/prefeitura-de-goiania-avanca-com-recuperacao-do-asfalto-da-avenida-t-63",
-   "source": "Prefeitura de Goiânia",
+   "source": "Goiania",
    "date": "2026-12-28T13:59:57Z",
    "cat": "cidade",
    "local": true,
@@ -601,7 +646,7 @@
   {
    "title": "Comurg planta 610 mil mudas ornamentais e prepara expansão do Projeto Florescer em Goiânia",
    "url": "https://www.goiania.go.gov.br/agora/comurg-planta-610-mil-mudas-ornamentais-e-prepara-expansao-do-projeto-florescer-em-goiania",
-   "source": "Prefeitura de Goiânia",
+   "source": "Goiania",
    "date": "2026-12-26T16:48:29Z",
    "cat": "cidade",
    "local": true,
@@ -683,7 +728,7 @@
    "title": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
    "url": "https://economia.uol.com.br/noticias/redacao/2026/12/25/juros-ainda-altos-em-2027-financiar-imovel-agora-ou-esperar-a-selic-cair.ghtm",
    "source": "UOL Economia",
-   "date": "2026-12-25T08:30:00Z",
+   "date": "2026-12-25T08:00:00Z",
    "cat": "financiamento",
    "local": false,
    "img": "https://conteudo.imguol.com.br/c/entretenimento/8f/2024/09/09/calculadora-fazendo-contas-dinheiro-financas-1725918802101_v2_615x300.png"
@@ -716,15 +761,6 @@
    "img": "https://cdn.diariodegoias.com.br/wp-content/uploads/1781127333/2026/04/entrevista-eliane-simonini-reproducao.webp"
   },
   {
-   "title": "MINHA CASA, MINHA VIDA: Prefeitura divulga listas dos contemplados com as moradias do Carvalho I e II",
-   "url": "https://www.barradogarcas.mt.gov.br/Imprensa/Noticias/Minha-casa-minha-vida-prefeitura-divulga-listas-dos-contemplados-com-as-moradias-do-carvalho-i-e-ii-6155/",
-   "source": "Prefeitura Municipal de Barra do Garças",
-   "date": "2026-12-24T11:30:07Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://www.barradogarcas.mt.gov.br/fotos_bancoimagens/17086.jpeg"
-  },
-  {
    "title": "Liminar determina que Equatorial conclua em 30 dias obra de rede elétrica que impede entrega de imóveis",
    "url": "https://www.rotajuridica.com.br/liminar-determina-que-equatorial-conclua-em-30-dias-obra-de-rede-eletrica-que-impede-entrega-de-imoveis/",
    "source": "Rota Jurídica",
@@ -734,15 +770,6 @@
    "img": "https://www.rotajuridica.com.br/wp-content/themes/rota/assets/img/compartilhar.jpg"
   },
   {
-   "title": "Prêmio da Mega da Virada compraria 206 imóveis de luxo no Aldeia do Vale, em Goiânia",
-   "url": "https://curtamais.com.br/goiania/mega-da-virada-luxo-goiania/",
-   "source": "Curta Mais - Goiânia",
-   "date": "2026-12-24T08:00:00Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://curtamais.com.br/goiania/wp-content/uploads/sites/2/2026/12/Casa-contemporanea-com-jardim-ensolarado.webp"
-  },
-  {
    "title": "Governo autoriza mais 2,5 mil moradias do Minha Casa, Minha Vida em 23 municípios",
    "url": "https://agenciagov.ebc.com.br/noticias/202612/mais-2-507-moradias-em-23-municipios",
    "source": "Agência Gov",
@@ -750,6 +777,24 @@
    "cat": "financiamento",
    "local": false,
    "img": "https://agenciagov.ebc.com.br/noticias/202612/mais-2-507-moradias-em-23-municipios/@@download/image/70c4f039-d977-4552-a845-05d8efe0862a.jpeg"
+  },
+  {
+   "title": "MINHA CASA, MINHA VIDA: Prefeitura divulga listas dos contemplados com as moradias do Carvalho I e II",
+   "url": "https://www.barradogarcas.mt.gov.br/Imprensa/Noticias/Minha-casa-minha-vida-prefeitura-divulga-listas-dos-contemplados-com-as-moradias-do-carvalho-i-e-ii-6155/",
+   "source": "Prefeitura Municipal de Barra do Garças",
+   "date": "2026-12-24T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://www.barradogarcas.mt.gov.br/fotos_bancoimagens/17086.jpeg"
+  },
+  {
+   "title": "Prêmio da Mega da Virada compraria 206 imóveis de luxo no Aldeia do Vale, em Goiânia",
+   "url": "https://curtamais.com.br/goiania/mega-da-virada-luxo-goiania/",
+   "source": "Curta Mais - Goiânia",
+   "date": "2026-12-24T08:00:00Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://curtamais.com.br/goiania/wp-content/uploads/sites/2/2026/12/Casa-contemporanea-com-jardim-ensolarado.webp"
   },
   {
    "title": "As crianças não compram, mas mandam na hora de escolher um imóvel",
@@ -941,15 +986,6 @@
    "img": "https://www.legisweb.com.br/img/noticias/ir-contribuicoes.jpg"
   },
   {
-   "title": "Minha Casa, Minha Vida: as mudanças no programa que afetam quem pretende comprar um imóvel",
-   "url": "https://veja.abril.com.br/economia/minha-casa-minha-vida-as-mudancas-no-programa-que-afetam-quem-pretende-comprar-um-imovel/",
-   "source": "VEJA",
-   "date": "2026-12-22T08:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://veja.abril.com.br/wp-content/uploads/2026/04/55051807141_71998cd76d_o_0.jpg?quality=70&strip=info&resize=1200,630&crop=1"
-  },
-  {
    "title": "Minha Casa, Minha Vida em 2027: o que muda nos limites dos imóveis e nas taxas de juros",
    "url": "https://www.cnnbrasil.com.br/economia/money/negocios/minha-casa-minha-vida-em-2027-o-que-muda-nos-limites-dos-imoveis-e-nas-taxas-de-juros/",
    "source": "CNN Brasil",
@@ -959,6 +995,15 @@
    "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2120/12/Minha-Casa-Minha-Vida-em-2027.jpg?w=1200&h=630&crop=1"
   },
   {
+   "title": "Minha Casa, Minha Vida: as mudanças no programa que afetam quem pretende comprar um imóvel",
+   "url": "https://veja.abril.com.br/economia/minha-casa-minha-vida-as-mudancas-no-programa-que-afetam-quem-pretende-comprar-um-imovel/",
+   "source": "VEJA",
+   "date": "2026-12-22T08:00:00Z",
+   "cat": "financiamento",
+   "local": false,
+   "img": "https://veja.abril.com.br/wp-content/uploads/2026/04/55051807141_71998cd76d_o_0.jpg?quality=70&strip=info&resize=1200,630&crop=1"
+  },
+  {
    "title": "Mercado imobiliário de luxo em 2027: menor ritmo de lançamentos e compradores mais seletivos devem orientar o setor",
    "url": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/mercado-imobiliario-de-luxo-em-2027-menor-ritmo-de-lancamentos-e-compradores-mais-seletivos-devem-orientar-o-setor-1.ghtml",
    "source": "Valor Econômico",
@@ -966,6 +1011,15 @@
    "cat": "lancamentos",
    "local": false,
    "img": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png"
+  },
+  {
+   "title": "Mercado imobiliário passa a priorizar as habitações econômicas",
+   "url": "https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2026/12/22/mercado-imobiliario-passa-a-priorizar-as-habitacoes-economicas.ghtml",
+   "source": "Valor Econômico",
+   "date": "2026-12-22T08:00:00Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://s2-valor.glbimg.com/goKH9eUgcjX8ICJ7pq1x4dZxyqc=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/B/Y/uIYmIZS4O6BjqJSSNbuw/arte22rel-301-mercimob-g6.jpg"
   },
   {
    "title": "Central Praia supera 50% das vendas e impulsiona mercado imobiliário em Grussaí",
@@ -1150,6 +1204,15 @@
    "img": "https://aredacao.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-07.58.24-300x200.jpeg"
   },
   {
+   "title": "Câmara de Goiânia autoriza empréstimo de R$ 69,8 milhões da Caixa para drenagem urbana",
+   "url": "https://ojornalismo.com.br/noticia/221875/camara-de-goiania-autoriza-emprestimo-de-r-698-milhoes-da-caixa-para-drenagem-urbana/",
+   "source": "ojornalismo",
+   "date": "2026-12-20T10:37:03Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://ojornalismo.com.br/wp-content/uploads/2026/12/img_4992.webp"
+  },
+  {
    "title": "Prefeitura revitaliza áreas públicas na Ricardo Paranhos e em cinco setores de Goiânia nesta semana",
    "url": "https://www.goiania.go.gov.br/agora/prefeitura-revitaliza-areas-publicas-na-ricardo-paranhos-e-em-cinco-setores-de-goiania-nesta-semana",
    "source": "Goiania",
@@ -1294,69 +1357,6 @@
    "cat": "mercado",
    "local": true,
    "img": "https://aredacao.com.br/wp-content/uploads/2026/08/leandro-300x210.jpg"
-  },
-  {
-   "title": "Decisões reconhecem legalidade da Tabela Price em contratos de financiamento direto com incorporadora",
-   "url": "https://www.rotajuridica.com.br/decisoes-reconhecem-legalidade-da-tabela-price-em-contratos-de-financiamento-direto-com-incorporadora/",
-   "source": "Rota Jurídica",
-   "date": "2026-12-18T10:32:49Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://www.rotajuridica.com.br/wp-content/themes/rota/assets/img/compartilhar.jpg"
-  },
-  {
-   "title": "Câmara de Goiânia aprova novo empréstimo para drenagem e remanejamento de recursos de infraestrutura",
-   "url": "https://ciberjornal.com.br/goiania/camara-de-goiania-aprova-novo-emprestimo-para-drenagem-e-remanejamento-de-recursos-de-infraestrutura/309201/",
-   "source": "Ciberjornal",
-   "date": "2026-12-18T09:01:03Z",
-   "cat": "cidade",
-   "local": true,
-   "img": "https://ciberjornal.com.br/wp-content/uploads/2026/12/image-1.png"
-  },
-  {
-   "title": "NATIV Parque Areião conquista dois prêmios no TOP Imobiliário 2026",
-   "url": "https://g1.globo.com/go/goias/especial-publicitario/nativ-parque-areiao/noticia/2026/12/18/nativ-parque-areiao-conquista-dois-premios-no-top-imobiliario-2026.ghtml",
-   "source": "G1",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://s2-g1.glbimg.com/m4LyWHRxi6Ecf9SGmF-7X4d1Hio=/1520x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/t/YzTLE7SBuddl0cyjrbEQ/render-nativ.jpg"
-  },
-  {
-   "title": "Com metade dos lançamentos imobiliários de SP, Zona Sul ganha novo empreendimento com quase 700 unidades em…",
-   "url": "https://revistakdea360.com.br/noticia/111499/com-metade-dos-lancamentos-imobiliarios-de-sp-zona-sul-ganha-novo-empreendimento-com-quase-700-unidades-em-santo-amaro",
-   "source": "Portal Revista Kdea 360",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": ""
-  },
-  {
-   "title": "SFH: entenda como funciona o Sistema Financeiro de Habitação",
-   "url": "https://www.serasa.com.br/credito/blog/sfh/",
-   "source": "Serasa",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://cdn.builder.io/api/v1/image/assets%2Fb212bb18f00a40869a6cd42f77cbeefc%2F6250421412bb4732a8c321988e359f8c"
-  },
-  {
-   "title": "Novo crédito imobiliário 2025: entenda como vai funcionar",
-   "url": "https://www.serasa.com.br/credito/blog/novo-credito-imobiliario/",
-   "source": "Serasa",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://cdn.builder.io/api/v1/image/assets%2Fb212bb18f00a40869a6cd42f77cbeefc%2F27f2f6019cce492098b5fde01d055b11"
-  },
-  {
-   "title": "Imóveis da Caixa à venda: como participar e aproveitar oportunidades?",
-   "url": "https://www.serasa.com.br/score/blog/imoveis-caixa-a-venda/",
-   "source": "Serasa",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://cdn.builder.io/api/v1/image/assets%2Fb212bb18f00a40869a6cd42f77cbeefc%2Ffc83cdbf2bf048f9a91fb661544b5d60"
   }
  ]
 }
