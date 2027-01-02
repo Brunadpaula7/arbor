@@ -1,6 +1,24 @@
 {
- "updated": "2027-01-01T17:05:33Z",
+ "updated": "2027-01-02T01:48:53Z",
  "items": [
+  {
+   "title": "Aparecida de Goiânia planeja pavimentar 47 bairros e construir viadutos em 2027",
+   "url": "https://jornalmetropolitan.com.br/aparecida-goiania-obras-infraestrutura-2027/",
+   "source": "Jornal Metropolitan",
+   "date": "2027-01-01T19:17:03Z",
+   "cat": "cidade",
+   "local": true,
+   "img": "https://jornalmetropolitan.com.br/wp-content/uploads/2027/01/aparecida-de-goiania-planeja-pavimentar-47-bairros-e-con-1798830968486-780x470.webp"
+  },
+  {
+   "title": "TJ/GO valida uso da Tabela Price em contrato de compra de imóvel",
+   "url": "https://www.migalhas.com.br/quentes/470910/tj-go-valida-uso-da-tabela-price-em-contrato-de-compra-de-imovel",
+   "source": "Migalhas",
+   "date": "2027-01-01T18:02:00Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__12__SL__18__SL__cropped_otxa2pxb.vdn.jpg._PROC_CP75CCH31622400.jpg?v=20261221141241"
+  },
   {
    "title": "Em dois anos, 10 mil famílias tiveram seus imóveis regularizados em Goiânia",
    "url": "https://www.goiania.go.gov.br/agora/em-dois-anos-10-mil-familias-tiveram-seus-imoveis-regularizados-em-goiania",
@@ -262,6 +280,15 @@
    "cat": "regras",
    "local": false,
    "img": ""
+  },
+  {
+   "title": "Quero ser corretor de imóveis: como a MRV apoia a formação e a habilitação",
+   "url": "https://www.cnnbrasil.com.br/economia/money/negocios/quero-ser-corretor-de-imoveis-como-a-mrv-apoia-a-formacao-e-a-habilitacao/",
+   "source": "CNN Brasil",
+   "date": "2026-12-29T17:00:28Z",
+   "cat": "mercado",
+   "local": false,
+   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/vitaly-gariev-RBNke8acxDM-unsplash.jpg?w=1200&h=630&crop=1"
   },
   {
    "title": "Ecovias Araguaia entrega 60 quilômetros de duplicação na BR-153 entre Goiás e Tocantins",
@@ -671,15 +698,6 @@
    "img": "https://stgnews.com.br/wp-content/uploads/2026/12/img_5238.jpeg"
   },
   {
-   "title": "Prêmio da Mega da Virada compraria 206 imóveis de luxo no Aldeia do Vale, em Goiânia",
-   "url": "https://curtamais.com.br/goiania/mega-da-virada-luxo-goiania/",
-   "source": "Curta Mais - Goiânia",
-   "date": "2026-12-24T15:25:18Z",
-   "cat": "mercado",
-   "local": true,
-   "img": "https://curtamais.com.br/goiania/wp-content/uploads/sites/2/2026/12/Casa-contemporanea-com-jardim-ensolarado.webp"
-  },
-  {
    "title": "Prefeitura de Goiânia contabiliza R$ 1,204 bilhão em carteira de licitações de obras e serviços",
    "url": "https://www.folhadegoias.info/goiania-1204-bilhao-carteira-licitacoes-obras-servicos.html",
    "source": "Folha de Goiás",
@@ -714,6 +732,15 @@
    "cat": "mercado",
    "local": false,
    "img": "https://www.rotajuridica.com.br/wp-content/themes/rota/assets/img/compartilhar.jpg"
+  },
+  {
+   "title": "Prêmio da Mega da Virada compraria 206 imóveis de luxo no Aldeia do Vale, em Goiânia",
+   "url": "https://curtamais.com.br/goiania/mega-da-virada-luxo-goiania/",
+   "source": "Curta Mais - Goiânia",
+   "date": "2026-12-24T08:00:00Z",
+   "cat": "mercado",
+   "local": true,
+   "img": "https://curtamais.com.br/goiania/wp-content/uploads/sites/2/2026/12/Casa-contemporanea-com-jardim-ensolarado.webp"
   },
   {
    "title": "Governo autoriza mais 2,5 mil moradias do Minha Casa, Minha Vida em 23 municípios",
@@ -1330,33 +1357,6 @@
    "cat": "financiamento",
    "local": false,
    "img": "https://cdn.builder.io/api/v1/image/assets%2Fb212bb18f00a40869a6cd42f77cbeefc%2Ffc83cdbf2bf048f9a91fb661544b5d60"
-  },
-  {
-   "title": "Mudanças no Minha Casa, Minha Vida impulsionam ações de incorporadoras. Veja quais são as mais beneficiadas",
-   "url": "https://investnews.com.br/investimentos/mudancas-no-minha-casa-minha-vida-impulsionam-acoes-de-incorporadoras-veja-quais-sao-as-mais-beneficiadas/",
-   "source": "InvestNews",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "lancamentos",
-   "local": false,
-   "img": "https://media.investnews.com.br/uploads/2023/08/foto-aproximada-de-uma-pessoa-pensando-em-comprar-ou-vender-uma-casa-1200x630.jpg"
-  },
-  {
-   "title": "Minha Casa, Minha Vida terá juros menores e imóveis de até R$ 290 mil nas Faixas 1 e 2",
-   "url": "https://portas.com.br/noticias/minha-casa-minha-vida-novos-juros-tetos/",
-   "source": "Portas",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "financiamento",
-   "local": false,
-   "img": "https://uploads.portas.com.br/2026/12/Modelo-corte-foto-Portas-2-1.png"
-  },
-  {
-   "title": "Setor imobiliário cresce em 2026, mas prevê recuo em 2027",
-   "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/18/setor-imobiliario-cresce-em-2026-mas-preve-recuo-em-2027-1.ghtml",
-   "source": "Valor Econômico",
-   "date": "2026-12-18T08:00:00Z",
-   "cat": "mercado",
-   "local": false,
-   "img": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg"
   }
  ]
 }
